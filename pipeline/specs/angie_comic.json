@@ -1,0 +1,62 @@
+{
+  "slug": "angie_comic",
+  "video_path": "videos/angie_comic.mp4",
+  "cover_path": "covers/tile_angie.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Four hundred reps. No barbell. No rounds. Just you and the floor.",
+      "caption": "400 reps. No barbell. No rounds. Just you and the floor.",
+      "html": "<div class='kicker pop'>THE GIRLS · #7</div><div class='big huge tilt pop'>ANGIE</div><div class='chip w pop'>400 REPS</div><div class='chip pop'>NO BARBELL</div>"
+    },
+    {
+      "say": "September two thousand three. The CrossFit Journal introduces six benchmark workouts with women's names.",
+      "caption": "September 2003: the CrossFit Journal introduces six benchmark workouts with women's names.",
+      "html": "<div class='big mid white tilt pop'>SEPT 2003</div><div class='card pop'><div class='label'>CROSSFIT JOURNAL · ISSUE 13</div><div class='big small'>BENCHMARK WORKOUTS</div></div>"
+    },
+    {
+      "say": "Angie is first on the list. Gear needed? Just a pull-up bar.",
+      "caption": "Angie is first on the list. Gear needed: a pull-up bar.",
+      "html": "<div class='chip pop'>1. ANGIE</div><div class='chip w pop'>BARBARA</div><div class='chip w pop'>CHELSEA</div><div class='chip w pop'>DIANE</div><div class='chip w pop'>ELIZABETH</div><div class='chip w pop'>FRAN</div>"
+    },
+    {
+      "say": "One hundred pull-ups. One hundred push-ups. One hundred sit-ups. One hundred squats. For time.",
+      "caption": "100 pull-ups. 100 push-ups. 100 sit-ups. 100 squats. For time.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>PULL-UPS</div><div class='big small'>100</div></div><div class='card pop'><div class='label'>PUSH-UPS</div><div class='big small'>100</div></div></div><div class='row'><div class='card pop'><div class='label'>SIT-UPS</div><div class='big small'>100</div></div><div class='card pop'><div class='label'>SQUATS</div><div class='big small'>100</div></div></div>"
+    },
+    {
+      "say": "The catch? You finish every rep of one movement before you touch the next.",
+      "caption": "The catch: finish every rep of one movement before you touch the next.",
+      "html": "<div class='label pop'>THE CATCH</div><div class='big mid tilt pop'>NO MIXING</div><div class='chip w pop'>100 → THEN NEXT</div>"
+    },
+    {
+      "say": "Break the sets up however you like. But no rolling on until all one hundred are done.",
+      "caption": "Break the sets up however you like. No rolling on until all 100 are done.",
+      "html": "<div class='chip w pop'>10 + 10 + 10 …</div><div class='strike pop'>ROLL ON EARLY</div><div class='big mid tilt pop'>ALL 100</div>"
+    },
+    {
+      "say": "Greg Glassman wrote that Angie is about twenty minutes of continuous work.",
+      "caption": "Greg Glassman: Angie is about 20 minutes of continuous work.",
+      "html": "<div class='label pop'>GREG GLASSMAN, 2003</div><div class='big huge tilt pop'>~20</div><div class='label pop'>MINUTES OF NONSTOP WORK</div>"
+    },
+    {
+      "say": "New to it? Try Half Angie, fifty of each. Or Quarter Angie, twenty-five.",
+      "caption": "New to it? Half Angie: 50 of each. Quarter Angie: 25.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>HALF ANGIE</div><div class='big small'>50 EACH</div></div><div class='card pop'><div class='label'>QUARTER</div><div class='big small'>25 EACH</div></div></div>"
+    },
+    {
+      "say": "The Girls, number seven. What's your Angie time?",
+      "caption": "The Girls #7. What's your Angie time?",
+      "html": "<div class='kicker pop'>THE GIRLS · #7</div><div class='big mid tilt pop'>WHAT'S YOUR ANGIE TIME?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "400 REPS · NO BARBELL",
+    "title": "ANGIE",
+    "size": 260,
+    "sub": "THE GIRLS · #7"
+  },
+  "caption": "400 reps. No barbell. Just you and the floor. 😮‍💨\n\nSeptember 2003: CrossFit Journal Issue 13 introduces six benchmark workouts with women's names, and Angie is first on the list. 100 pull-ups, 100 push-ups, 100 sit-ups, 100 squats, for time. The rule: finish every rep of one movement before moving to the next. Split the sets however you like, but no rolling on early. Greg Glassman called it about 20 minutes of continuous work. New to it? Try Half Angie (50 each) or Quarter Angie (25 each).\n\nThe Girls #7. What's your Angie time? 👇\n\n#crossfit #angie #thegirls #benchmarkwod #wod #pullups #bodyweightworkout #fitnesshistory #backstoryclub"
+}
