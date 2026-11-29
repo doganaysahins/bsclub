@@ -1,0 +1,66 @@
+{
+ "slug": "waffle_comic",
+ "video_path": "videos/waffle_comic.mp4",
+ "cover_path": "covers/tile_waffle.jpg",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "say": "Running's most famous sole was born in a waffle iron.",
+   "caption": "One of the most famous soles in running was born in a waffle iron.",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #8</div><div class='big mid tilt pop'>A WAFFLE IRON</div><div class='chip w pop'>NIKE · 1971</div>"
+  },
+  {
+   "say": "Nineteen seventy-one. Oregon coach Bill Bowerman has a slick new urethane track.",
+   "caption": "1971. Oregon coach Bill Bowerman has a problem: a hard, slick new urethane track.",
+   "html": "<div class='label pop'>OREGON · 1971</div><div class='big mid white tilt pop'>BILL BOWERMAN</div><div class='chip w pop'>SLICK NEW TRACK</div>"
+  },
+  {
+   "say": "Spikes dug in too deep. Flats didn't bite enough.",
+   "caption": "Spikes dug in too deep. Flats didn't bite enough.",
+   "html": "<div class='row'><div class='card pop'><div class='label'>SPIKES</div><div class='big small'>TOO DEEP</div></div><div class='card pop'><div class='label'>FLATS</div><div class='big small'>NO GRIP</div></div></div>"
+  },
+  {
+   "say": "One morning, he eyed his wife Barbara's waffle iron.",
+   "caption": "One morning, he looked at his wife Barbara's waffle iron.",
+   "html": "<div class='label pop'>ONE MORNING</div><div class='big mid tilt pop'>BARBARA'S WAFFLE IRON</div><div class='chip w pop'>A 1936 WEDDING GIFT</div>"
+  },
+  {
+   "say": "He poured urethane straight in. It glued shut. For good.",
+   "caption": "He poured liquid urethane straight into it. It glued shut. For good.",
+   "html": "<div class='strike pop'>WAFFLES</div><div class='big tilt pop' style='font-size:180px'>URETHANE</div><div class='chip w pop'>GLUED SHUT</div>"
+  },
+  {
+   "say": "But the grid worked. That November, Oregon won the cross-country NCAA title in early versions.",
+   "caption": "But the grid worked. November 1971: Oregon's cross-country team won the NCAA title in early versions.",
+   "html": "<div class='label pop'>NOVEMBER 1971</div><div class='big mid white tilt pop'>NCAA TITLE</div><div class='chip w pop'>OREGON CROSS-COUNTRY</div>"
+  },
+  {
+   "say": "Then, hand-made prototypes for the Olympic Trials. Prints like astronaut footprints. The Moon Shoe.",
+   "caption": "Then hand-made prototypes for the Olympic Trials in Eugene. The prints looked like astronauts' footprints: the Moon Shoe.",
+   "html": "<div class='label pop'>OLYMPIC TRIALS · EUGENE</div><div class='big tilt pop' style='font-size:170px'>MOON SHOE</div><div class='chip w pop'>HAND-MADE</div>"
+  },
+  {
+   "say": "Nineteen seventy-five. Waffle Trainer orders topped one hundred thousand.",
+   "caption": "1975: the Waffle Trainer. Orders topped 100,000.",
+   "html": "<div class='big mid white tilt pop'>1975</div><div class='big tilt pop' style='font-size:150px'>100,000+</div><div class='chip w pop'>WAFFLE TRAINER ORDERS</div>"
+  },
+  {
+   "say": "The ruined iron? Dug out of an old rubbish pit. Now it's in Nike's archives.",
+   "caption": "The ruined iron? Dug out of an old rubbish pit years later. It now sits in Nike's archives.",
+   "html": "<div class='label pop'>THE IRON TODAY</div><div class='big mid tilt pop'>NIKE ARCHIVES</div><div class='chip w pop'>BEAVERTON, OREGON</div>"
+  },
+  {
+   "say": "Running Backstories, number eight. Would you sacrifice your waffle iron?",
+   "caption": "Running Backstories #8. Would you sacrifice your waffle iron for better grip?",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #8</div><div class='big mid tilt pop'>YOUR WAFFLE IRON?</div><div class='logo pop'>Bc<i>.</i></div>"
+  }
+ ],
+ "cover": {
+  "kicker": "NIKE'S WAFFLE SOLE",
+  "title": "WAFFLE IRON",
+  "sub": "RUNNING BACKSTORIES · #8",
+  "size": 180
+ },
+ "caption": "One of running's most famous soles was born in a waffle iron. 🧇\n\nIn 1971, Oregon coach Bill Bowerman had a problem: a hard, slick new urethane track. Spikes dug in too deep, flats didn't grip. One morning he looked at his wife Barbara's waffle iron, a 1936 wedding gift, and poured liquid urethane straight into it. The iron glued shut for good, but the grid pattern worked. That November, Oregon's cross-country team won the NCAA title in early versions. Hand-made 'Moon Shoe' prototypes followed for the Olympic Trials in Eugene, and by 1975 the Waffle Trainer had topped 100,000 orders. The ruined iron was later dug out of an old rubbish pit and now sits in Nike's archives.\n\nRunning Backstories #8. Would you sacrifice your waffle iron for better grip? 👇\n\n#nike #billbowerman #runningshoes #running #runninghistory #trackandfield #runningcommunity #backstoryclub"
+}
