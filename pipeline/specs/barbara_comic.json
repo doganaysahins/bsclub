@@ -1,0 +1,62 @@
+{
+  "slug": "barbara_comic",
+  "video_path": "videos/barbara_comic.mp4",
+  "cover_path": "covers/tile_barbara.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "The hardest part of this workout? The three minutes where you do nothing.",
+      "caption": "The hardest part of this workout? The 3 minutes where you do nothing.",
+      "html": "<div class='kicker pop'>THE GIRLS · #8</div><div class='big huge tilt pop' style='font-size:260px'>BARBARA</div><div class='chip w pop'>5 ROUNDS</div><div class='chip pop'>3:00 REST</div>"
+    },
+    {
+      "say": "July thirteenth, two thousand three. CrossFit dot com posts a prototype called Barbara.",
+      "caption": "July 13, 2003: CrossFit.com posts a prototype called Barbara.",
+      "html": "<div class='big mid white tilt pop'>JULY 13, 2003</div><div class='card pop'><div class='label'>CROSSFIT.COM · WORKOUT OF THE DAY</div><div class='big small'>PROTOTYPE</div></div>"
+    },
+    {
+      "say": "Each round: twenty pull-ups, thirty push-ups, forty sit-ups, fifty squats.",
+      "caption": "Each round: 20 pull-ups, 30 push-ups, 40 sit-ups, 50 squats.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>PULL-UPS</div><div class='big small'>20</div></div><div class='card pop'><div class='label'>PUSH-UPS</div><div class='big small'>30</div></div></div><div class='row'><div class='card pop'><div class='label'>SIT-UPS</div><div class='big small'>40</div></div><div class='card pop'><div class='label'>SQUATS</div><div class='big small'>50</div></div></div>"
+    },
+    {
+      "say": "Five rounds, each one for time. That's seven hundred reps.",
+      "caption": "5 rounds, each one for time. That's 700 reps.",
+      "html": "<div class='label pop'>5 × 140</div><div class='big huge tilt pop'>700</div><div class='label pop'>REPS IN TOTAL</div>"
+    },
+    {
+      "say": "Back then, you got five minutes of rest between rounds.",
+      "caption": "Back then, you got 5 minutes of rest between rounds.",
+      "html": "<div class='label pop'>THE PROTOTYPE</div><div class='big huge tilt pop'>5:00</div><div class='label pop'>REST BETWEEN ROUNDS</div>"
+    },
+    {
+      "say": "Then, on September twenty-seventh, two thousand three, it came back. Rest: precisely three minutes.",
+      "caption": "September 27, 2003: it came back. Rest: precisely 3 minutes.",
+      "html": "<div class='big mid white tilt pop'>SEPT 27, 2003</div><div class='strike pop'>5:00 REST</div><div class='big huge tilt pop'>3:00</div>"
+    },
+    {
+      "say": "The challenge: beat your old times, in spite of the shorter rest.",
+      "caption": "The challenge: beat your old times, in spite of the shorter rest.",
+      "html": "<div class='label pop'>THE CHALLENGE</div><div class='big mid tilt pop'>BEAT YOUR TIMES</div><div class='chip w pop'>WITH LESS REST</div>"
+    },
+    {
+      "say": "And you don't post one time. You post five. One for every round.",
+      "caption": "You don't post one time. You post 5. One for every round.",
+      "html": "<div class='row'><div class='chip w pop'>R1</div><div class='chip w pop'>R2</div><div class='chip w pop'>R3</div><div class='chip w pop'>R4</div><div class='chip pop'>R5</div></div><div class='big mid tilt pop'>5 TIMES</div>"
+    },
+    {
+      "say": "The Girls, number eight. Which round falls apart first for you?",
+      "caption": "The Girls #8. Which round falls apart first for you?",
+      "html": "<div class='kicker pop'>THE GIRLS · #8</div><div class='big mid tilt pop'>WHICH ROUND BREAKS YOU?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "5 ROUNDS · 3:00 REST",
+    "title": "BARBARA",
+    "size": 220,
+    "sub": "THE GIRLS · #8"
+  },
+  "caption": "The hardest part of this workout is the 3 minutes where you do nothing. ⏱️\n\nJuly 13, 2003: CrossFit.com posts a prototype called Barbara. Each round: 20 pull-ups, 30 push-ups, 40 sit-ups, 50 squats. Five rounds, each for time, 700 reps in total, with 5 minutes of rest between rounds. On September 27, 2003 it came back with the rest cut to precisely 3 minutes, and the challenge was to beat your old times in spite of the shorter rest. And you don't post one time: you post five, one for every round.\n\nThe Girls #8. Which round falls apart first for you? 👇\n\n#crossfit #barbara #thegirls #benchmarkwod #wod #pullups #bodyweightworkout #fitnesshistory #backstoryclub"
+}
