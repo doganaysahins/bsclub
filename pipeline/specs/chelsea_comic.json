@@ -1,0 +1,62 @@
+{
+  "slug": "chelsea_comic",
+  "video_path": "videos/chelsea_comic.mp4",
+  "cover_path": "covers/tile_chelsea.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Thirty reps a minute sounds easy. Now do it for thirty minutes straight.",
+      "caption": "30 reps a minute sounds easy. Now do it for 30 minutes straight.",
+      "html": "<div class='kicker pop'>THE GIRLS · #9</div><div class='big huge tilt pop' style='font-size:240px'>CHELSEA</div><div class='chip w pop'>EVERY MINUTE</div><div class='chip pop'>30 MINUTES</div>"
+    },
+    {
+      "say": "September seventh, two thousand three. CrossFit dot com gives an old workout a woman's name: Chelsea.",
+      "caption": "Sept 7, 2003: CrossFit.com gives an old workout a woman's name: Chelsea.",
+      "html": "<div class='big mid white tilt pop'>SEPT 7, 2003</div><div class='card pop'><div class='label'>CROSSFIT.COM · WORKOUT OF THE DAY</div><div class='big small'>THIS IS “CHELSEA”</div></div>"
+    },
+    {
+      "say": "Every minute, on the minute: five pull-ups, ten push-ups, fifteen squats.",
+      "caption": "Every minute, on the minute: 5 pull-ups, 10 push-ups, 15 squats.",
+      "html": "<div class='label pop'>EVERY MINUTE ON THE MINUTE</div><div class='row'><div class='card pop'><div class='label'>PULL-UPS</div><div class='big small'>5</div></div><div class='card pop'><div class='label'>PUSH-UPS</div><div class='big small'>10</div></div><div class='card pop'><div class='label'>SQUATS</div><div class='big small'>15</div></div></div>"
+    },
+    {
+      "say": "What's left of the minute is your rest. Most needed forty seconds of work, leaving twenty to breathe.",
+      "caption": "What's left of the minute is your rest. Most needed 40 seconds of work, leaving 20 to breathe.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>WORK</div><div class='big small'>0:40</div></div><div class='card pop'><div class='label'>REST</div><div class='big small'>0:20</div></div></div><div class='big mid tilt pop'>THE CLOCK DECIDES</div>"
+    },
+    {
+      "say": "But every round takes a little longer. So the rest keeps shrinking.",
+      "caption": "But every round takes a little longer. So the rest keeps shrinking.",
+      "html": "<div class='strike pop'>0:20 REST</div><div class='big mid tilt pop'>LESS EVERY ROUND</div><div class='label pop'>THE REST KEEPS SHRINKING</div>"
+    },
+    {
+      "say": "The post asked: can you continue for thirty minutes? Twenty? How about ten?",
+      "caption": "The post asked: “Can you continue for thirty minutes? Twenty? How about 10?”",
+      "html": "<div class='label pop'>THE 2003 POST ASKED</div><div class='row'><div class='chip w pop'>30?</div><div class='chip w pop'>20?</div><div class='chip pop'>10?</div></div><div class='big mid tilt pop'>HOW LONG CAN YOU LAST?</div>"
+    },
+    {
+      "say": "Go the full thirty: nine hundred reps.",
+      "caption": "Go the full 30: 900 reps.",
+      "html": "<div class='big huge tilt pop'>900</div><div class='label pop'>REPS IN 30 MINUTES</div><div class='row'><div class='chip w pop'>150 PULL</div><div class='chip w pop'>300 PUSH</div><div class='chip pop'>450 SQUAT</div></div>"
+    },
+    {
+      "say": "Finished it? Add one rep to each: six, eleven, sixteen. By December, CrossFit asked: any plus fours?",
+      "caption": "Finished it? Add 1 rep to each: 6, 11, 16. By December, CrossFit asked: “Any +4's?”",
+      "html": "<div class='label pop'>FINISHED? ADD ONE REP</div><div class='big mid white tilt pop'>6 · 11 · 16</div><div class='card pop'><div class='label'>CROSSFIT.COM · DEC 3, 2003</div><div class='big small'>ANY +4'S?</div></div>"
+    },
+    {
+      "say": "The Girls, number nine. How many minutes before the clock beats you?",
+      "caption": "The Girls #9. How many minutes before the clock beats you?",
+      "html": "<div class='kicker pop'>THE GIRLS · #9</div><div class='big mid tilt pop'>WHEN DOES THE CLOCK WIN?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "EMOM · 30 MINUTES",
+    "title": "CHELSEA",
+    "size": 220,
+    "sub": "THE GIRLS · #9"
+  },
+  "caption": "30 reps a minute sounds easy. Now do it for 30 minutes straight. ⏱️\n\nSeptember 7, 2003: CrossFit.com gave a workout it had already posted in August a woman's name, Chelsea. Every minute on the minute: 5 pull-ups, 10 push-ups, 15 squats. Whatever is left of the minute is your rest, and it shrinks as every round gets slower. The original post asked: can you continue for thirty minutes? Twenty? How about 10? Go the full 30 and that's 900 reps. Finished it? Add 1 rep to each next time: 6, 11, 16. By December 2003 CrossFit wrote: \"We've seen +3. Any +4's?\"\n\nThe Girls #9. How many minutes before the clock beats you? 👇\n\n#crossfit #chelsea #thegirls #benchmarkwod #emom #wod #bodyweightworkout #fitnesshistory #backstoryclub"
+}
