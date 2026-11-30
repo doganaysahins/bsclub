@@ -25,9 +25,10 @@
 | 2026-11-28 | The Girls #7 | Angie | angie_comic.mp4 | 18150475519600654 |
 | 2026-11-29 | Running #8 | Nike waffle sole (Bowerman's waffle iron, 1971) | waffle_comic.mp4 | 18019176620976949 |
 | 2026-11-29 | The Girls #8 | Barbara (prototype July 13, 2003; rest cut 5→3 min Sept 27, 2003) | barbara_comic.mp4 | 18142830739651959 |
+| 2026-11-30 | Running #9 | Steeplechase origin (Cork 1752 steeple-to-steeple bet → Oxford 1850 → Olympics 1900) | steeplechase_comic.mp4 | 18174136015478159 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #9, Running Backstories #9
+- Next numbers: The Girls #9, Running Backstories #10
 - The Girls: Chelsea, Annie, Karen, Nancy, Jackie, Isabel, Linda, Mary, Kelly
-- Running: NYC Marathon's first race (1970), Comrades Marathon, Barkley Marathons, why the track is 400 m, steeplechase origin, Spartathlon, Couch to 5K
+- Running: NYC Marathon's first race (1970), Comrades Marathon, Barkley Marathons, why the track is 400 m, Spartathlon, Couch to 5K
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
