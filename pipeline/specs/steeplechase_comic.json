@@ -1,0 +1,66 @@
+{
+ "slug": "steeplechase_comic",
+ "video_path": "videos/steeplechase_comic.mp4",
+ "cover_path": "covers/tile_steeplechase.jpg",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "say": "Why do runners jump into water? Blame two Irish horsemen and a church steeple.",
+   "caption": "Why do runners jump into water? Blame two Irish horsemen and a church steeple.",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #9</div><div class='big mid tilt pop'>STEEPLE CHASE</div><div class='chip w pop'>WHY THE WATER JUMP?</div>"
+  },
+  {
+   "say": "Seventeen fifty-two. County Cork, Ireland. Edmund Blake and Cornelius O'Callaghan make a bet.",
+   "caption": "1752. County Cork, Ireland. Edmund Blake and Cornelius O'Callaghan make a bet.",
+   "html": "<div class='label pop'>COUNTY CORK · 1752</div><div class='big mid white tilt pop'>A BET</div><div class='row'><div class='chip w pop'>BLAKE</div><div class='chip w pop'>O'CALLAGHAN</div></div>"
+  },
+  {
+   "say": "Whose horse is faster? Race from one church steeple to the next.",
+   "caption": "Whose horse is faster? Race from one church steeple to the next.",
+   "html": "<div class='card pop'><div class='label'>START</div><div class='big small'>BUTTEVANT</div></div><div class='card pop'><div class='label'>FINISH</div><div class='big small'>DONERAILE</div></div><div class='chip w pop'>STEEPLE TO STEEPLE</div>"
+  },
+  {
+   "say": "About four miles of open country. Walls, ditches, streams. You jump it all.",
+   "caption": "About 4 miles of open country. Walls, ditches, streams. You jump it all.",
+   "html": "<div class='label pop'>~4 MILES</div><div class='big mid tilt pop'>JUMP IT ALL</div><div class='chip w pop'>WALLS · DITCHES</div><div class='chip w pop'>STREAMS</div>"
+  },
+  {
+   "say": "Who won? History never recorded it. But the name stuck: the steeplechase.",
+   "caption": "Who won? History never recorded it. But the name stuck: the steeplechase.",
+   "html": "<div class='label pop'>THE WINNER?</div><div class='big mid white tilt pop'>UNKNOWN</div><div class='chip w pop'>THE NAME STUCK</div>"
+  },
+  {
+   "say": "Eighteen fifty. Oxford University students run it on foot, cross-country.",
+   "caption": "1850. At the University of Oxford, students run it on foot, cross-country.",
+   "html": "<div class='label pop'>OXFORD · 1850</div><div class='strike pop'>HORSES</div><div class='big tilt pop' style='font-size:190px'>ON FOOT</div>"
+  },
+  {
+   "say": "Nineteen hundred, Paris: it reaches the Olympics. By nineteen twenty, three thousand metres.",
+   "caption": "1900, Paris: it reaches the Olympics. By 1920 it's standardised at 3,000 metres.",
+   "html": "<div class='row'><div class='card pop'><div class='label'>PARIS</div><div class='big small'>1900</div></div><div class='card pop'><div class='label'>ANTWERP</div><div class='big small'>1920</div></div></div><div class='big tilt pop' style='font-size:170px'>3000 M</div>"
+  },
+  {
+   "say": "Today: twenty-eight barriers, seven water jumps. The barriers don't fall over.",
+   "caption": "Today: 28 barriers and 7 water jumps. And the barriers don't fall over.",
+   "html": "<div class='row'><div class='card pop'><div class='label'>BARRIERS</div><div class='big small'>28</div></div><div class='card pop'><div class='label'>WATER JUMPS</div><div class='big small'>7</div></div></div><div class='chip w pop'>THEY DON'T FALL</div>"
+  },
+  {
+   "say": "Women got their Olympic steeplechase in two thousand eight, in Beijing.",
+   "caption": "Women got their Olympic steeplechase in 2008, in Beijing.",
+   "html": "<div class='label pop'>WOMEN · OLYMPICS</div><div class='big mid white tilt pop'>BEIJING 2008</div><div class='chip w pop'>FIRST WOMEN'S FINAL</div>"
+  },
+  {
+   "say": "Running Backstories, number nine. Could you clear the water jump?",
+   "caption": "Running Backstories #9. Could you clear the water jump? 👇",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #9</div><div class='big mid tilt pop'>THE WATER JUMP?</div><div class='logo pop'>Bc<i>.</i></div>"
+  }
+ ],
+ "cover": {
+  "kicker": "WHY THE WATER JUMP?",
+  "title": "STEEPLE CHASE",
+  "sub": "RUNNING BACKSTORIES · #9",
+  "size": 170
+ },
+ "caption": "Why do runners jump into water? Blame two Irish horsemen and a church steeple. ⛪💦\n\nIn 1752 in County Cork, Edmund Blake and Cornelius O'Callaghan bet on whose horse was faster, racing about four miles across open country from the church steeple in Buttevant to the one in Doneraile. Walls, ditches, streams: whatever was in the way, they jumped it. History never recorded the winner, but the name stuck. By 1850, students at the University of Oxford were running a steeplechase on foot. It reached the Olympics in Paris in 1900 and was standardised at 3,000 m by 1920: today that means 28 barriers and 7 water jumps, and the barriers don't fall over. Women got their Olympic steeplechase in Beijing in 2008.\n\nRunning Backstories #9. Could you clear the water jump? 👇\n\n#steeplechase #trackandfield #running #runninghistory #athletics #olympics #runningcommunity #backstoryclub"
+}
