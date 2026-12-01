@@ -27,9 +27,10 @@
 | 2026-11-29 | The Girls #8 | Barbara (prototype July 13, 2003; rest cut 5→3 min Sept 27, 2003) | barbara_comic.mp4 | 18142830739651959 |
 | 2026-11-30 | Running #9 | Steeplechase origin (Cork 1752 steeple-to-steeple bet → Oxford 1850 → Olympics 1900) | steeplechase_comic.mp4 | 18174136015478159 |
 | 2026-11-30 | The Girls #9 | Chelsea (named Sept 7, 2003; EMOM 30 min 5/10/15; +1 rep progression) | chelsea_comic.mp4 | 18114617024246683 |
+| 2026-12-01 | Running #10 | First NYC Marathon (Sept 13, 1970; $1, 127 entries, Central Park laps; Muhrcke 2:31; Kuscsik DNF → won 1972/73; 5 boroughs 1976) | nycmarathon_comic.mp4 | 18024274376728414 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #10, Running Backstories #10
+- Next numbers: The Girls #10, Running Backstories #11
 - The Girls: Annie, Karen, Nancy, Jackie, Isabel, Linda, Mary, Kelly
-- Running: NYC Marathon's first race (1970), Comrades Marathon, Barkley Marathons, why the track is 400 m, Spartathlon, Couch to 5K
+- Running: Comrades Marathon, Barkley Marathons, why the track is 400 m, Spartathlon, Couch to 5K
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
