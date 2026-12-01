@@ -1,0 +1,60 @@
+{
+ "slug": "nycmarathon_comic",
+ "video_path": "videos/nycmarathon_comic.mp4",
+ "cover_path": "covers/tile_nycmarathon.jpg",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "say": "The world's biggest marathon began with a one-dollar entry fee.",
+   "caption": "The world's biggest marathon began with a $1 entry fee.",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #10</div><div class='big mid tilt pop'>NYC MARATHON</div><div class='chip w pop'>THE FIRST ONE · 1970</div>"
+  },
+  {
+   "say": "September thirteenth, nineteen seventy. Fred Lebow and Vince Chiappetta stage a race in Central Park.",
+   "caption": "September 13, 1970. Fred Lebow and Vince Chiappetta stage a race in Central Park.",
+   "html": "<div class='label pop'>SEPT 13 · 1970</div><div class='big mid white tilt pop'>CENTRAL PARK</div><div class='row'><div class='chip w pop'>LEBOW</div><div class='chip w pop'>CHIAPPETTA</div></div>"
+  },
+  {
+   "say": "One dollar to enter. A hundred twenty-seven entries: a hundred twenty-six men, one woman.",
+   "caption": "$1 to enter. 127 entries: 126 men, 1 woman.",
+   "html": "<div class='row'><div class='card pop'><div class='label'>ENTRY</div><div class='big small'>$1</div></div><div class='card pop'><div class='label'>RUNNERS</div><div class='big small'>127</div></div></div><div class='chip w pop'>126 MEN · 1 WOMAN</div>"
+  },
+  {
+   "say": "No bridges. One small loop, then four laps of the park.",
+   "caption": "No bridges. One small loop, then 4 laps of the park.",
+   "html": "<div class='strike pop'>5 BOROUGHS</div><div class='big tilt pop' style='font-size:190px'>4 LAPS</div><div class='chip w pop'>+ ONE SMALL LOOP</div>"
+  },
+  {
+   "say": "The winner: firefighter Gary Muhrcke, in two thirty-one.",
+   "caption": "The winner: firefighter Gary Muhrcke, in 2:31.",
+   "html": "<div class='label pop'>WINNER</div><div class='big mid tilt pop'>FIREFIGHTER</div><div class='card pop'><div class='label'>GARY MUHRCKE</div><div class='big small'>2:31</div></div>"
+  },
+  {
+   "say": "The lone woman, Nina Kuscsik, had the flu. She dropped out at mile fourteen.",
+   "caption": "The lone woman, Nina Kuscsik, had the flu. She dropped out at mile 14.",
+   "html": "<div class='label pop'>THE LONE WOMAN</div><div class='big mid white tilt pop'>NINA KUSCSIK</div><div class='chip w pop'>OUT AT MILE 14 · FLU</div>"
+  },
+  {
+   "say": "Then she won New York in seventy-two and seventy-three.",
+   "caption": "Then she won New York in 1972 and 1973.",
+   "html": "<div class='label pop'>THE COMEBACK</div><div class='row'><div class='card pop'><div class='label'>WINNER</div><div class='big small'>1972</div></div><div class='card pop'><div class='label'>WINNER</div><div class='big small'>1973</div></div></div>"
+  },
+  {
+   "say": "Nineteen seventy-six: all five boroughs, over two thousand runners.",
+   "caption": "1976: all 5 boroughs, 2,000+ runners.",
+   "html": "<div class='label pop'>1976</div><div class='big tilt pop' style='font-size:170px'>5 BOROUGHS</div><div class='chip w pop'>2,000+ RUNNERS</div>"
+  },
+  {
+   "say": "Running Backstories, number ten. Would you run four laps of Central Park?",
+   "caption": "Running Backstories #10. Would you run 4 laps of Central Park? 👇",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #10</div><div class='big mid tilt pop'>4 LAPS?</div><div class='logo pop'>Bc<i>.</i></div>"
+  }
+ ],
+ "cover": {
+  "kicker": "THE FIRST ONE · 1970",
+  "title": "NYC MARATHON",
+  "sub": "RUNNING BACKSTORIES · #10",
+  "size": 160
+ }
+}
