@@ -1,0 +1,66 @@
+{
+  "slug": "annie_comic",
+  "video_path": "videos/annie_comic.mp4",
+  "cover_path": "covers/tile_annie.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Most of the Girls were named like storms. This one is named after a real woman.",
+      "caption": "Most of the Girls were named like storms. This one is named after a real woman.",
+      "html": "<div class='kicker pop'>THE GIRLS · #10</div><div class='big huge tilt pop' style='font-size:240px'>ANNIE</div><div class='chip w pop'>A REAL WOMAN</div>"
+    },
+    {
+      "say": "September seventh, two thousand five. CrossFit dot com posts it for the first time.",
+      "caption": "Sept 7, 2005: CrossFit.com posts it for the first time.",
+      "html": "<div class='big mid white tilt pop'>SEPT 7, 2005</div><div class='card pop'><div class='label'>CROSSFIT.COM · WORKOUT OF THE DAY</div><div class='big small'>ANNIE</div></div>"
+    },
+    {
+      "say": "Fifty, forty, thirty, twenty, ten. Double-unders, then sit-ups. For time.",
+      "caption": "50-40-30-20-10. Double-unders, then sit-ups. For time.",
+      "html": "<div class='big mid white tilt pop'>50-40-30-20-10</div><div class='row'><div class='card pop'><div class='label'>JUMP ROPE</div><div class='big small'>DOUBLE-UNDERS</div></div></div><div class='row'><div class='card pop'><div class='label'>THEN</div><div class='big small'>SIT-UPS</div></div></div>"
+    },
+    {
+      "say": "Three hundred reps. No barbell.",
+      "caption": "300 reps. No barbell.",
+      "html": "<div class='big huge tilt pop'>300</div><div class='label pop'>REPS · NO BARBELL</div><div class='row'><div class='chip w pop'>150 DU</div><div class='chip pop'>150 SIT-UPS</div></div>"
+    },
+    {
+      "say": "The name comes from CrossFit pioneer Annie Sakamoto.",
+      "caption": "The name comes from CrossFit pioneer Annie Sakamoto.",
+      "html": "<div class='label pop'>NAMED AFTER</div><div class='big mid tilt pop'>ANNIE SAKAMOTO</div><div class='chip w pop'>CROSSFIT PIONEER</div>"
+    },
+    {
+      "say": "Late two thousand five, Greg Glassman asked her to film a workout in Santa Cruz.",
+      "caption": "Late 2005: Greg Glassman asks her to film a workout in Santa Cruz.",
+      "html": "<div class='big mid white tilt pop'>LATE 2005</div><div class='card pop'><div class='label'>CROSSFIT HQ · SANTA CRUZ</div><div class='big small'>ROLL CAMERA</div></div>"
+    },
+    {
+      "say": "She said: we had no idea what the workout was going to be.",
+      "caption": "She said: “We had no idea what the workout was going to be.”",
+      "html": "<div class='card pop'><div class='label'>ANNIE SAKAMOTO</div><div class='big small'>“WE HAD NO IDEA WHAT THE WORKOUT WAS GOING TO BE.”</div></div>"
+    },
+    {
+      "say": "Sakamoto finished in nine forty-seven, fastest of the three. The video became Nasty Girls.",
+      "caption": "Sakamoto finished in 9:47, fastest of the three. The video became “Nasty Girls.”",
+      "html": "<div class='big huge tilt pop'>9:47</div><div class='label pop'>FASTEST OF THE THREE</div><div class='chip w pop'>“NASTY GIRLS”</div>"
+    },
+    {
+      "say": "Elite athletes finish Annie in under six minutes. Most take eight to ten.",
+      "caption": "Elite: under 6 minutes. Most: 8 to 10.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>ELITE · MIN</div><div class='big small'>&lt;6</div></div><div class='card pop'><div class='label'>AVERAGE · MIN</div><div class='big small'>8–10</div></div></div><div class='big mid tilt pop'>SPEED WINS</div>"
+    },
+    {
+      "say": "The Girls, number ten. What's your Annie time?",
+      "caption": "The Girls #10. What's your Annie time?",
+      "html": "<div class='kicker pop'>THE GIRLS · #10</div><div class='big mid tilt pop'>WHAT'S YOUR ANNIE TIME?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "DOUBLE-UNDERS · SIT-UPS",
+    "title": "ANNIE",
+    "size": 240,
+    "sub": "THE GIRLS · #10"
+  }
+}
