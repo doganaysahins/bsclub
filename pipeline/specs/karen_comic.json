@@ -1,0 +1,66 @@
+{
+  "slug": "karen_comic",
+  "video_path": "videos/karen_comic.mp4",
+  "cover_path": "covers/tile_karen.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "One ball. One wall. One hundred and fifty times. Meet Karen.",
+      "caption": "One ball. One wall. 150 times. Meet Karen.",
+      "html": "<div class='kicker pop'>THE GIRLS · #11</div><div class='big huge tilt pop' style='font-size:240px'>KAREN</div><div class='chip w pop'>1 BALL · 1 WALL</div>"
+    },
+    {
+      "say": "August two thousand three. Greg Glassman writes up a new drill: the wall-ball shot.",
+      "caption": "Aug 2003: Greg Glassman writes up a new drill: the wall-ball shot.",
+      "html": "<div class='big mid white tilt pop'>AUG 2003</div><div class='card pop'><div class='label'>CROSSFIT JOURNAL · GREG GLASSMAN</div><div class='big small'>THE WALL-BALL SHOT</div></div>"
+    },
+    {
+      "say": "In his words: largely a front squat and push-press combination.",
+      "caption": "In his words: “largely a front squat and push-press combination.”",
+      "html": "<div class='label pop'>GREG GLASSMAN · 2003</div><div class='card pop'><div class='big small'>“LARGELY A FRONT SQUAT AND PUSH&#8209;PRESS COMBINATION.”</div></div><div class='row'><div class='chip w pop'>SQUAT</div><div class='chip pop'>THROW</div></div>"
+    },
+    {
+      "say": "A twenty-pound Dynamax ball. A target ten feet up.",
+      "caption": "A 20-lb Dynamax ball. A target 10 feet up.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>BALL</div><div class='big small'>20 LB</div></div><div class='card pop'><div class='label'>TARGET</div><div class='big small'>10 FT</div></div></div><div class='big mid tilt pop'>DYNAMAX</div>"
+    },
+    {
+      "say": "November two thousand four. The CrossFit Journal introduces six new Girls.",
+      "caption": "Nov 2004: the CrossFit Journal introduces six new Girls.",
+      "html": "<div class='big mid white tilt pop'>NOV 2004</div><div class='label pop'>“THE NEW GIRLS” · ISSUE 27</div><div class='row'><div class='chip w pop'>ISABEL</div><div class='chip w pop'>JACKIE</div><div class='chip pop'>KAREN</div></div><div class='row'><div class='chip w pop'>LINDA</div><div class='chip w pop'>MARY</div><div class='chip w pop'>NANCY</div></div>"
+    },
+    {
+      "say": "Karen is the simplest. One hundred fifty wall-ball shots, for time. Full squat every rep.",
+      "caption": "Karen is the simplest: 150 wall-ball shots, for time. Full squat every rep.",
+      "html": "<div class='big huge tilt pop'>150</div><div class='label pop'>WALL-BALL SHOTS · FOR TIME</div><div class='chip w pop'>FULL SQUAT EVERY REP</div>"
+    },
+    {
+      "say": "The journal said: simple and elegant, Karen has the effect of three girls.",
+      "caption": "The Journal: “Simple and elegant, Karen has the effect of three girls.”",
+      "html": "<div class='card pop'><div class='label'>CROSSFIT JOURNAL · 2004</div><div class='big small'>“SIMPLE AND ELEGANT, KAREN HAS THE EFFECT OF THREE GIRLS.”</div></div>"
+    },
+    {
+      "say": "The mark to beat back then: Mike Weaver, four minutes fifty-two.",
+      "caption": "The mark to beat back then: Mike Weaver, 4:52.",
+      "html": "<div class='label pop'>THE MARK TO BEAT</div><div class='big huge tilt pop'>4:52</div><div class='chip w pop'>MIKE WEAVER</div>"
+    },
+    {
+      "say": "Today, elite athletes go under five minutes. Most need ten to twelve.",
+      "caption": "Today: elite under 5 minutes. Most need 10 to 12.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>ELITE · MIN</div><div class='big small'>&lt;5</div></div><div class='card pop'><div class='label'>AVERAGE · MIN</div><div class='big small'>10–12</div></div></div><div class='big mid tilt pop'>DON'T DROP IT</div>"
+    },
+    {
+      "say": "The Girls, number eleven. How many breaks do you take in Karen?",
+      "caption": "The Girls #11. How many breaks do you take in Karen?",
+      "html": "<div class='kicker pop'>THE GIRLS · #11</div><div class='big mid tilt pop'>HOW MANY BREAKS IN KAREN?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "150 WALL-BALL SHOTS",
+    "title": "KAREN",
+    "size": 240,
+    "sub": "THE GIRLS · #11"
+  }
+}
