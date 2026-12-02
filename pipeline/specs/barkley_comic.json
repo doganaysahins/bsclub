@@ -1,0 +1,63 @@
+{
+ "slug": "barkley_comic",
+ "video_path": "videos/barkley_comic.mp4",
+ "cover_path": "covers/tile_barkley.jpg",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "say": "The world's most brutal ultramarathon was inspired by a prison break.",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #11</div><div class='big mid tilt pop'>BARKLEY</div><div class='chip w pop'>A PRISON BREAK STORY</div>"
+  },
+  {
+   "say": "Nineteen seventy-seven. James Earl Ray escapes a Tennessee prison.",
+   "caption": "1977. James Earl Ray escapes a Tennessee prison.",
+   "html": "<div class='label pop'>TENNESSEE · 1977</div><div class='big mid white tilt pop'>ESCAPE</div><div class='chip w pop'>BRUSHY MOUNTAIN PRISON</div>"
+  },
+  {
+   "say": "About fifty-four hours on the run, and he barely gets anywhere.",
+   "caption": "About 54 hours on the run, and he barely gets anywhere.",
+   "html": "<div class='card pop'><div class='label'>ON THE RUN</div><div class='big small'>~54 HRS</div></div><div class='strike pop'>VERY FAR</div>"
+  },
+  {
+   "say": "Race director Lazarus Lake scoffs: he could do at least a hundred miles.",
+   "caption": "Race director Lazarus Lake scoffs: he could do at least 100 miles.",
+   "html": "<div class='label pop'>LAZARUS LAKE</div><div class='big tilt pop' style='font-size:190px'>100 MI</div><div class='chip w pop'>\"AT LEAST\"</div>"
+  },
+  {
+   "say": "Nineteen eighty-six: the first Barkley, named after his neighbor Barry Barkley.",
+   "caption": "1986: the first Barkley, named after his neighbor Barry Barkley.",
+   "html": "<div class='label pop'>1986</div><div class='big mid white tilt pop'>BARKLEY</div><div class='chip w pop'>NEIGHBOR BARRY BARKLEY</div>"
+  },
+  {
+   "say": "Five loops, a hundred miles, sixty hours. Entry: one dollar sixty and a license plate.",
+   "caption": "5 loops, 100 miles, 60 hours. Entry: $1.60 and a license plate.",
+   "html": "<div class='row'><div class='card pop'><div class='label'>LOOPS</div><div class='big small'>5</div></div><div class='card pop'><div class='label'>LIMIT</div><div class='big small'>60H</div></div></div><div class='chip w pop'>$1.60 + LICENSE PLATE</div>"
+  },
+  {
+   "say": "The start signal? Laz lights a cigarette.",
+   "html": "<div class='label pop'>THE START GUN</div><div class='big tilt pop' style='font-size:150px'>CIGARETTE</div>"
+  },
+  {
+   "say": "Nobody finished until nineteen ninety-five: Britain's Mark Williams.",
+   "caption": "Nobody finished until 1995: Britain's Mark Williams.",
+   "html": "<div class='label pop'>FIRST FINISHER · 1995</div><div class='big mid white tilt pop'>M. WILLIAMS</div><div class='card pop'><div class='label'>TIME</div><div class='big small'>59:28</div></div>"
+  },
+  {
+   "say": "Twenty twenty-four: Jasmin Paris, first woman to finish, with ninety-nine seconds left.",
+   "caption": "2024: Jasmin Paris, first woman to finish, with 99 seconds left.",
+   "html": "<div class='label pop'>2024 · FIRST WOMAN</div><div class='big mid tilt pop'>JASMIN PARIS</div><div class='chip w pop'>99 SECONDS TO SPARE</div>"
+  },
+  {
+   "say": "Running Backstories, number eleven. Would you pay one dollar sixty for this?",
+   "caption": "Running Backstories #11. Would you pay $1.60 for this? 👇",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #11</div><div class='big mid tilt pop'>$1.60?</div><div class='logo pop'>Bc<i>.</i></div>"
+  }
+ ],
+ "cover": {
+  "kicker": "BORN FROM A PRISON BREAK",
+  "title": "BARKLEY",
+  "sub": "RUNNING BACKSTORIES · #11",
+  "size": 180
+ }
+}
