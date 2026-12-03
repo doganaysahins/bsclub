@@ -1,0 +1,56 @@
+{
+  "slug": "nancy_comic",
+  "video_path": "videos/nancy_comic.mp4",
+  "cover_path": "covers/tile_nancy.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Two kilometers of running. Seventy-five overhead squats. Meet Nancy. She turns twenty-two this Saturday.",
+      "caption": "2 km of running. 75 overhead squats. Meet Nancy. She turns 22 this Saturday.",
+      "html": "<div class='kicker pop'>THE GIRLS · #12</div><div class='big huge tilt pop' style='font-size:230px'>NANCY</div><div class='chip w pop'>RUN · SQUAT · REPEAT</div>"
+    },
+    {
+      "say": "November two thousand four. The CrossFit Journal introduces six new Girls.",
+      "caption": "Nov 2004: the CrossFit Journal introduces six new Girls.",
+      "html": "<div class='big mid white tilt pop'>NOV 2004</div><div class='label pop'>“THE NEW GIRLS” · ISSUE 27</div><div class='row'><div class='chip w pop'>ISABEL</div><div class='chip w pop'>JACKIE</div><div class='chip w pop'>KAREN</div></div><div class='row'><div class='chip w pop'>LINDA</div><div class='chip w pop'>MARY</div><div class='chip pop'>NANCY</div></div>"
+    },
+    {
+      "say": "Five rounds for time. Run four hundred meters, then fifteen overhead squats at ninety-five pounds.",
+      "caption": "5 rounds, for time: run 400 m, then 15 overhead squats at 95 lb.",
+      "html": "<div class='big huge tilt pop'>5×</div><div class='row'><div class='card pop'><div class='label'>RUN</div><div class='big small'>400&nbsp;M</div></div><div class='card pop'><div class='label'>OVERHEAD SQUAT · 95 LB</div><div class='big small'>15&nbsp;REPS</div></div></div>"
+    },
+    {
+      "say": "The Journal's warning: finesse and control at high heart rate is critical. Nancy demands it.",
+      "caption": "The Journal: “Finesse and control at high heart rate is critical. Nancy demands it.”",
+      "html": "<div class='label pop'>CROSSFIT JOURNAL · 2004</div><div class='card pop'><div class='big small'>“FINESSE AND CONTROL AT HIGH HEART RATE IS CRITICAL.”</div></div><div class='chip w pop'>“NANCY” DEMANDS IT.</div>"
+    },
+    {
+      "say": "December fifth, two thousand four. Nancy is the workout of the day for the first time.",
+      "caption": "Dec 5, 2004: Nancy is the Workout of the Day for the first time.",
+      "html": "<div class='big mid white tilt pop'>DEC 5, 2004</div><div class='card pop'><div class='label'>CROSSFIT.COM · WOD 041205</div><div class='big small'>“NANCY”</div></div>"
+    },
+    {
+      "say": "The day before? A rest day. You'll need it.",
+      "caption": "The day before? A rest day. You'll need it.",
+      "html": "<div class='label pop'>SATURDAY 041204</div><div class='big huge tilt pop' style='font-size:200px'>REST</div><div class='chip w pop'>YOU'LL NEED IT</div>"
+    },
+    {
+      "say": "Today, elite athletes finish under twelve minutes. The average is fifteen to eighteen.",
+      "caption": "Today: elite under 12 minutes. Average 15 to 18.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>ELITE · MIN</div><div class='big small'>&lt;12</div></div><div class='card pop'><div class='label'>AVERAGE · MIN</div><div class='big small'>15–18</div></div></div><div class='row'><div class='chip w pop'>MEN&nbsp;95&nbsp;LB</div><div class='chip w pop'>WOMEN&nbsp;65&nbsp;LB</div></div>"
+    },
+    {
+      "say": "The Girls, number twelve. What breaks you in Nancy: the runs, or the squats?",
+      "caption": "The Girls #12. What breaks you in Nancy: the runs or the squats?",
+      "html": "<div class='kicker pop'>THE GIRLS · #12</div><div class='big mid tilt pop'>RUNS<br>OR SQUATS?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "RUN · OVERHEAD SQUAT",
+    "title": "NANCY",
+    "size": 230,
+    "sub": "THE GIRLS · #12"
+  }
+}
