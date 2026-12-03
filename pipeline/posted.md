@@ -31,9 +31,10 @@
 | 2026-12-01 | The Girls #10 | Annie (first programmed Sept 7, 2005; 50-40-30-20-10 DU + sit-ups; named after Annie Sakamoto; Nasty Girls 9:47) | annie_comic.mp4 | 18061877579568181 |
 | 2026-12-02 | Running #11 | Barkley Marathons origin (James Earl Ray 1977 escape ~54 h; Laz "at least 100 miles"; 1986; named for Barry Barkley; $1.60 + plate; cigarette start; Mark Williams 1995 first finisher; Jasmin Paris 2024 first woman, 99 s) | barkley_comic.mp4 | 18116997884150049 |
 | 2026-12-02 | The Girls #11 | Karen (wall-ball shot written up by Glassman, CF Journal Aug 2003; 20-lb Dynamax, 10-ft target; "The New Girls" CFJ #27 Nov 2004 with Isabel/Jackie/Linda/Mary/Nancy; 150 shots; Mike Weaver 4:52) | karen_comic.mp4 | 18181526053453878 |
+| 2026-12-03 | Running #12 | Comrades Marathon origin (Vic Clapham, 8th SA Infantry, 2,700+ km march in German East Africa; officials thought him "quite mad"; backed by Comrades of the Great War; May 24, 1921, 34 starters, 12 h limit, 16 finishers; Bill Rowan 8:59 → Bill Rowan medal) | comrades_comic.mp4 | 17963247093014258 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #12, Running Backstories #12
+- Next numbers: The Girls #12, Running Backstories #13
 - The Girls: Nancy, Jackie, Isabel, Linda, Mary, Kelly
-- Running: Comrades Marathon, why the track is 400 m, Spartathlon, Couch to 5K
+- Running: why the track is 400 m, Spartathlon, Couch to 5K
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
