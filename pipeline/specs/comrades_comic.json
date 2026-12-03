@@ -1,0 +1,62 @@
+{
+ "slug": "comrades_comic",
+ "video_path": "videos/comrades_comic.mp4",
+ "cover_path": "covers/tile_comrades.jpg",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "say": "About ninety kilometers, twenty thousand runners, and it started as a war memorial.",
+   "caption": "About 90 km, 20,000 runners, and it started as a war memorial.",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #12</div><div class='big mid tilt pop'>COMRADES</div><div class='chip w pop'>A WAR MEMORIAL YOU RUN</div>"
+  },
+  {
+   "say": "World War One. South African soldier Vic Clapham marches across German East Africa.",
+   "caption": "World War I. South African soldier Vic Clapham marches across German East Africa.",
+   "html": "<div class='label pop'>WORLD WAR I</div><div class='big mid white tilt pop'>VIC CLAPHAM</div><div class='chip w pop'>8TH S.A. INFANTRY</div>"
+  },
+  {
+   "say": "More than two thousand seven hundred kilometers on foot.",
+   "caption": "More than 2,700 km on foot.",
+   "html": "<div class='card pop'><div class='label'>ON FOOT</div><div class='big small'>2,700+ KM</div></div><div class='chip w pop'>GERMAN EAST AFRICA</div>"
+  },
+  {
+   "say": "Back home, he wants a memorial to his fallen comrades: a race, Pietermaritzburg to Durban.",
+   "html": "<div class='label pop'>THE MEMORIAL</div><div class='big tilt pop' style='font-size:130px'>A RACE</div><div class='label pop'>PIETERMARITZBURG → DURBAN</div>"
+  },
+  {
+   "say": "Athletics officials say no. Reportedly, they think he's quite mad.",
+   "html": "<div class='label pop'>THE OFFICIALS</div><div class='strike pop'>APPROVED</div><div class='big mid white tilt pop'>\"MAD\"</div>"
+  },
+  {
+   "say": "Veterans of the Comrades of the Great War back him instead, and give the race its name.",
+   "html": "<div class='label pop'>VETERANS SAY YES</div><div class='big mid tilt pop'>COMRADES</div><div class='chip w pop'>OF THE GREAT WAR</div>"
+  },
+  {
+   "say": "May twenty-fourth, nineteen twenty-one. Thirty-four runners start outside Pietermaritzburg City Hall.",
+   "caption": "May 24, 1921. 34 runners start outside Pietermaritzburg City Hall.",
+   "html": "<div class='label pop'>MAY 24, 1921</div><div class='row'><div class='card pop'><div class='label'>STARTERS</div><div class='big small'>34</div></div><div class='card pop'><div class='label'>LIMIT</div><div class='big small'>12H</div></div></div>"
+  },
+  {
+   "say": "Only sixteen make it to Durban.",
+   "caption": "Only 16 make it to Durban.",
+   "html": "<div class='label pop'>FINISHERS</div><div class='big huge white tilt pop'>16</div>"
+  },
+  {
+   "say": "Bill Rowan wins in eight hours fifty-nine. Today, every sub-nine finisher earns the Bill Rowan medal.",
+   "caption": "Bill Rowan wins in 8:59. Today, every sub-9 finisher earns the Bill Rowan medal.",
+   "html": "<div class='label pop'>FIRST WINNER</div><div class='big mid tilt pop'>BILL ROWAN</div><div class='card pop'><div class='label'>TIME</div><div class='big small'>8:59</div></div>"
+  },
+  {
+   "say": "Running Backstories, number twelve. Could you run it in twelve hours?",
+   "caption": "Running Backstories #12. Could you run it in 12 hours? 👇",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #12</div><div class='big mid tilt pop'>12 HOURS?</div><div class='logo pop'>Bc<i>.</i></div>"
+  }
+ ],
+ "cover": {
+  "kicker": "BORN AS A WAR MEMORIAL",
+  "title": "COMRADES",
+  "sub": "RUNNING BACKSTORIES · #12",
+  "size": 160
+ }
+}
