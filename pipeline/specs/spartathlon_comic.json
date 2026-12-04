@@ -1,0 +1,62 @@
+{
+ "slug": "spartathlon_comic",
+ "video_path": "videos/spartathlon_comic.mp4",
+ "cover_path": "covers/tile_spartathlon.jpg",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "say": "Two hundred forty-six kilometers in thirty-six hours. It started with one line from Herodotus.",
+   "caption": "246 km in 36 hours. It started with one line from Herodotus.",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #13</div><div class='big tilt pop' style='font-size:118px'>SPARTATHLON</div><div class='chip w pop'>ATHENS → SPARTA</div>"
+  },
+  {
+   "say": "Before the Battle of Marathon, Athens sends Pheidippides to Sparta for help.",
+   "html": "<div class='label pop'>490 BC · BEFORE MARATHON</div><div class='big white tilt pop' style='font-size:110px'>PHEIDIPPIDES</div><div class='chip w pop'>SENT TO SPARTA FOR HELP</div>"
+  },
+  {
+   "say": "Herodotus says he got there the very next day.",
+   "html": "<div class='label pop'>HERODOTUS</div><div class='card pop'><div class='big small'>\"THE VERY<br>NEXT DAY\"</div></div>"
+  },
+  {
+   "say": "Nineteen eighty-two. RAF Wing Commander John Foden asks: could a modern runner do it in thirty-six hours?",
+   "caption": "1982. RAF Wing Commander John Foden asks: could a modern runner do it in 36 hours?",
+   "html": "<div class='label pop'>1982 · RAF WING COMMANDER</div><div class='big mid white tilt pop'>JOHN FODEN</div><div class='chip w pop'>36 HOURS?</div>"
+  },
+  {
+   "say": "October eighth. Five RAF officers set off from Athens.",
+   "caption": "October 8. Five RAF officers set off from Athens.",
+   "html": "<div class='label pop'>OCTOBER 8, 1982</div><div class='card pop'><div class='label'>RAF OFFICERS</div><div class='big small'>5</div></div><div class='chip w pop'>START: ATHENS</div>"
+  },
+  {
+   "say": "Three reach Leonidas's statue in Sparta, all under forty hours.",
+   "caption": "Three reach Leonidas's statue in Sparta, all under 40 hours.",
+   "html": "<div class='label pop'>FINISH: LEONIDAS STATUE</div><div class='row'><div class='card pop'><div class='label'>FINISHED</div><div class='big small'>3</div></div><div class='card pop'><div class='label'>UNDER</div><div class='big small'>40H</div></div></div>"
+  },
+  {
+   "say": "A year later, it's a race. Forty-five runners from twelve countries.",
+   "caption": "A year later, it's a race. 45 runners from 12 countries.",
+   "html": "<div class='label pop'>1983 · THE FIRST RACE</div><div class='row'><div class='card pop'><div class='label'>RUNNERS</div><div class='big small'>45</div></div><div class='card pop'><div class='label'>COUNTRIES</div><div class='big small'>12</div></div></div>"
+  },
+  {
+   "say": "The winner: little-known Greek Yiannis Kouros, almost three hours clear. Some suspect he hitched a ride.",
+   "html": "<div class='label pop'>THE WINNER</div><div class='big mid tilt pop'>KOUROS</div><div class='chip w pop'>~3 HOURS CLEAR</div><div class='strike pop'>HITCHED A RIDE?</div>"
+  },
+  {
+   "say": "He came back in nineteen eighty-four and won again. Finishers still end at Leonidas, with a laurel wreath.",
+   "html": "<div class='label pop'>1984</div><div class='big mid white tilt pop'>WON AGAIN</div><div class='chip w pop'>LAUREL WREATH</div>",
+   "caption": "He came back in 1984 and won again. Finishers still end at Leonidas, with a laurel wreath."
+  },
+  {
+   "say": "Running Backstories, number thirteen. Could you make it in thirty-six hours?",
+   "caption": "Running Backstories #13. Could you make it in 36 hours? 👇",
+   "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #13</div><div class='big mid tilt pop'>36 HOURS?</div><div class='logo pop'>Bc<i>.</i></div>"
+  }
+ ],
+ "cover": {
+  "kicker": "ATHENS → SPARTA IN 36 HOURS",
+  "title": "SPARTATHLON",
+  "sub": "RUNNING BACKSTORIES · #13",
+  "size": 120
+ }
+}
