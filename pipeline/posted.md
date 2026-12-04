@@ -34,9 +34,10 @@
 | 2026-12-03 | Running #12 | Comrades Marathon origin (Vic Clapham, 8th SA Infantry, 2,700+ km march in German East Africa; officials thought him "quite mad"; backed by Comrades of the Great War; May 24, 1921, 34 starters, 12 h limit, 16 finishers; Bill Rowan 8:59 → Bill Rowan medal) | comrades_comic.mp4 | 17963247093014258 |
 | 2026-12-03 | The Girls #12 | Nancy (CFJ #27 "The New Girls" Nov 2004; 5 rds 400 m run + 15 OHS 95 lb; "Finesse and control at high heart rate is critical"; first WOD Dec 5, 2004 after a rest day; elite <12 min, avg 15–18) | nancy_comic.mp4 | 18102771125420577 |
 | 2026-12-04 | Running #13 | Spartathlon origin (Herodotus: Pheidippides reached Sparta "the very next day"; RAF Wing Cdr John Foden; Oct 8, 1982, 5 RAF officers start, 3 finish under 40 h; 1983 first race 45 runners / 12 countries; Kouros won by ~3 h, ride suspicions; won again 1984; 246 km, 36 h limit) | spartathlon_comic.mp4 | 18021806228993551 |
+| 2026-12-04 | The Girls #13 | Jackie (CFJ #27 "The New Girls" Nov 2004; 1,000 m row + 50 thrusters 45 lb + 30 pull-ups; "Not everyone has a rower, but 'Jackie' is reason enough to buy one"; first WOD Aug 3, 2005 (050803); 2022 Games Event 13 "Jackie Pro" 95/65 lb + 30 bar MU, Đukić 7:59, Campbell 8:29; avg ~10 min, elite <7) | jackie_comic.mp4 | 18075474920499511 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #13, Running Backstories #14
-- The Girls: Jackie, Isabel, Linda, Mary, Kelly
+- Next numbers: The Girls #14, Running Backstories #14
+- The Girls: Isabel, Linda, Mary, Kelly
 - Running: why the track is 400 m, Couch to 5K
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
