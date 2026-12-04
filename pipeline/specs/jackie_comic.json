@@ -1,0 +1,61 @@
+{
+  "slug": "jackie_comic",
+  "video_path": "videos/jackie_comic.mp4",
+  "cover_path": "covers/tile_jackie.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "A row, fifty thrusters, thirty pull-ups. Meet Jackie.",
+      "caption": "A row, 50 thrusters, 30 pull-ups. Meet Jackie.",
+      "html": "<div class='kicker pop'>THE GIRLS · #13</div><div class='big huge tilt pop' style='font-size:220px'>JACKIE</div><div class='chip w pop'>ROW · THRUST · PULL</div>"
+    },
+    {
+      "say": "November two thousand four. The CrossFit Journal adds six new Girls.",
+      "caption": "Nov 2004: the CrossFit Journal adds six new Girls.",
+      "html": "<div class='big mid white tilt pop'>NOV 2004</div><div class='label pop'>“THE NEW GIRLS” · ISSUE 27</div><div class='row'><div class='chip w pop'>ISABEL</div><div class='chip pop'>JACKIE</div><div class='chip w pop'>KAREN</div></div><div class='row'><div class='chip w pop'>LINDA</div><div class='chip w pop'>MARY</div><div class='chip w pop'>NANCY</div></div>"
+    },
+    {
+      "say": "Row one thousand meters, fifty thrusters at forty-five pounds, thirty pull-ups. For time.",
+      "caption": "Row 1,000 m, 50 thrusters at 45 lb, 30 pull-ups. For time.",
+      "html": "<div class='label pop'>FOR TIME</div><div class='card pop'><div class='label'>ROW</div><div class='big small'>1,000&nbsp;M</div></div><div class='card pop'><div class='label'>THRUSTER · 45 LB</div><div class='big small'>50&nbsp;REPS</div></div><div class='card pop'><div class='label'>PULL-UPS</div><div class='big small'>30&nbsp;REPS</div></div>"
+    },
+    {
+      "say": "The pitch: not everyone has a rower, but Jackie is reason enough to buy one.",
+      "caption": "The Journal: “Not everyone has a rower, but ‘Jackie’ is reason enough to buy one.”",
+      "html": "<div class='label pop'>CROSSFIT JOURNAL · 2004</div><div class='card pop'><div class='big small'>“NOT EVERYONE HAS A ROWER…”</div></div><div class='chip w pop'>“JACKIE” IS REASON ENOUGH TO BUY ONE.</div>"
+    },
+    {
+      "say": "August third, two thousand five. Her first workout of the day on CrossFit dot com.",
+      "caption": "Aug 3, 2005: her first Workout of the Day on CrossFit.com.",
+      "html": "<div class='big mid white tilt pop'>AUG 3, 2005</div><div class='card pop'><div class='label'>CROSSFIT.COM · WOD 050803</div><div class='big small'>“JACKIE”</div></div><div class='chip w pop'>POST TIME TO COMMENTS</div>"
+    },
+    {
+      "say": "Twenty twenty-two Games: Jackie Pro. Ninety-five pound thrusters, thirty bar muscle-ups.",
+      "caption": "2022 Games: “Jackie Pro.” 95 lb thrusters, 30 bar muscle-ups.",
+      "html": "<div class='label pop'>2022 CROSSFIT GAMES · EVENT 13</div><div class='big mid tilt pop'>JACKIE PRO</div><div class='chip w pop'>THRUSTERS 95&nbsp;/&nbsp;65&nbsp;LB</div><div class='chip w pop'>30&nbsp;BAR&nbsp;MUSCLE&#8209;UPS</div>"
+    },
+    {
+      "say": "Lazar Djukich wins in seven fifty-nine. Lucy Campbell, eight twenty-nine.",
+      "caption": "Lazar Đukić wins in 7:59. Lucy Campbell, 8:29.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>MEN · LAZAR ĐUKIĆ</div><div class='big small'>7:59</div></div></div><div class='row'><div class='card pop'><div class='label'>WOMEN · LUCY CAMPBELL</div><div class='big small'>8:29</div></div></div>"
+    },
+    {
+      "say": "The original? About ten minutes on average. Elite, under seven.",
+      "caption": "The original? About 10 minutes on average. Elite: under 7.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>AVERAGE · MIN</div><div class='big small'>~10</div></div><div class='card pop'><div class='label'>ELITE · MIN</div><div class='big small'>&lt;7</div></div></div><div class='row'><div class='chip w pop'>MEN&nbsp;45&nbsp;LB</div><div class='chip w pop'>WOMEN&nbsp;35&nbsp;LB</div></div>"
+    },
+    {
+      "say": "The Girls, number thirteen. Where does Jackie get you: row, thrusters, or pull-ups?",
+      "caption": "The Girls #13. Where does Jackie get you: row, thrusters or pull-ups?",
+      "html": "<div class='kicker pop'>THE GIRLS · #13</div><div class='big mid tilt pop'>ROW, THRUST<br>OR PULL?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "ROW · THRUSTER · PULL-UP",
+    "title": "JACKIE",
+    "size": 220,
+    "sub": "THE GIRLS · #13"
+  }
+}
