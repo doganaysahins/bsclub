@@ -1,0 +1,61 @@
+{
+  "slug": "isabel_comic",
+  "video_path": "videos/isabel_comic.mp4",
+  "cover_path": "covers/tile_isabel.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "One barbell. One movement. Thirty snatches. Meet Isabel.",
+      "caption": "One barbell. One movement. 30 snatches. Meet Isabel.",
+      "html": "<div class='kicker pop'>THE GIRLS · #14</div><div class='big huge tilt pop' style='font-size:210px'>ISABEL</div><div class='chip w pop'>30 SNATCHES</div>"
+    },
+    {
+      "say": "November two thousand four. The CrossFit Journal introduces six new Girls.",
+      "caption": "Nov 2004: the CrossFit Journal introduces six new Girls.",
+      "html": "<div class='big mid white tilt pop'>NOV 2004</div><div class='label pop'>“THE NEW GIRLS” · ISSUE 27</div><div class='row'><div class='chip pop'>ISABEL</div><div class='chip w pop'>JACKIE</div><div class='chip w pop'>KAREN</div></div><div class='row'><div class='chip w pop'>LINDA</div><div class='chip w pop'>MARY</div><div class='chip w pop'>NANCY</div></div>"
+    },
+    {
+      "say": "Her entry is one line: snatch, one hundred thirty-five pounds, thirty reps for time.",
+      "caption": "Her entry is one line: snatch 135 lb, 30 reps for time.",
+      "html": "<div class='label pop'>CROSSFIT JOURNAL · 2004</div><div class='card pop'><div class='label'>SNATCH · 135 LB</div><div class='big small'>30&nbsp;REPS</div></div><div class='chip w pop'>FOR TIME</div>"
+    },
+    {
+      "say": "And one line of commentary: this workout is clearly Grace's best friend.",
+      "caption": "And one line of commentary: “This workout is clearly Grace’s best friend.”",
+      "html": "<div class='label pop'>THE JOURNAL SAYS</div><div class='card pop'><div class='big small'>“CLEARLY GRACE’S BEST FRIEND.”</div></div>"
+    },
+    {
+      "say": "Grace is thirty clean and jerks at one thirty-five. Same weight, same reps. Different lift.",
+      "caption": "Grace: 30 clean & jerks at 135 lb. Same weight, same reps. Different lift.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>GRACE</div><div class='big small'>CLEAN &amp; JERK</div></div></div><div class='row'><div class='card pop'><div class='label'>ISABEL</div><div class='big small'>SNATCH</div></div></div><div class='chip w pop'>30 × 135&nbsp;LB · BOTH</div>"
+    },
+    {
+      "say": "CrossFit calls it one of the fastest benchmarks. Their tip: finish all thirty in under seven minutes.",
+      "caption": "CrossFit calls it one of the fastest benchmarks. Tip: finish all 30 in under 7 minutes.",
+      "html": "<div class='label pop'>ONE OF THE FASTEST BENCHMARKS</div><div class='big huge tilt pop' style='font-size:200px'>&lt;7:00</div><div class='chip w pop'>MEN 135 · WOMEN 95&nbsp;LB</div>"
+    },
+    {
+      "say": "Twenty twelve: Isabel shows up at the CrossFit Games.",
+      "caption": "2012: Isabel shows up at the CrossFit Games.",
+      "html": "<div class='big mid white tilt pop'>2012</div><div class='card pop'><div class='label'>CROSSFIT GAMES · EVENT</div><div class='big small'>“ISABEL”</div></div><div class='chip w pop'>135&nbsp;/&nbsp;95&nbsp;LB</div>"
+    },
+    {
+      "say": "Twenty twenty-five: she comes back heavier. Two twenty-five for men, one fifty-five for women.",
+      "caption": "2025: she comes back heavier. 225 lb for men, 155 lb for women.",
+      "html": "<div class='label pop'>2025 SEMIFINAL SEASON</div><div class='big mid tilt pop'>HEAVY ISABEL</div><div class='row'><div class='card pop'><div class='label'>MEN</div><div class='big small'>225&nbsp;LB</div></div><div class='card pop'><div class='label'>WOMEN</div><div class='big small'>155&nbsp;LB</div></div></div>"
+    },
+    {
+      "say": "The Girls, number fourteen. Grace or her best friend: which one hurts more?",
+      "caption": "The Girls #14. Grace or her best friend: which one hurts more?",
+      "html": "<div class='kicker pop'>THE GIRLS · #14</div><div class='big mid tilt pop'>GRACE OR<br>ISABEL?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "30 SNATCHES · 135 LB",
+    "title": "ISABEL",
+    "size": 210,
+    "sub": "THE GIRLS · #14"
+  }
+}
