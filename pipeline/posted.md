@@ -36,9 +36,10 @@
 | 2026-12-04 | Running #13 | Spartathlon origin (Herodotus: Pheidippides reached Sparta "the very next day"; RAF Wing Cdr John Foden; Oct 8, 1982, 5 RAF officers start, 3 finish under 40 h; 1983 first race 45 runners / 12 countries; Kouros won by ~3 h, ride suspicions; won again 1984; 246 km, 36 h limit) | spartathlon_comic.mp4 | 18021806228993551 |
 | 2026-12-04 | The Girls #13 | Jackie (CFJ #27 "The New Girls" Nov 2004; 1,000 m row + 50 thrusters 45 lb + 30 pull-ups; "Not everyone has a rower, but 'Jackie' is reason enough to buy one"; first WOD Aug 3, 2005 (050803); 2022 Games Event 13 "Jackie Pro" 95/65 lb + 30 bar MU, Đukić 7:59, Campbell 8:29; avg ~10 min, elite <7) | jackie_comic.mp4 | 18075474920499511 |
 | 2026-12-05 | Running #14 | Couch to 5K origin (Josh Clark took up running after a 1990s breakup; written for his mom Nancy, first C25K runner; "no pain, no pain"; posted 1996 on his site Kick!; 9 weeks, 3 runs/wk, week 1 jog 1 min at a time → 5K no walking; NHS app 2016 with BBC/PHE; 10th birthday Apr 2026, 8M+ downloads) | couchto5k_comic.mp4 | 18024199169732266 |
+| 2026-12-05 | The Girls #14 | Isabel (CFJ #27 "The New Girls" Nov 2004; "Snatch 135 pounds, 30 reps for time"; "This workout is clearly Grace's (135X30 C&J for time) best friend."; CrossFit tip <7 min, women 95 lb; 2012 Games event; 2025 "Heavy Isabel" 225/155 lb) | isabel_comic.mp4 | 17988685932135505 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #14, Running Backstories #15
-- The Girls: Isabel, Linda, Mary, Kelly
+- Next numbers: The Girls #15, Running Backstories #15
+- The Girls: Linda, Mary, Kelly
 - Running: why the track is 400 m
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
