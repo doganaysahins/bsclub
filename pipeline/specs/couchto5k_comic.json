@@ -1,0 +1,65 @@
+{
+  "slug": "couchto5k_comic",
+  "video_path": "videos/couchto5k_comic.mp4",
+  "cover_path": "covers/tile_couchto5k.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "scenes": [
+    {
+      "say": "Millions learned to run with one free plan. It was written for the author's mom.",
+      "caption": "Millions learned to run with one free plan. It was written for the author's mom.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #14</div><div class='big tilt pop' style='font-size:180px'>COUCH TO 5K</div><div class='chip w pop'>WRITTEN FOR MOM</div>"
+    },
+    {
+      "say": "In the nineties, Josh Clark took up running after a bad breakup. He hated it at first.",
+      "caption": "1990s: Josh Clark took up running after a bad breakup. He hated it at first.",
+      "html": "<div class='label pop'>THE AUTHOR</div><div class='big mid tilt pop'>JOSH CLARK</div><div class='row'><div class='chip pop'>BAD BREAKUP</div><div class='chip w pop'>HATED RUNNING</div></div>"
+    },
+    {
+      "say": "Then his mom, Nancy, wanted to run too.",
+      "html": "<div class='label pop'>THE FIRST C25K RUNNER</div><div class='big mid white tilt pop'>MOM. NANCY.</div>"
+    },
+    {
+      "say": "So he flipped the old motto. No pain, no gain, became no pain, no pain.",
+      "caption": "So he flipped the old motto: \"no pain, no gain\" became \"no pain, no pain\".",
+      "html": "<div class='strike pop'>NO PAIN, NO GAIN</div><div class='big mid tilt pop'>NO PAIN, NO PAIN</div>"
+    },
+    {
+      "say": "Nineteen ninety-six. He posted a nine-week plan on his website. Couch to five K.",
+      "caption": "1996: he posted a 9-week plan on his website, Kick! Couch to 5K.",
+      "html": "<div class='big mid white tilt pop'>1996</div><div class='card pop'><div class='label'>POSTED ON HIS SITE · KICK!</div><div class='big small'>9-WEEK SCHEDULE</div></div>"
+    },
+    {
+      "say": "Three runs a week. Week one, jog one minute at a time.",
+      "caption": "3 runs a week. Week 1: jog 1 minute at a time.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>RUNS / WEEK</div><div class='big small'>3</div></div><div class='card pop'><div class='label'>WEEK 1 JOG</div><div class='big small'>1 MIN</div></div></div><div class='chip w pop'>THEN WALK</div>"
+    },
+    {
+      "say": "Week nine. Five K, no walking.",
+      "caption": "Week 9: 5K, no walking.",
+      "html": "<div class='label pop'>WEEK 9</div><div class='big huge tilt pop'>5K</div><div class='chip pop'>NO WALKING</div>"
+    },
+    {
+      "say": "In twenty sixteen, the NHS made it a free app.",
+      "caption": "2016: the NHS made it a free app (with the BBC and Public Health England).",
+      "html": "<div class='big mid white tilt pop'>2016</div><div class='card pop'><div class='label'>NHS · BBC · PHE</div><div class='big small'>FREE APP</div></div>"
+    },
+    {
+      "say": "This April it turned ten. Over eight million downloads.",
+      "caption": "April 2026: it turned 10. 8,000,000+ downloads.",
+      "html": "<div class='label pop'>APRIL 2026 · 10TH BIRTHDAY</div><div class='big tilt pop' style='font-size:200px'>8M+</div><div class='chip w pop'>DOWNLOADS</div>"
+    },
+    {
+      "say": "Running Backstories, number fourteen. Did Couch to five K get you running?",
+      "caption": "Running Backstories #14. Did Couch to 5K get you running?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #14</div><div class='big mid tilt pop'>DID C25K GET YOU RUNNING?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "WRITTEN FOR MOM",
+    "title": "COUCH TO 5K",
+    "sub": "RUNNING BACKSTORIES · #14",
+    "size": 180
+  },
+  "caption": "Millions of people learned to run with one free 9-week plan. It was written for one person: the author's mom. 🛋️➡️🏃\n\nAfter a bad breakup in the 1990s, Josh Clark took up running and hated it at first. When his mom, Nancy, wanted to run too, he threw out \"no pain, no gain\" and went with \"no pain, no pain\". In 1996 he posted a 9-week schedule on his website, Kick!: 3 runs a week, starting with just 1 minute of jogging at a time, building to 5K without a walking break. In 2016 the NHS, the BBC and Public Health England turned it into a free app. This April it turned 10, with 8 million+ downloads.\n\nRunning Backstories #14. Did Couch to 5K get you running? 👇\n\n#couchto5k #c25k #beginnerrunner #running #5k #runningcommunity #runninghistory #backstoryclub"
+}
