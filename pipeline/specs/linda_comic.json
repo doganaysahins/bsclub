@@ -1,0 +1,61 @@
+{
+  "slug": "linda_comic",
+  "video_path": "videos/linda_comic.mp4",
+  "cover_path": "covers/tile_linda.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Three barbells. Fifty-five reps on each one. Meet Linda.",
+      "caption": "3 barbells. 55 reps on each one. Meet Linda.",
+      "html": "<div class='kicker pop'>THE GIRLS · #15</div><div class='big huge tilt pop' style='font-size:220px'>LINDA</div><div class='chip w pop'>3 BARS · 55 REPS EACH</div>"
+    },
+    {
+      "say": "July fifth, two thousand three. A new workout hits CrossFit dot com. No name yet.",
+      "caption": "July 5, 2003: a new workout hits CrossFit.com. No name yet.",
+      "html": "<div class='big mid white tilt pop'>JULY 5, 2003</div><div class='label pop'>CROSSFIT.COM · WOD</div><div class='card pop'><div class='big small'>NO NAME YET</div></div>"
+    },
+    {
+      "say": "Deadlift one and a half times your bodyweight. Bench your bodyweight. Clean three quarters of it.",
+      "caption": "Deadlift 1.5× bodyweight. Bench bodyweight. Clean ¾ of it.",
+      "html": "<div class='label pop'>THE RECIPE</div><div class='card pop'><div class='label'>DEADLIFT</div><div class='big small'>1.5 × BW</div></div><div class='card pop'><div class='label'>BENCH PRESS</div><div class='big small'>1 × BW</div></div><div class='card pop'><div class='label'>CLEAN</div><div class='big small'>¾ × BW</div></div>"
+    },
+    {
+      "say": "Ten reps of each. Then nine. Then eight. All the way down to one, for time.",
+      "caption": "10 reps of each. Then 9. Then 8. All the way down to 1, for time.",
+      "html": "<div class='big mid tilt pop'>10-9-8-7-6</div><div class='big mid white tilt pop'>5-4-3-2-1</div><div class='chip w pop'>FOR TIME</div>"
+    },
+    {
+      "say": "September twenty-third, two thousand four. Athletes name it the toughest workout to date.",
+      "caption": "Sept 23, 2004: athletes name it the toughest workout to date.",
+      "html": "<div class='big mid white tilt pop'>SEPT 23, 2004</div><div class='label pop'>THE ATHLETES' VERDICT</div><div class='card pop'><div class='big small'>“THE TOUGHEST WOD TO DATE”</div></div>"
+    },
+    {
+      "say": "One of them, Scott Kustes, gave it a nickname: the Three Bars of Death.",
+      "caption": "One of them, Scott Kustes, gave it a nickname: “Three Bars of Death.”",
+      "html": "<div class='label pop'>SCOTT KUSTES CALLS IT</div><div class='big mid tilt pop'>THREE BARS<br>OF DEATH</div>"
+    },
+    {
+      "say": "November two thousand four. The CrossFit Journal makes it official: Linda, one of six new Girls.",
+      "caption": "Nov 2004: the CrossFit Journal makes it official: Linda, one of six new Girls.",
+      "html": "<div class='big mid white tilt pop'>NOV 2004</div><div class='label pop'>“THE NEW GIRLS” · ISSUE 27</div><div class='row'><div class='chip w pop'>ISABEL</div><div class='chip w pop'>JACKIE</div><div class='chip w pop'>KAREN</div></div><div class='row'><div class='chip pop'>LINDA</div><div class='chip w pop'>MARY</div><div class='chip w pop'>NANCY</div></div>"
+    },
+    {
+      "say": "Today CrossFit says elite athletes finish in under ten minutes. The average is about fifteen.",
+      "caption": "Today CrossFit says elite athletes finish in under 10 minutes. The average is about 15.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>ELITE</div><div class='big small'>&lt;10:00</div></div><div class='card pop'><div class='label'>AVERAGE</div><div class='big small'>~15:00</div></div></div><div class='chip w pop'>165 REPS TOTAL</div>"
+    },
+    {
+      "say": "The Girls, number fifteen. Which bar would break you first?",
+      "caption": "The Girls #15. Which bar would break you first?",
+      "html": "<div class='kicker pop'>THE GIRLS · #15</div><div class='big mid tilt pop'>WHICH BAR<br>BREAKS YOU?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "THE THREE BARS OF DEATH",
+    "title": "LINDA",
+    "size": 220,
+    "sub": "THE GIRLS · #15"
+  }
+}
