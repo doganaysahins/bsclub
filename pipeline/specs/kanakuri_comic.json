@@ -1,0 +1,63 @@
+{
+  "slug": "kanakuri_comic",
+  "video_path": "videos/kanakuri_comic.mp4",
+  "cover_path": "covers/tile_kanakuri.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "scenes": [
+    {
+      "say": "He started an Olympic marathon in nineteen twelve, and finished it in nineteen sixty-seven.",
+      "caption": "He started an Olympic marathon in 1912, and finished it in 1967.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #15</div><div class='big tilt pop' style='font-size:230px'>54 YEARS</div><div class='chip w pop'>ONE MARATHON</div>"
+    },
+    {
+      "say": "Stockholm Olympics. July fourteenth, nineteen twelve.",
+      "caption": "Stockholm Olympics. July 14, 1912.",
+      "html": "<div class='big mid white tilt pop'>JULY 14, 1912</div><div class='card pop'><div class='label'>OLYMPIC MARATHON</div><div class='big small'>STOCKHOLM</div></div>"
+    },
+    {
+      "say": "Shizo Kanakuri ran for Japan, at its first Olympics.",
+      "html": "<div class='label pop'>THE RUNNER</div><div class='big mid tilt pop'>SHIZO KANAKURI</div><div class='chip pop'>JAPAN'S FIRST OLYMPICS</div>"
+    },
+    {
+      "say": "It hit thirty-two degrees. About half the field dropped out.",
+      "caption": "It hit 32°C. About half the field dropped out.",
+      "html": "<div class='big huge tilt pop'>32°C</div><div class='chip w pop'>HALF THE FIELD DROPS OUT</div>"
+    },
+    {
+      "say": "Kanakuri stopped. A Swedish family gave him juice, buns and a rest.",
+      "html": "<div class='label pop'>MID-RACE STOP</div><div class='row'><div class='chip pop'>JUICE</div><div class='chip w pop'>BUNS</div><div class='chip pop'>REST</div></div><div class='big mid tilt pop'>DNF</div>"
+    },
+    {
+      "say": "Embarrassed, he quietly went home to Japan.",
+      "html": "<div class='strike pop'>FINISH LINE</div><div class='big mid tilt pop'>BACK TO JAPAN</div><div class='label pop'>NO GOODBYES</div>"
+    },
+    {
+      "say": "In nineteen sixty-seven, Swedish TV invited him back, at seventy-five.",
+      "caption": "In 1967, Swedish TV invited him back, at 75.",
+      "html": "<div class='label pop'>SWEDISH TV CALLS</div><div class='big mid tilt pop'>COME FINISH IT</div><div class='chip w pop'>AGE 75</div>"
+    },
+    {
+      "say": "March twentieth, he finished. Official time: fifty-four years, two hundred forty-nine days, and five and a half hours.",
+      "caption": "March 20, 1967. Official time: 54 years, 249 days, 5:32:20.3",
+      "html": "<div class='label pop'>OFFICIAL TIME</div><div class='row'><div class='card pop'><div class='label'>YEARS</div><div class='big small'>54</div></div><div class='card pop'><div class='label'>DAYS</div><div class='big small'>249</div></div></div><div class='big mid white tilt pop'>5:32:20.3</div><div class='chip pop'>GUINNESS RECORD</div>"
+    },
+    {
+      "say": "He said it was a long trip. Along the way: a wife, six children, ten grandchildren.",
+      "caption": "\"It was a long trip. Along the way I got married, had 6 children and 10 grandchildren.\"",
+      "html": "<div class='label pop'>KANAKURI, 1967</div><div class='big mid tilt pop' style='font-size:120px'>\"IT WAS A LONG TRIP.\"</div><div class='chip pop'>MARRIED</div><div class='chip w pop'>6 CHILDREN</div><div class='chip pop'>10 GRANDCHILDREN</div>"
+    },
+    {
+      "say": "Running Backstories, fifteen. Which race would you go back and finish?",
+      "caption": "Running Backstories #15. Which race would you go back and finish?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #15</div><div class='big mid tilt pop'>WHICH RACE WOULD YOU GO BACK AND FINISH?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "THE 54-YEAR MARATHON",
+    "title": "KANAKURI",
+    "sub": "RUNNING BACKSTORIES · #15",
+    "size": 200
+  },
+  "caption": "He started the Olympic marathon in 1912. He finished it in 1967. ⏱️\n\nStockholm, July 14, 1912. Shizo Kanakuri ran for Japan at its first Olympics. Race day hit 32°C and about half the field dropped out. Kanakuri stopped too: a Swedish family gave him juice, buns and a place to rest, and he quietly went home to Japan. In 1967, Swedish TV invited him back. At 75, on March 20, he crossed the finish line. Official time (a Guinness record): 54 years, 249 days, 5 hours, 32 minutes, 20.3 seconds. \"It was a long trip. Along the way I got married, had six children and 10 grandchildren.\"\n\nRunning Backstories #15. Which race would you go back and finish? 👇\n\n#marathon #olympics #running #runninghistory #marathontraining #dnf #sportshistory #backstoryclub"
+}
