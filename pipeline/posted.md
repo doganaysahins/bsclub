@@ -39,9 +39,10 @@
 | 2026-12-05 | The Girls #14 | Isabel (CFJ #27 "The New Girls" Nov 2004; "Snatch 135 pounds, 30 reps for time"; "This workout is clearly Grace's (135X30 C&J for time) best friend."; CrossFit tip <7 min, women 95 lb; 2012 Games event; 2025 "Heavy Isabel" 225/155 lb) | isabel_comic.mp4 | 17988685932135505 |
 | 2026-12-06 | Running #15 | Shizo Kanakuri, the 54-year marathon (Stockholm Olympics July 14, 1912, Japan's first Games; 32°C, ~half the field DNF; Swedish family gave juice/buns/rest; went home quietly; Swedish TV invited him back 1967 aged 75; finished Mar 20, 1967; Guinness 54 y 249 d 5:32:20.3; "It was a long trip...") | kanakuri_comic.mp4 | 18500658727108132 |
 | 2026-12-06 | The Girls #15 | Linda (first appeared July 5, 2003 unnamed; DL 1.5×BW, bench BW, clean ¾ BW, 10-to-1; Sept 23, 2004 athletes called it "the toughest WOD to date"; Scott Kustes: "Three Bars of Death"; CFJ #27 "The New Girls" Nov 2004; elite <10 min, avg ~15) | linda_comic.mp4 | 18205046659381681 |
+| 2026-12-07 | Running #16 | Honolulu Marathon origin (cardiologist Jack Scaff's YMCA cardiac rehab, theory running helps heart-attack survivors; Dec 16, 1973, ~160 starters (162/163/167 in sources), 151 finished; patients Val Nolasco (heart attack 2 yrs earlier) + pilot Ray Thiele; winner Duncan Macdonald; 1974 free Sunday clinic with Tommy Kono; 54th edition Dec 13, 2026, no time limit) | honolulu_comic.mp4 | 18174996145487399 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #16, Running Backstories #16
+- Next numbers: The Girls #16, Running Backstories #17
 - The Girls: Mary, Kelly
 - Running: why the track is 400 m
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
