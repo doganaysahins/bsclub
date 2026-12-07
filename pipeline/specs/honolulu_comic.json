@@ -1,0 +1,67 @@
+{
+  "slug": "honolulu_comic",
+  "video_path": "videos/honolulu_comic.mp4",
+  "cover_path": "covers/tile_honolulu.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "This Sunday's Honolulu Marathon began as a heart doctor's experiment.",
+      "caption": "This Sunday's Honolulu Marathon began as a heart doctor's experiment.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #16</div><div class='big tilt pop' style='font-size:190px'>HONOLULU</div><div class='chip w pop'>A HEART DOCTOR'S EXPERIMENT</div>"
+    },
+    {
+      "say": "Early nineteen seventies. Cardiologist Jack Scaff runs a cardiac rehab program at the Honolulu YMCA.",
+      "caption": "Early 1970s. Cardiologist Jack Scaff runs a cardiac rehab program at the Honolulu YMCA.",
+      "html": "<div class='label pop'>THE CARDIOLOGIST</div><div class='big mid tilt pop'>JACK SCAFF</div><div class='row'><div class='chip pop'>YMCA</div><div class='chip w pop'>CARDIAC REHAB</div></div>"
+    },
+    {
+      "say": "His theory: running helps heart attack survivors recover.",
+      "caption": "His theory: running helps heart-attack survivors recover.",
+      "html": "<div class='label pop'>HIS THEORY</div><div class='big mid white tilt pop'>RUNNING HEALS HEARTS</div>"
+    },
+    {
+      "say": "He wanted proof. A full marathon.",
+      "caption": "He wanted proof. A full marathon.",
+      "html": "<div class='label pop'>THE PLAN</div><div class='big mid tilt pop'>HEART PATIENTS</div><div class='big small white pop'>VS</div><div class='big mid tilt pop'>26.2 MILES</div>"
+    },
+    {
+      "say": "December sixteenth, nineteen seventy-three. About one hundred sixty runners start.",
+      "caption": "December 16, 1973. About 160 runners start.",
+      "html": "<div class='big mid white tilt pop'>DEC 16, 1973</div><div class='card pop'><div class='label'>STARTERS</div><div class='big small'>~160</div></div>"
+    },
+    {
+      "say": "Two are his patients. Val Nolasco, two years after a heart attack, and pilot Ray Thiele.",
+      "caption": "Two are his patients: Val Nolasco, 2 years after a heart attack, and pilot Ray Thiele.",
+      "html": "<div class='label pop'>HIS PATIENTS</div><div class='chip pop'>VAL NOLASCO</div><div class='chip w pop'>RAY THIELE · PILOT</div>"
+    },
+    {
+      "say": "One hundred fifty-one finish. The winner? Future Olympian Duncan Macdonald.",
+      "caption": "151 finish. The winner? Future Olympian Duncan Macdonald.",
+      "html": "<div class='big huge tilt pop'>151</div><div class='label pop'>FINISHERS</div><div class='chip w pop'>WINNER: DUNCAN MACDONALD</div>"
+    },
+    {
+      "say": "Next, Scaff and weightlifting legend Tommy Kono start a free Sunday clinic. It still meets.",
+      "caption": "Next, Scaff and weightlifting legend Tommy Kono start a free Sunday clinic. It still meets.",
+      "html": "<div class='label pop'>1974</div><div class='big mid tilt pop'>FREE SUNDAY CLINIC</div><div class='row'><div class='chip pop'>SCAFF</div><div class='chip w pop'>TOMMY KONO</div></div>"
+    },
+    {
+      "say": "Now, it's the fifty-fourth edition. Open to anyone. No time limit.",
+      "caption": "Now: the 54th edition. Open to anyone. No time limit.",
+      "html": "<div class='chip w pop'>54TH EDITION · DEC 13</div><div class='chip pop'>OPEN TO ANYONE</div><div class='big mid tilt pop'>NO TIME LIMIT</div>"
+    },
+    {
+      "say": "Running Backstories, number sixteen. Would you run a marathon with no time limit?",
+      "caption": "Running Backstories #16. Would you run a marathon with no time limit?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #16</div><div class='label pop'>NO TIME LIMIT</div><div class='big mid tilt pop'>WOULD YOU<br>RUN IT?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "A HEART DOCTOR'S EXPERIMENT",
+    "title": "HONOLULU",
+    "sub": "RUNNING BACKSTORIES · #16",
+    "size": 190
+  },
+  "caption": "The Honolulu Marathon started as a heart doctor's experiment. ❤️🏃\n\nIn the early 1970s, Honolulu cardiologist Jack Scaff ran a cardiac rehab program at the YMCA, built on a then-unproven idea: running could help heart-attack survivors recover. He wanted proof. On December 16, 1973, about 160 runners started the first Honolulu Marathon, including two of his patients: Val Nolasco, two years after a heart attack, and pilot Ray Thiele. 151 finished; medical student and future Olympian Duncan Macdonald won. In 1974 Scaff and Olympic weightlifting champion Tommy Kono started a free Sunday training clinic that still meets today. This Sunday, December 13, the race runs for the 54th time: open to anyone, with no time limit.\n\nRunning Backstories #16. Would you run a marathon with no time limit? 👇\n\n#honolulumarathon #marathon #running #marathontraining #hearthealth #runninghistory #hawaii #backstoryclub",
+  "music_gain": 0.6
+}

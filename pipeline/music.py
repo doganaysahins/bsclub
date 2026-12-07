@@ -102,6 +102,7 @@ def mix(voice_path, out_path, seed, music_gain=1.0):
         v = np.interp(idx, np.arange(len(v)), v)
     bed, info = make_bed(len(v) / SR, seed)
     bed = bed[:len(v)]
+    if len(bed) < len(v): bed = np.pad(bed, (0, len(v) - len(bed)))  # float rounding can leave bed 1 sample short
     # sidechain: duck music while voice is speaking
     w = int(0.05 * SR)
     env = np.sqrt(np.convolve(v ** 2, np.ones(w) / w, mode="same"))
