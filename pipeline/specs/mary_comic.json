@@ -1,0 +1,61 @@
+{
+  "slug": "mary_comic",
+  "video_path": "videos/mary_comic.mp4",
+  "cover_path": "covers/tile_mary.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "No barbell. Just your body, for twenty minutes. Meet Mary.",
+      "caption": "No barbell. Just your body, for 20 minutes. Meet Mary.",
+      "html": "<div class='kicker pop'>THE GIRLS · #16</div><div class='big huge tilt pop' style='font-size:220px'>MARY</div><div class='chip w pop'>NO WEIGHTS · 20 MIN</div>"
+    },
+    {
+      "say": "October thirtieth, two thousand four. She debuts on CrossFit dot com.",
+      "caption": "Oct 30, 2004: she debuts on CrossFit.com.",
+      "html": "<div class='big mid white tilt pop'>OCT 30, 2004</div><div class='label pop'>CROSSFIT.COM · WOD</div><div class='card pop'><div class='big small'>FIRST SEEN</div></div>"
+    },
+    {
+      "say": "Five handstand push-ups. Ten pistols. Fifteen pull-ups. Max rounds.",
+      "caption": "5 handstand push-ups. 10 pistols. 15 pull-ups. Max rounds.",
+      "html": "<div class='label pop'>THE RECIPE · AMRAP 20</div><div class='card pop'><div class='label'>HANDSTAND PUSH-UPS</div><div class='big small'>5</div></div><div class='card pop'><div class='label'>PISTOLS (ALT. LEGS)</div><div class='big small'>10</div></div><div class='card pop'><div class='label'>PULL-UPS</div><div class='big small'>15</div></div>"
+    },
+    {
+      "say": "A month later, the CrossFit Journal names her one of six new Girls.",
+      "caption": "Nov 2004: the CrossFit Journal names her one of six new Girls.",
+      "html": "<div class='big mid white tilt pop'>NOV 2004</div><div class='label pop'>“THE NEW GIRLS” · ISSUE 27</div><div class='row'><div class='chip w pop'>ISABEL</div><div class='chip w pop'>JACKIE</div><div class='chip w pop'>KAREN</div></div><div class='row'><div class='chip w pop'>LINDA</div><div class='chip pop'>MARY</div><div class='chip w pop'>NANCY</div></div>"
+    },
+    {
+      "say": "Chelsea hits your lungs. Mary, said the Journal, shows how tough bodyweight work gets.",
+      "caption": "Chelsea hits your lungs. Mary, said the Journal, shows how tough bodyweight work gets.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>CHELSEA</div><div class='big small'>LUNGS</div></div><div class='card pop'><div class='label'>MARY</div><div class='big small'>TOUGH</div></div></div><div class='big mid tilt pop'>CALISTHENICS<br>CAN HURT</div>"
+    },
+    {
+      "say": "Score to beat: West Point gymnast and surgeon Todd Hockenbury. A blistering twelve and two thirds rounds.",
+      "caption": "Score to beat: West Point gymnast and surgeon Todd Hockenbury. A “blistering” 12⅔ rounds.",
+      "html": "<div class='label pop'>THE SCORE TO BEAT</div><div class='big huge tilt pop' style='font-size:200px'>12⅔</div><div class='chip w pop'>ROUNDS</div><div class='label pop'>TODD HOCKENBURY</div>"
+    },
+    {
+      "say": "Twenty nineteen, at the CrossFit Games. Kari Pearce, strict handstand push-ups: six hundred ninety-five reps.",
+      "caption": "2019 CrossFit Games: Kari Pearce, strict handstand push-ups: 695 reps.",
+      "html": "<div class='label pop'>2019 GAMES · KARI PEARCE</div><div class='big huge tilt pop' style='font-size:210px'>695</div><div class='chip w pop'>REPS · STRICT HSPU</div>"
+    },
+    {
+      "say": "Best man, Noah Ohlsen: six seventy-seven. She beat every man there.",
+      "caption": "Best man, Noah Ohlsen: 677. She beat every man there.",
+      "html": "<div class='row'><div class='card pop'><div class='label'>PEARCE</div><div class='big small'>695</div></div><div class='card pop'><div class='label'>OHLSEN</div><div class='big small'>677</div></div></div><div class='big mid tilt pop'>BEAT EVERY<br>MAN</div>"
+    },
+    {
+      "say": "The Girls, number sixteen. Which move ends your Mary first?",
+      "caption": "The Girls #16. Which move ends your Mary first?",
+      "html": "<div class='kicker pop'>THE GIRLS · #16</div><div class='big mid tilt pop'>WHICH MOVE<br>ENDS YOU?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "NO BARBELL. NO MERCY.",
+    "title": "MARY",
+    "size": 220,
+    "sub": "THE GIRLS · #16"
+  }
+}
