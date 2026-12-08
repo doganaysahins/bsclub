@@ -1,0 +1,62 @@
+{
+  "slug": "track400_comic",
+  "video_path": "videos/track400_comic.mp4",
+  "cover_path": "covers/tile_track400.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "Why is a running track four hundred metres? At the first seven Olympics, it wasn't.",
+      "caption": "Why is a running track 400 m? At the first 7 Olympics, it wasn't.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #17</div><div class='big tilt pop' style='font-size:240px'>400 M</div><div class='chip w pop'>WHY ONE LAP = 400?</div>"
+    },
+    {
+      "say": "Athens, eighteen ninety-six. About three hundred thirty metres, with very sharp turns.",
+      "caption": "Athens, 1896. About 330 m, with very sharp turns.",
+      "html": "<div class='big mid white tilt pop'>ATHENS 1896</div><div class='card pop'><div class='label'>ONE LAP</div><div class='big small'>~330 M</div></div><div class='chip pop'>VERY SHARP TURNS</div>"
+    },
+    {
+      "say": "Paris, nineteen hundred. No track. Five hundred metres of bumpy grass, through a grove of trees.",
+      "caption": "Paris, 1900. No track. 500 m of bumpy grass, through a grove of trees.",
+      "html": "<div class='big mid white tilt pop'>PARIS 1900</div><div class='strike pop'>TRACK</div><div class='chip pop'>500 M OF GRASS</div><div class='chip w pop'>+ TREES</div>"
+    },
+    {
+      "say": "St. Louis and London: a third of a mile. Five hundred thirty-six metres.",
+      "caption": "St. Louis 1904 and London 1908: a third of a mile. 536 m.",
+      "html": "<div class='label pop'>ST. LOUIS 1904 · LONDON 1908</div><div class='big huge tilt pop'>536</div><div class='chip w pop'>METRES · 1/3 MILE</div>"
+    },
+    {
+      "say": "Stockholm: just over three eighty-three. Antwerp: just under three ninety.",
+      "caption": "Stockholm 1912: just over 383 m. Antwerp 1920: just under 390 m.",
+      "html": "<div class='card pop'><div class='label'>STOCKHOLM 1912</div><div class='big small'>383 M</div></div><div class='card pop'><div class='label'>ANTWERP 1920</div><div class='big small'>389.8 M</div></div>"
+    },
+    {
+      "say": "Paris, nineteen twenty-four? Five hundred again.",
+      "caption": "Paris 1924? 500 m again.",
+      "html": "<div class='big mid white tilt pop'>PARIS 1924</div><div class='big huge tilt pop'>500</div><div class='label pop'>METRES · AGAIN</div>"
+    },
+    {
+      "say": "Meanwhile, many British and American tracks were a quarter mile. About four hundred two metres.",
+      "caption": "Meanwhile, many British and American tracks were a quarter mile: 440 yards, about 402 m.",
+      "html": "<div class='label pop'>MEANWHILE · UK & USA</div><div class='big mid tilt pop'>1/4 MILE</div><div class='row'><div class='chip pop'>440 YARDS</div><div class='chip w pop'>≈ 402 M</div></div>"
+    },
+    {
+      "say": "Amsterdam, nineteen twenty-eight: a four hundred metre track. Every Olympics since has used it.",
+      "caption": "Amsterdam, 1928: a 400 m track. Every Olympics since has used it.",
+      "html": "<div class='big mid white tilt pop'>AMSTERDAM 1928</div><div class='big huge tilt pop'>400</div><div class='chip w pop'>THE NEW STANDARD</div>"
+    },
+    {
+      "say": "Running Backstories, number seventeen. What's your go-to track workout?",
+      "caption": "Running Backstories #17. What's your go-to track workout?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #17</div><div class='label pop'>ONE LAP = 400 M</div><div class='big mid tilt pop'>YOUR GO-TO<br>TRACK WORKOUT?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "IT WASN'T ALWAYS",
+    "title": "400 M",
+    "sub": "RUNNING BACKSTORIES · #17",
+    "size": 240
+  },
+  "caption": "Why is a running track 400 metres? For the first seven Olympics, it wasn't. 🏟️\n\nAthens 1896 raced on a ~330 m track with very sharp turns. Paris 1900 had no track at all: 500 m of bumpy grass winding through a grove of trees. St. Louis 1904 and London 1908 used a third of a mile (536 m). Stockholm 1912: just over 383 m. Antwerp 1920: just under 390 m. Paris 1924: 500 m again. Meanwhile, many British and American tracks were a quarter mile, 440 yards, about 402 m. At Amsterdam 1928, the Olympics ran on its metric cousin: a 400 m track. It became the standard, and every Games since has used it.\n\nRunning Backstories #17. What's your go-to track workout? 👇\n\n#trackandfield #running #trackworkout #olympics #runninghistory #athletics #sportshistory #backstoryclub",
+  "music_gain": 0.6
+}
