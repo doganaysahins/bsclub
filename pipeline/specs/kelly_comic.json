@@ -1,0 +1,61 @@
+{
+  "slug": "kelly_comic",
+  "video_path": "videos/kelly_comic.mp4",
+  "cover_path": "covers/tile_kelly.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Two kilometers of running. A hundred fifty box jumps. A hundred fifty wall balls. Meet Kelly.",
+      "caption": "2 km of running. 150 box jumps. 150 wall balls. Meet Kelly.",
+      "html": "<div class='kicker pop'>THE GIRLS · #17</div><div class='big huge tilt pop' style='font-size:220px'>KELLY</div><div class='chip w pop'>2 KM · 150 · 150</div>"
+    },
+    {
+      "say": "April tenth, two thousand five. She lands on CrossFit dot com.",
+      "caption": "April 10, 2005: she lands on CrossFit.com.",
+      "html": "<div class='big mid white tilt pop'>APR 10, 2005</div><div class='label pop'>CROSSFIT.COM · SUNDAY WOD</div><div class='card pop'><div class='big small'>050410</div></div>"
+    },
+    {
+      "say": "Five rounds for time. Run four hundred meters. Thirty box jumps. Thirty wall balls.",
+      "caption": "5 rounds for time. Run 400 m. 30 box jumps. 30 wall balls.",
+      "html": "<div class='label pop'>THE RECIPE · 5 ROUNDS</div><div class='card pop'><div class='label'>RUN</div><div class='big small'>400 M</div></div><div class='card pop'><div class='label'>BOX JUMPS · 24 IN</div><div class='big small'>30</div></div><div class='card pop'><div class='label'>WALL BALLS · 20 LB</div><div class='big small'>30</div></div>"
+    },
+    {
+      "say": "She wasn't an original Girl, or one of the six New Girls of two thousand four.",
+      "caption": "She wasn't an original Girl, or one of the six New Girls of 2004.",
+      "html": "<div class='strike pop'>2003 ORIGINALS</div><div class='strike pop'>2004 NEW GIRLS</div><div class='big mid tilt pop'>A LATER<br>GIRL</div>"
+    },
+    {
+      "say": "But she came back fast. July fourteenth: compare to April.",
+      "caption": "But she came back fast. July 14: “compare to 050410.”",
+      "html": "<div class='big mid white tilt pop'>JULY 14, 2005</div><div class='card pop'><div class='label'>THE NOTE</div><div class='big small'>COMPARE TO 050410</div></div>"
+    },
+    {
+      "say": "Then August. Then October. Four times in six months.",
+      "caption": "Then Aug 27. Then Oct 13. 4 times in about 6 months.",
+      "html": "<div class='row'><div class='chip w pop'>APR 10</div><div class='chip w pop'>JUL 14</div></div><div class='row'><div class='chip w pop'>AUG 27</div><div class='chip w pop'>OCT 13</div></div><div class='big huge tilt pop' style='font-size:200px'>4×</div>"
+    },
+    {
+      "say": "CrossFit's verdict: long and metabolically taxing. Aim for twenty to thirty minutes.",
+      "caption": "CrossFit: “long and metabolically taxing.” Aim for 20–30 minutes.",
+      "html": "<div class='label pop'>CROSSFIT’S OWN WORDS</div><div class='big mid tilt pop'>LONG &amp;<br>TAXING</div><div class='chip w pop'>TARGET: 20–30 MIN</div>"
+    },
+    {
+      "say": "And yes, CrossFit filmed a trainer named Kelly Kelly doing Kelly.",
+      "caption": "And yes, CrossFit filmed a trainer named Kelly Kelly doing Kelly.",
+      "html": "<div class='label pop'>REAL VIDEO TITLE</div><div class='big mid white tilt pop'>KELLY KELLY<br>DOES KELLY</div>"
+    },
+    {
+      "say": "The Girls, number seventeen. What breaks you first: the box or the ball?",
+      "caption": "The Girls #17. What breaks you first: the box or the ball?",
+      "html": "<div class='kicker pop'>THE GIRLS · #17</div><div class='big mid tilt pop'>BOX OR<br>BALL?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "RUN. JUMP. THROW. REPEAT.",
+    "title": "KELLY",
+    "size": 220,
+    "sub": "THE GIRLS · #17"
+  }
+}
