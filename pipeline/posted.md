@@ -41,9 +41,9 @@
 | 2026-12-06 | The Girls #15 | Linda (first appeared July 5, 2003 unnamed; DL 1.5×BW, bench BW, clean ¾ BW, 10-to-1; Sept 23, 2004 athletes called it "the toughest WOD to date"; Scott Kustes: "Three Bars of Death"; CFJ #27 "The New Girls" Nov 2004; elite <10 min, avg ~15) | linda_comic.mp4 | 18205046659381681 |
 | 2026-12-07 | Running #16 | Honolulu Marathon origin (cardiologist Jack Scaff's YMCA cardiac rehab, theory running helps heart-attack survivors; Dec 16, 1973, ~160 starters (162/163/167 in sources), 151 finished; patients Val Nolasco (heart attack 2 yrs earlier) + pilot Ray Thiele; winner Duncan Macdonald; 1974 free Sunday clinic with Tommy Kono; 54th edition Dec 13, 2026, no time limit) | honolulu_comic.mp4 | 18174996145487399 |
 | 2026-12-07 | The Girls #16 | Mary (first seen Oct 30, 2004; AMRAP 20: 5 HSPU + 10 alt pistols + 15 pull-ups; CFJ #27 "The New Girls" Nov 2004, contrasted with Chelsea; Todd Hockenbury, West Point gymnast/orthopedic surgeon, "blistering" 12⅔ rounds; 2019 Games: Kari Pearce 695 reps strict HSPU, beat every man, best man Noah Ohlsen 677) | mary_comic.mp4 | 18115555499218417 |
+| 2026-12-08 | Running #17 | Why the track is 400 m (Olympedia: Athens 1896 ~330 m sharp turns; Paris 1900 500 m grass through trees; St. Louis 1904 & London 1908 1/3 mile 536 m; Stockholm 1912 just over 383 m; Antwerp 1920 just under 389.80 m; Paris 1924 500 m, last non-400; UK/US quarter-mile 440 yd ≈ 402 m; Amsterdam 1928 400 m became standard) | track400_comic.mp4 | 18649887883016106 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #17, Running Backstories #17
+- Next numbers: The Girls #17, Running Backstories #18
 - The Girls: Kelly
-- Running: why the track is 400 m
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
