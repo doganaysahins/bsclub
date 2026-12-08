@@ -42,8 +42,9 @@
 | 2026-12-07 | Running #16 | Honolulu Marathon origin (cardiologist Jack Scaff's YMCA cardiac rehab, theory running helps heart-attack survivors; Dec 16, 1973, ~160 starters (162/163/167 in sources), 151 finished; patients Val Nolasco (heart attack 2 yrs earlier) + pilot Ray Thiele; winner Duncan Macdonald; 1974 free Sunday clinic with Tommy Kono; 54th edition Dec 13, 2026, no time limit) | honolulu_comic.mp4 | 18174996145487399 |
 | 2026-12-07 | The Girls #16 | Mary (first seen Oct 30, 2004; AMRAP 20: 5 HSPU + 10 alt pistols + 15 pull-ups; CFJ #27 "The New Girls" Nov 2004, contrasted with Chelsea; Todd Hockenbury, West Point gymnast/orthopedic surgeon, "blistering" 12⅔ rounds; 2019 Games: Kari Pearce 695 reps strict HSPU, beat every man, best man Noah Ohlsen 677) | mary_comic.mp4 | 18115555499218417 |
 | 2026-12-08 | Running #17 | Why the track is 400 m (Olympedia: Athens 1896 ~330 m sharp turns; Paris 1900 500 m grass through trees; St. Louis 1904 & London 1908 1/3 mile 536 m; Stockholm 1912 just over 383 m; Antwerp 1920 just under 389.80 m; Paris 1924 500 m, last non-400; UK/US quarter-mile 440 yd ≈ 402 m; Amsterdam 1928 400 m became standard) | track400_comic.mp4 | 18649887883016106 |
+| 2026-12-08 | The Girls #17 | Kelly (CrossFit.com Sunday 050410 = Apr 10, 2005; 5 rds 400 m run + 30 box jumps 24 in + 30 wall balls 20 lb; reposted Jul 14 "compare to 050410", Aug 27, Oct 13, 2005; not in 2003 originals or CFJ #27 New Girls; CrossFit: "long and metabolically taxing", scale for 20–30 min; women 20 in/14 lb; "Kelly Kelly Does Kelly" video 230709; namesake unverified, skipped) | kelly_comic.mp4 | 18160257889521685 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #17, Running Backstories #18
-- The Girls: Kelly
+- Next numbers: The Girls #18, Running Backstories #18
+- The Girls: Amanda, Eva, Lynne, Nicole (verify)
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
