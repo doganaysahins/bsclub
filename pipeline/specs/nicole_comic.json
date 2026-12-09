@@ -1,0 +1,66 @@
+{
+  "slug": "nicole_comic",
+  "video_path": "videos/nicole_comic.mp4",
+  "cover_path": "covers/tile_nicole.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Run a lap. Do pull-ups until you can't. Repeat for twenty minutes. Meet Nicole.",
+      "caption": "Run a lap. Pull-ups until you can't. Repeat for 20 minutes. Meet Nicole.",
+      "html": "<div class='kicker pop'>THE GIRLS · #18</div><div class='big huge tilt pop' style='font-size:200px'>NICOLE</div><div class='chip w pop'>RUN · PULL · REPEAT</div>"
+    },
+    {
+      "say": "Twenty minutes, as many rounds as you can. Run four hundred meters. Then max reps of pull-ups.",
+      "caption": "AMRAP 20 min: run 400 m, then max-rep pull-ups.",
+      "html": "<div class='label pop'>THE RECIPE · AMRAP 20</div><div class='card pop'><div class='label'>RUN</div><div class='big small'>400 M</div></div><div class='card pop'><div class='label'>PULL-UPS</div><div class='big small'>MAX REPS</div></div>"
+    },
+    {
+      "say": "Your score is every pull-up you squeeze out, round by round.",
+      "caption": "Your score: every pull-up, posted round by round.",
+      "html": "<div class='label pop'>THE SCORE</div><div class='big mid white tilt pop'>EVERY<br>PULL-UP</div><div class='chip w pop'>ROUND BY ROUND</div>"
+    },
+    {
+      "say": "In two thousand six, it went up on CrossFit dot com. With no name.",
+      "caption": "2006: it goes up on CrossFit.com. With no name.",
+      "html": "<div class='big huge tilt pop' style='font-size:200px'>2006</div><div class='label pop'>CROSSFIT.COM</div><div class='strike pop'>NAME</div>"
+    },
+    {
+      "say": "Nicole Carroll did it. One of CrossFit's original Nasty Girls.",
+      "caption": "Nicole Carroll did it. One of CrossFit's original Nasty Girls.",
+      "html": "<div class='label pop'>A REAL PERSON</div><div class='big mid tilt pop'>NICOLE<br>CARROLL</div><div class='chip w pop'>ORIGINAL NASTY GIRL</div>"
+    },
+    {
+      "say": "She took max literally. She went to failure on every single set.",
+      "caption": "She took “max” literally: failure on every single set.",
+      "html": "<div class='label pop'>EVERY SET</div><div class='big mid white tilt pop'>TO<br>FAILURE</div>"
+    },
+    {
+      "say": "Her words: it wrecked her. And humiliated her.",
+      "caption": "Her words: “wrecked.” And “humiliated.”",
+      "html": "<div class='label pop'>HER WORDS</div><div class='big mid tilt pop'>WRECKED.</div><div class='big mid white tilt pop'>HUMILIATED.</div>"
+    },
+    {
+      "say": "So Coach Greg Glassman gave her the naming rights.",
+      "caption": "So coach Greg Glassman gave her the naming rights.",
+      "html": "<div class='label pop'>THE REWARD</div><div class='big mid tilt pop'>NAMING<br>RIGHTS</div><div class='chip w pop'>FROM GREG GLASSMAN</div>"
+    },
+    {
+      "say": "December eleventh, two thousand six. The workout is posted as Nicole. Twenty years ago this week.",
+      "caption": "Dec 11, 2006: posted as “Nicole.” 20 years ago this week.",
+      "html": "<div class='big mid white tilt pop'>DEC 11, 2006</div><div class='card pop'><div class='label'>CROSSFIT.COM · 061211</div><div class='big small'>NICOLE</div></div><div class='chip w pop'>20 YEARS AGO THIS WEEK</div>"
+    },
+    {
+      "say": "The Girls, number eighteen. How many pull-ups would you get in round one?",
+      "caption": "The Girls #18. How many pull-ups would you get in round 1?",
+      "html": "<div class='kicker pop'>THE GIRLS · #18</div><div class='big mid tilt pop'>ROUND 1:<br>HOW MANY?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "RUN A LAP. PULL TILL FAILURE.",
+    "title": "NICOLE",
+    "size": 200,
+    "sub": "THE GIRLS · #18"
+  }
+}
