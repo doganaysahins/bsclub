@@ -1,0 +1,57 @@
+{
+  "slug": "jogging_comic",
+  "video_path": "videos/jogging_comic.mp4",
+  "cover_path": "covers/tile_jogging.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "A top track coach got dropped by a seventy-four-year-old with three heart attacks. That run brought jogging to America.",
+      "caption": "A top track coach got dropped by a 74-year-old with 3 heart attacks. That run brought jogging to America.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #18</div><div class='big tilt pop' style='font-size:190px'>JOGGING</div><div class='chip w pop'>WHO STARTED IT?</div>"
+    },
+    {
+      "say": "Late nineteen sixty-two. Oregon coach Bill Bowerman visits Arthur Lydiard in New Zealand.",
+      "caption": "Late 1962. Oregon coach Bill Bowerman visits Arthur Lydiard in New Zealand.",
+      "html": "<div class='label pop'>LATE 1962</div><div class='big mid white tilt pop'>BOWERMAN</div><div class='chip pop'>OREGON → AUCKLAND</div><div class='chip w pop'>TO SEE LYDIARD</div>"
+    },
+    {
+      "say": "Lydiard's Auckland jogging club: hundreds of ordinary men and women, running for fun.",
+      "caption": "Lydiard's Auckland jogging club: hundreds of ordinary men and women, running for fun.",
+      "html": "<div class='big mid white tilt pop'>AUCKLAND</div><div class='card pop'><div class='label'>JOGGING CLUB</div><div class='big small'>HUNDREDS</div></div><div class='chip w pop'>ALL AGES · FOR FUN</div>"
+    },
+    {
+      "say": "Bowerman, fifty-one, joins a group jog. He wrote: by twos and threes, the joggers passed me.",
+      "caption": "Bowerman, 51, joins a group jog. He wrote: \"By twos and threes the joggers passed me.\"",
+      "html": "<div class='label pop'>BOWERMAN, AGE 51</div><div class='card pop'><div class='big small'>\"BY TWOS AND THREES THE JOGGERS PASSED ME\"</div></div>"
+    },
+    {
+      "say": "Then a gentleman slowed down to run beside him. Andy Steedman, seventy-four. Three heart attacks.",
+      "caption": "Then a gentleman slowed down to run beside him. Andy Steedman, 74. 3 heart attacks.",
+      "html": "<div class='big mid white tilt pop'>ANDY STEEDMAN</div><div class='big huge tilt pop'>74</div><div class='chip pop'>3 HEART ATTACKS</div><div class='chip w pop'>SLOWED DOWN FOR HIM</div>"
+    },
+    {
+      "say": "Back in Eugene, Bowerman invites the public to jog. Day one: about two hundred. Day three: about fifteen hundred.",
+      "caption": "Back in Eugene, Bowerman invites the public to jog. Day 1: about 200. Day 3: about 1,500.",
+      "html": "<div class='big mid white tilt pop'>EUGENE 1963</div><div class='card pop'><div class='label'>DAY 1</div><div class='big small'>~200</div></div><div class='card pop'><div class='label'>DAY 3</div><div class='big small'>~1,500</div></div>"
+    },
+    {
+      "say": "His book Jogging, written with a cardiologist in nineteen sixty-seven, sold over a million copies.",
+      "caption": "His book Jogging, written with a cardiologist in 1967, sold over a million copies.",
+      "html": "<div class='label pop'>BOWERMAN + DR. WALDO HARRIS</div><div class='big mid tilt pop'>\"JOGGING\"</div><div class='row'><div class='chip pop'>1967</div><div class='chip w pop'>1,000,000+ SOLD</div></div>"
+    },
+    {
+      "say": "Running Backstories, number eighteen. Who got you into running?",
+      "caption": "Running Backstories #18. Who got you into running?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #18</div><div class='label pop'>FROM AUCKLAND TO THE WORLD</div><div class='big mid tilt pop'>WHO GOT YOU<br>INTO RUNNING?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "DROPPED BY A 74-YEAR-OLD",
+    "title": "JOGGING",
+    "sub": "RUNNING BACKSTORIES · #18",
+    "size": 190
+  },
+  "caption": "A famous track coach got dropped by a 74-year-old with three heart attacks. That run brought jogging to America. 🏃‍♂️❤️\n\nLate 1962, Oregon coach Bill Bowerman flew to New Zealand to visit Arthur Lydiard, whose Auckland jogging club had hundreds of ordinary men and women running for fitness and fun. Bowerman, 51, joined a group jog sure he'd keep up. \"By twos and threes the joggers passed me,\" he wrote. Then Andy Steedman, 74, who had survived three heart attacks, slowed down to run beside him. Back in Eugene in 1963, Bowerman opened the track to the public: about 200 people on day one, about 1,500 by day three. With cardiologist Waldo Harris he wrote the book Jogging (1967), which sold over a million copies.\n\nRunning Backstories #18. Who got you into running? 👇\n\n#jogging #running #runninghistory #billbowerman #arthurlydiard #runningcommunity #sportshistory #backstoryclub",
+  "music_gain": 0.6
+}
