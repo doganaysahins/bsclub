@@ -46,8 +46,9 @@
 | 2026-12-09 | Running #18 | Jogging comes to America (Bowerman visits Lydiard's Auckland jogging club, late 1962; Bowerman 51 passed "by twos and threes"; Andy Steedman, 74, 3 heart attacks, slowed for him; Eugene 1963 ~200 day 1 → ~1,500 day 3; book Jogging 1967 with cardiologist Waldo Harris, 1M+ copies; src Latham, Cultural Geographies 2015) | jogging_comic.mp4 | 18591765442075317 |
 | 2026-12-09 | The Girls #18 | Nicole (AMRAP 20: 400 m run + max pull-ups, score pull-ups per round; first posted unnamed 2006; Nicole Carroll, original Nasty Girl, went to failure every set, "wrecked"/"humiliated" (Morning Chalk Up 2019); Glassman gave naming rights; posted as Nicole 061211 = Dec 11, 2006, 20 yrs this week) | nicole_comic.mp4 | 18136093520492922 |
 | 2026-12-10 | Running #19 | London Marathon origin (Chris Brasher, 1956 Olympic steeplechase gold, ran NYC Marathon 1979; Observer: "the greatest folk festival the world has seen", "heart and hospitality to welcome the world?"; with John Disley; Mar 29, 1981, 7,055 starters (official); Beardsley & Simonsen joint winners hand in hand 2:11:48, Beardsley proposed sharing; Joyce Smith women's winner; 2025 ballot 840,318 world record) | london_comic.mp4 | 18586717651076656 |
+| 2026-12-10 | The Girls #19 | Amanda (Amanda Miller "Guns", July 16, 1985 – Apr 23, 2010, melanoma, aged 24; 2009: 131 burpees in 10 min to fund Games trip, competed 2009 Games (Ranch, Aromas); CrossFit.com 100427 dedication; 9-7-5 ring MU + squat snatch 135/95; 2010 Games event 1 on July 16, 2010 (would-be 25th birthday), first workout named for a Games athlete; Spealler 3:29, Clever 5:04) | amanda_comic.mp4 | 17930099001200177 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #19, Running Backstories #20
-- The Girls: Amanda, Eva, Lynne (verify)
+- Next numbers: The Girls #20, Running Backstories #20
+- The Girls: Eva, Lynne (verify)
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
