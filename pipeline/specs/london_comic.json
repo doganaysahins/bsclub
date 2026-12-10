@@ -1,0 +1,67 @@
+{
+  "slug": "london_comic",
+  "video_path": "videos/london_comic.mp4",
+  "cover_path": "covers/tile_london.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "The London Marathon was born in New York. And its first race had two winners, holding hands.",
+      "caption": "The London Marathon was born in New York. And its first race had 2 winners, holding hands.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #19</div><div class='big tilt pop' style='font-size:170px'>LONDON</div><div class='chip w pop'>BORN IN NEW YORK?</div>"
+    },
+    {
+      "say": "Nineteen seventy-nine. Olympic champion Chris Brasher runs the New York City Marathon.",
+      "caption": "1979. Olympic champion Chris Brasher runs the New York City Marathon.",
+      "html": "<div class='label pop'>1956 OLYMPIC GOLD · STEEPLECHASE</div><div class='big mid white tilt pop'>CHRIS BRASHER</div><div class='chip pop'>NEW YORK · 1979</div>"
+    },
+    {
+      "say": "In The Observer, he calls it the greatest folk festival the world has seen.",
+      "caption": "In The Observer he calls it \"the greatest folk festival the world has seen.\"",
+      "html": "<div class='label pop'>THE OBSERVER</div><div class='card pop'><div class='big small'>\"THE GREATEST FOLK FESTIVAL THE WORLD HAS SEEN\"</div></div>"
+    },
+    {
+      "say": "And asks if London has the heart and hospitality to welcome the world.",
+      "caption": "And asks if London has \"the heart and hospitality to welcome the world.\"",
+      "html": "<div class='card pop'><div class='big small'>\"THE HEART AND HOSPITALITY TO WELCOME THE WORLD?\"</div></div><div class='chip w pop'>— BRASHER</div>"
+    },
+    {
+      "say": "With John Disley, he makes it happen. March twenty-ninth, nineteen eighty-one.",
+      "caption": "With John Disley, he makes it happen. March 29, 1981.",
+      "html": "<div class='row'><div class='chip pop'>BRASHER</div><div class='chip w pop'>+ DISLEY</div></div><div class='big mid white tilt pop'>MARCH 29</div><div class='big huge tilt pop'>1981</div>"
+    },
+    {
+      "say": "Seven thousand and fifty-five runners start.",
+      "caption": "7,055 runners start.",
+      "html": "<div class='label pop'>BLACKHEATH START</div><div class='big tilt pop' style='font-size:200px'>7,055</div><div class='chip w pop'>RUNNERS</div>"
+    },
+    {
+      "say": "Up front, Dick Beardsley and Inge Simonsen can't drop each other. So they agree to share it.",
+      "caption": "Up front, Dick Beardsley and Inge Simonsen can't drop each other. So they agree to share it.",
+      "html": "<div class='big mid white tilt pop'>BEARDSLEY</div><div class='chip pop'>USA · NORWAY</div><div class='big mid white tilt pop'>SIMONSEN</div><div class='chip w pop'>A SHARED WIN</div>"
+    },
+    {
+      "say": "Hand in hand, two eleven forty-eight. Joint winners.",
+      "caption": "Hand in hand, 2:11:48. Joint winners.",
+      "html": "<div class='label pop'>HAND IN HAND</div><div class='big huge tilt pop' style='font-size:200px'>2:11:48</div><div class='chip w pop'>JOINT WINNERS</div>"
+    },
+    {
+      "say": "For twenty twenty-five, a record of over eight hundred forty thousand people entered the ballot.",
+      "caption": "For 2025, a record 840,318 people entered the ballot.",
+      "html": "<div class='label pop'>2025 BALLOT</div><div class='big tilt pop' style='font-size:180px'>840,318</div><div class='chip w pop'>WORLD RECORD</div>"
+    },
+    {
+      "say": "Running Backstories, number nineteen. Would you share a win?",
+      "caption": "Running Backstories #19. Would you share a win?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #19</div><div class='label pop'>NEW YORK → LONDON</div><div class='big mid tilt pop'>WOULD YOU<br>SHARE A WIN?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "TWO WINNERS, HAND IN HAND",
+    "title": "LONDON",
+    "sub": "RUNNING BACKSTORIES · #19",
+    "size": 170
+  },
+  "caption": "The London Marathon was born in New York, and its first race ended with two winners holding hands. 🏃‍♂️🤝\n\nIn 1979, Chris Brasher, 1956 Olympic steeplechase champion, ran the New York City Marathon. In The Observer he called it \"the greatest folk festival the world has seen\" and asked if London had \"the heart and hospitality to welcome the world?\" With fellow Olympian John Disley he made it happen: on March 29, 1981, 7,055 runners started in Blackheath. Up front, American Dick Beardsley and Norwegian Inge Simonsen couldn't drop each other, so Beardsley proposed sharing the win. They crossed the line hand in hand in 2:11:48. Britain's Joyce Smith won the women's race. For 2025, a world-record 840,318 people entered the ballot.\n\nRunning Backstories #19. Would you share a win? 👇\n\n#londonmarathon #marathon #running #runninghistory #marathontraining #runningcommunity #sportshistory #backstoryclub",
+  "music_gain": 0.6
+}
