@@ -45,8 +45,9 @@
 | 2026-12-08 | The Girls #17 | Kelly (CrossFit.com Sunday 050410 = Apr 10, 2005; 5 rds 400 m run + 30 box jumps 24 in + 30 wall balls 20 lb; reposted Jul 14 "compare to 050410", Aug 27, Oct 13, 2005; not in 2003 originals or CFJ #27 New Girls; CrossFit: "long and metabolically taxing", scale for 20–30 min; women 20 in/14 lb; "Kelly Kelly Does Kelly" video 230709; namesake unverified, skipped) | kelly_comic.mp4 | 18160257889521685 |
 | 2026-12-09 | Running #18 | Jogging comes to America (Bowerman visits Lydiard's Auckland jogging club, late 1962; Bowerman 51 passed "by twos and threes"; Andy Steedman, 74, 3 heart attacks, slowed for him; Eugene 1963 ~200 day 1 → ~1,500 day 3; book Jogging 1967 with cardiologist Waldo Harris, 1M+ copies; src Latham, Cultural Geographies 2015) | jogging_comic.mp4 | 18591765442075317 |
 | 2026-12-09 | The Girls #18 | Nicole (AMRAP 20: 400 m run + max pull-ups, score pull-ups per round; first posted unnamed 2006; Nicole Carroll, original Nasty Girl, went to failure every set, "wrecked"/"humiliated" (Morning Chalk Up 2019); Glassman gave naming rights; posted as Nicole 061211 = Dec 11, 2006, 20 yrs this week) | nicole_comic.mp4 | 18136093520492922 |
+| 2026-12-10 | Running #19 | London Marathon origin (Chris Brasher, 1956 Olympic steeplechase gold, ran NYC Marathon 1979; Observer: "the greatest folk festival the world has seen", "heart and hospitality to welcome the world?"; with John Disley; Mar 29, 1981, 7,055 starters (official); Beardsley & Simonsen joint winners hand in hand 2:11:48, Beardsley proposed sharing; Joyce Smith women's winner; 2025 ballot 840,318 world record) | london_comic.mp4 | 18586717651076656 |
 
 ## Backlog ideas (verify every fact before use)
-- Next numbers: The Girls #19, Running Backstories #19
+- Next numbers: The Girls #19, Running Backstories #20
 - The Girls: Amanda, Eva, Lynne (verify)
 - Other endurance/fitness: Olympic weightlifting clean & jerk origin, Tour de France 1903, Kona, Ultra-Trail du Mont-Blanc
