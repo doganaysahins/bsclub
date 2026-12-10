@@ -1,0 +1,66 @@
+{
+  "slug": "amanda_comic",
+  "video_path": "videos/amanda_comic.mp4",
+  "cover_path": "covers/tile_amanda.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "This Girl was a real athlete. Meet Amanda.",
+      "caption": "This Girl was a real athlete. Meet Amanda.",
+      "html": "<div class='kicker pop'>THE GIRLS · #19</div><div class='big huge tilt pop' style='font-size:190px'>AMANDA</div><div class='chip w pop'>A REAL ATHLETE</div>"
+    },
+    {
+      "say": "Nine, seven, five. Ring muscle-ups and squat snatches, for time.",
+      "caption": "9-7-5 for time: ring muscle-ups + squat snatches (135 / 95 lb).",
+      "html": "<div class='label pop'>THE RECIPE · 9-7-5</div><div class='card pop'><div class='label'>RING</div><div class='big small'>MUSCLE-UPS</div></div><div class='card pop'><div class='label'>135 / 95 LB</div><div class='big small'>SQUAT SNATCH</div></div>"
+    },
+    {
+      "say": "Amanda Miller. Her nickname was Guns.",
+      "caption": "Amanda Miller. Nickname: “Guns.”",
+      "html": "<div class='label pop'>WHO SHE WAS</div><div class='big mid tilt pop'>AMANDA<br>MILLER</div><div class='chip w pop'>NICKNAME: “GUNS”</div>"
+    },
+    {
+      "say": "In two thousand nine, she did one hundred thirty-one burpees in ten minutes to fund her trip to the Games.",
+      "caption": "2009: 131 burpees in 10 minutes to fund her trip to the CrossFit Games.",
+      "html": "<div class='label pop'>2009 · FUNDRAISER</div><div class='big huge tilt pop' style='font-size:200px'>131</div><div class='chip w pop'>BURPEES IN 10 MIN</div>"
+    },
+    {
+      "say": "And she made it to the Games.",
+      "caption": "And she made it to the 2009 Games.",
+      "html": "<div class='label pop'>SHE MADE IT</div><div class='big mid white tilt pop'>2009<br>GAMES</div><div class='chip w pop'>THE RANCH · AROMAS</div>"
+    },
+    {
+      "say": "Then her melanoma came back. She died in April twenty ten, aged twenty-four.",
+      "caption": "Then her melanoma came back. She died April 23, 2010, aged 24.",
+      "html": "<div class='label pop'>APRIL 23, 2010</div><div class='big mid tilt pop'>GONE<br>AT 24</div><div class='chip w pop'>1985 – 2010</div>"
+    },
+    {
+      "say": "Four days later, CrossFit dot com dedicated its workout to her.",
+      "caption": "4 days later, CrossFit.com dedicated its workout to her.",
+      "html": "<div class='label pop'>APRIL 27, 2010</div><div class='card pop'><div class='label'>CROSSFIT.COM · 100427</div><div class='big small'>FOR AMANDA</div></div>"
+    },
+    {
+      "say": "July sixteenth, twenty ten. The day she would have turned twenty-five. Amanda opens the CrossFit Games.",
+      "caption": "July 16, 2010, the day she would have turned 25: “Amanda” opens the Games.",
+      "html": "<div class='big mid white tilt pop'>JULY 16, 2010</div><div class='chip w pop'>SHE'D HAVE TURNED 25</div><div class='card pop'><div class='label'>GAMES EVENT 1</div><div class='big small'>AMANDA</div></div>"
+    },
+    {
+      "say": "The first workout named for a Games athlete. Chris Spealler won in three twenty-nine.",
+      "caption": "The first workout named for a Games athlete. Spealler: 3:29.",
+      "html": "<div class='label pop'>A FIRST</div><div class='big mid tilt pop'>NAMED FOR<br>AN ATHLETE</div><div class='chip w pop'>SPEALLER · 3:29</div>"
+    },
+    {
+      "say": "The Girls, number nineteen. What's your Amanda time?",
+      "caption": "The Girls #19. What's your Amanda time?",
+      "html": "<div class='kicker pop'>THE GIRLS · #19</div><div class='big mid tilt pop'>YOUR<br>TIME?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "THE GIRL WHO WAS REAL",
+    "title": "AMANDA",
+    "size": 190,
+    "sub": "THE GIRLS · #19"
+  }
+}
