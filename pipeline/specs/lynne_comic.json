@@ -1,0 +1,66 @@
+{
+  "slug": "lynne_comic",
+  "video_path": "videos/lynne_comic.mp4",
+  "cover_path": "covers/tile_lynne.jpg",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "She posted her score. That night, the workout got her name. Meet Lynne.",
+      "caption": "She posted her score. That night, the workout got her name. Meet Lynne.",
+      "html": "<div class='kicker pop'>THE GIRLS · #20</div><div class='big huge tilt pop' style='font-size:210px'>LYNNE</div><div class='chip w pop'>NAMED IN ONE NIGHT</div>"
+    },
+    {
+      "say": "Five rounds. Max body-weight bench press, then max pull-ups. No clock.",
+      "caption": "5 rounds for max reps: bench press (body weight) + pull-ups. No clock.",
+      "html": "<div class='label pop'>THE RECIPE · 5 ROUNDS</div><div class='card pop'><div class='label'>BODY WEIGHT</div><div class='big small'>BENCH PRESS</div></div><div class='card pop'><div class='label'>MAX REPS</div><div class='big small'>PULL-UPS</div></div><div class='chip w pop'>NO CLOCK</div>"
+    },
+    {
+      "say": "April twenty-second, two thousand four. It goes up on CrossFit dot com.",
+      "caption": "April 22, 2004: it goes up on CrossFit.com.",
+      "html": "<div class='label pop'>CROSSFIT.COM</div><div class='big mid white tilt pop'>APRIL 22<br>2004</div>"
+    },
+    {
+      "say": "In a New Hampshire garage gym, ex-powerlifter Lynne Pitts sees it.",
+      "caption": "In a New Hampshire garage gym, ex-powerlifter Lynne Pitts sees it.",
+      "html": "<div class='label pop'>NEW HAMPSHIRE · GARAGE GYM</div><div class='big mid tilt pop'>LYNNE<br>PITTS</div><div class='chip w pop'>EX-POWERLIFTER</div>"
+    },
+    {
+      "say": "First round: thirty pull-ups in a row. A personal record.",
+      "caption": "Round 1: 30 pull-ups in a row. A personal record.",
+      "html": "<div class='label pop'>ROUND 1</div><div class='big huge tilt pop' style='font-size:220px'>30</div><div class='chip w pop'>PULL-UPS IN A ROW · PR</div>"
+    },
+    {
+      "say": "Her total: seventy-seven bench presses at one fifteen, and ninety-five pull-ups.",
+      "caption": "Total: 77 bench presses at 115 lb + 95 pull-ups.",
+      "html": "<div class='label pop'>HER SCORE</div><div class='card pop'><div class='label'>BENCH · 115 LB</div><div class='big small'>77 REPS</div></div><div class='card pop'><div class='label'>PULL-UPS</div><div class='big small'>95 REPS</div></div>"
+    },
+    {
+      "say": "She posts at five thirteen p.m. At eight eleven, Greg Glassman replies.",
+      "caption": "She posts at 5:13 p.m. At 8:11 p.m., Greg Glassman replies.",
+      "html": "<div class='card pop'><div class='label'>5:13 PM</div><div class='big small'>LYNNE POSTS</div></div><div class='card pop'><div class='label'>8:11 PM</div><div class='big small'>COACH REPLIES</div></div>"
+    },
+    {
+      "say": "Congratulations, Lynne! This workout will bear your name from here on!",
+      "caption": "“Congratulations, Lynne! This workout will bear your name from here on!”",
+      "html": "<div class='label pop'>GREG GLASSMAN</div><div class='big mid white tilt pop' style='font-size:96px'>“THIS WORKOUT<br>WILL BEAR<br>YOUR NAME”</div>"
+    },
+    {
+      "say": "That same year, she joined CrossFit's staff. Her name is still on the whiteboard.",
+      "caption": "That same year, she joined CrossFit's staff. Her name is still on the whiteboard.",
+      "html": "<div class='label pop'>2004 → TODAY</div><div class='big mid tilt pop'>STILL ON<br>THE BOARD</div><div class='chip w pop'>STAFF SINCE 2004</div>"
+    },
+    {
+      "say": "The Girls, number twenty. How many pull-ups in your Lynne?",
+      "caption": "The Girls #20. How many pull-ups in your Lynne?",
+      "html": "<div class='kicker pop'>THE GIRLS · #20</div><div class='big mid tilt pop'>YOUR<br>REPS?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "NAMED IN ONE NIGHT",
+    "title": "LYNNE",
+    "size": 200,
+    "sub": "THE GIRLS · #20"
+  }
+}
