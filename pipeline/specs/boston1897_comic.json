@@ -1,0 +1,67 @@
+{
+  "slug": "boston1897_comic",
+  "video_path": "videos/boston1897_comic.mp4",
+  "cover_path": "covers/tile_boston1897.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "Boston's first marathon winner walked, cramped, and ran through a funeral.",
+      "caption": "Boston's first marathon winner walked, cramped, and ran through a funeral.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #20</div><div class='big tilt pop' style='font-size:170px'>BOSTON</div><div class='chip w pop'>THE FIRST ONE · 1897</div>"
+    },
+    {
+      "say": "Athens, eighteen ninety-six. U.S. team manager John Graham watches the first Olympic marathon.",
+      "caption": "Athens, 1896. U.S. team manager John Graham watches the first Olympic marathon.",
+      "html": "<div class='label pop'>ATHENS · 1896</div><div class='big mid white tilt pop'>JOHN GRAHAM</div><div class='chip pop'>FIRST U.S. OLYMPIC TEAM MANAGER</div>"
+    },
+    {
+      "say": "Back home, he wants one for Boston.",
+      "caption": "Back home, he wants one for Boston.",
+      "html": "<div class='label pop'>THE PLAN</div><div class='card pop'><div class='big small'>A MARATHON<br>FOR BOSTON</div></div><div class='chip w pop'>B.A.A.</div>"
+    },
+    {
+      "say": "April nineteenth, eighteen ninety-seven. Fifteen men line up in Ashland.",
+      "caption": "April 19, 1897. 15 men line up in Ashland.",
+      "html": "<div class='label pop'>PATRIOTS' DAY</div><div class='big mid white tilt pop'>APRIL 19</div><div class='big huge tilt pop'>1897</div><div class='chip w pop'>15 STARTERS · ASHLAND</div>"
+    },
+    {
+      "say": "No gun. The starter just shouts: Go!",
+      "caption": "No gun. The starter just shouts: \"Go!\"",
+      "html": "<div class='chip pop'><span class='strike'>STARTING GUN</span></div><div class='big tilt pop' style='font-size:260px'>GO!</div>"
+    },
+    {
+      "say": "On the Newton hills, New Yorker John McDermott takes the lead.",
+      "caption": "On the Newton hills, New Yorker John McDermott takes the lead.",
+      "html": "<div class='label pop'>24.5 MILES</div><div class='big mid white tilt pop'>McDERMOTT</div><div class='chip pop'>PASTIME A.C. · NEW YORK</div>"
+    },
+    {
+      "say": "Then a cramp. He walks, gets a rub, runs on.",
+      "caption": "Then a cramp. He walks, gets a rub, runs on.",
+      "html": "<div class='big tilt pop' style='font-size:180px'>CRAMP!</div><div class='row'><div class='chip pop'>WALK</div><div class='chip w pop'>RUB</div><div class='chip pop'>RUN</div></div>"
+    },
+    {
+      "say": "In Boston, he cuts through a funeral procession.",
+      "caption": "In Boston, he cuts through a funeral procession.",
+      "html": "<div class='label pop'>MASSACHUSETTS AVE.</div><div class='card pop'><div class='big small'>\"BREAKING A FUNERAL PROCESSION\"</div></div><div class='chip w pop'>— BOSTON GLOBE, 1897</div>"
+    },
+    {
+      "say": "He wins in two fifty-five ten. His verdict? This probably will be my last long race.",
+      "caption": "He wins in 2:55:10. His verdict? \"This probably will be my last long race.\"",
+      "html": "<div class='big huge tilt pop' style='font-size:200px'>2:55:10</div><div class='card pop'><div class='big small'>\"THIS PROBABLY WILL BE MY LAST LONG RACE\"</div></div>"
+    },
+    {
+      "say": "Running Backstories, number twenty. Would you have stopped?",
+      "caption": "Running Backstories #20. Would you have stopped?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #20</div><div class='label pop'>ATHENS → BOSTON</div><div class='big mid tilt pop'>WOULD YOU<br>HAVE STOPPED?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "THE FIRST ONE, 1897",
+    "title": "BOSTON",
+    "sub": "RUNNING BACKSTORIES · #20",
+    "size": 170
+  },
+  "caption": "The man who won the first Boston Marathon walked, cramped, and ran straight through a funeral procession. 🏃‍♂️⚰️\n\nAt the 1896 Athens Olympics, John Graham, the first U.S. Olympic team manager, watched the first Olympic marathon and came home to the Boston Athletic Association with a plan. On April 19, 1897, Patriots' Day, 15 men lined up at Metcalf's Mill in Ashland. No gun: the starter just shouted \"Go!\" Over the Newton hills, New Yorker John J. McDermott took the lead. His legs cramped, he walked, got a rubdown and ran on. In Boston, the Globe reported, he went through a funeral procession and stalled two electric cars. He won the 24.5-mile race in 2:55:10, almost 7 minutes clear, and said: \"This probably will be my last long race.\"\n\nRunning Backstories #20. Would you have stopped for the funeral? 👇\n\n#bostonmarathon #marathon #running #runninghistory #marathontraining #runningcommunity #sportshistory #backstoryclub",
+  "music_gain": 0.6
+}
