@@ -1,0 +1,66 @@
+{
+  "slug": "eva_comic",
+  "video_path": "videos/eva_comic.mp4",
+  "cover_path": "covers/tile_eva.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "An Olympic skier walked into a spin class. Meet Eva.",
+      "caption": "An Olympic skier walked into a spin class. Meet Eva.",
+      "html": "<div class='kicker pop'>THE GIRLS · #21</div><div class='big huge tilt pop' style='font-size:240px'>EVA</div><div class='chip w pop'>FROM THE SKI SLOPES</div>"
+    },
+    {
+      "say": "Eva Twardokens: two Winter Olympics, and world championship bronze in giant slalom.",
+      "caption": "Eva Twardokens: 2 Winter Olympics (1992, 1994) + 1985 world championship bronze, giant slalom.",
+      "html": "<div class='label pop'>U.S. SKI TEAM</div><div class='big mid tilt pop'>EVA<br>TWARDOKENS</div><div class='chip w pop'>OLYMPICS 1992 · 1994</div><div class='chip w pop'>1985 WORLDS BRONZE</div>"
+    },
+    {
+      "say": "Newly retired, she took a spin class. The instructor? Greg Glassman.",
+      "caption": "Newly retired, she took a spin class. The instructor? Greg Glassman.",
+      "html": "<div class='label pop'>A LOCAL SPIN CLASS</div><div class='big mid white tilt pop'>THE<br>INSTRUCTOR?</div><div class='chip w pop'>GREG GLASSMAN</div>"
+    },
+    {
+      "say": "He trained her for free. One session, she was hooked.",
+      "caption": "He trained her for free. One session, she was hooked.",
+      "html": "<div class='card pop'><div class='label'>THE OFFER</div><div class='big small'>TRAINING FOR FREE</div></div><div class='card pop'><div class='label'>AFTER 1 SESSION</div><div class='big small'>HOOKED</div></div>"
+    },
+    {
+      "say": "Her words: I've been doing it since nineteen ninety-eight.",
+      "caption": "“I've been doing it since 1998.”",
+      "html": "<div class='label pop'>EVA, IN HER WORDS</div><div class='big huge tilt pop' style='font-size:220px'>1998</div><div class='chip w pop'>THE VERY BEGINNINGS</div>"
+    },
+    {
+      "say": "In two thousand five, she starred in Nasty Girls, with Annie and Nicole.",
+      "caption": "In 2005, she starred in Nasty Girls with Annie Sakamoto and Nicole Carroll.",
+      "html": "<div class='label pop'>2005</div><div class='big mid tilt pop'>NASTY<br>GIRLS</div><div class='chip w pop'>EVA · ANNIE · NICOLE</div>"
+    },
+    {
+      "say": "Her Girl: five rounds. Run eight hundred meters, thirty kettlebell swings, thirty pull-ups.",
+      "caption": "Her Girl: 5 rounds of 800 m run, 30 kettlebell swings (2 pood / 70 lb), 30 pull-ups.",
+      "html": "<div class='label pop'>THE RECIPE · 5 ROUNDS</div><div class='card pop'><div class='label'>RUN</div><div class='big small'>800 M</div></div><div class='card pop'><div class='label'>2 POOD · 70 LB</div><div class='big small'>30 KB SWINGS</div></div><div class='card pop'><div class='label'>THEN</div><div class='big small'>30 PULL-UPS</div></div>"
+    },
+    {
+      "say": "That's four kilometers, one fifty swings, one fifty pull-ups.",
+      "caption": "That's 4 km, 150 swings, 150 pull-ups.",
+      "html": "<div class='label pop'>THE TOTAL</div><div class='big mid white tilt pop'>4 KM</div><div class='chip w pop'>150 SWINGS</div><div class='chip w pop'>150 PULL-UPS</div>"
+    },
+    {
+      "say": "February twenty-fourth, two thousand eight: CrossFit dot com posts it as Eva.",
+      "caption": "February 24, 2008: CrossFit.com posts it as “Eva”.",
+      "html": "<div class='label pop'>CROSSFIT.COM</div><div class='big mid tilt pop'>FEB 24<br>2008</div><div class='chip w pop'>WORKOUT: “EVA”</div>"
+    },
+    {
+      "say": "The Girls, number twenty-one. What's your Eva time?",
+      "caption": "The Girls #21. What's your Eva time?",
+      "html": "<div class='kicker pop'>THE GIRLS · #21</div><div class='big mid tilt pop'>YOUR<br>TIME?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "FROM THE SKI SLOPES",
+    "title": "EVA",
+    "size": 240,
+    "sub": "THE GIRLS · #21"
+  }
+}
