@@ -1,0 +1,67 @@
+{
+  "slug": "fartlek_comic",
+  "video_path": "videos/fartlek_comic.mp4",
+  "cover_path": "covers/tile_fartlek.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "Fartlek. Go ahead, laugh. It's Swedish, and it means speed play.",
+      "caption": "Fartlek. Go ahead, laugh. It's Swedish, and it means \"speed play\".",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #21</div><div class='big tilt pop' style='font-size:150px'>FARTLEK</div><div class='row'><div class='chip pop' style='white-space:nowrap'>FART = SPEED</div><div class='chip w pop' style='white-space:nowrap'>LEK = PLAY</div></div>"
+    },
+    {
+      "say": "The nineteen twenties. Paavo Nurmi and Finland keep beating Sweden's cross-country runners.",
+      "caption": "The 1920s. Paavo Nurmi and Finland keep beating Sweden's cross-country runners.",
+      "html": "<div class='label pop'>THE 1920s</div><div class='big mid white tilt pop'>FINLAND</div><div class='chip pop' style='white-space:nowrap'>THE FLYING FINN</div>"
+    },
+    {
+      "say": "Swedish coach Gosta Holmer, a nineteen twelve Olympic decathlon medalist, wants an answer.",
+      "caption": "Swedish coach Gösta Holmér, a 1912 Olympic decathlon medalist, wants an answer.",
+      "html": "<div class='label pop'>SWEDEN'S NATIONAL COACH</div><div class='big mid white tilt pop' style='font-size:120px'>GÖSTA<br>HOLMÉR</div><div class='chip w pop'>1912 OLYMPIC DECATHLON MEDALIST</div>"
+    },
+    {
+      "say": "His idea, in the late nineteen thirties: take the runners into the forest.",
+      "caption": "His idea, in the late 1930s: take the runners into the forest.",
+      "html": "<div class='label pop'>LATE 1930s</div><div class='card pop'><div class='big small'>INTO THE<br>FOREST</div></div>"
+    },
+    {
+      "say": "Run fast when you feel like it. Slow down to recover. Repeat.",
+      "caption": "Run fast when you feel like it. Slow down to recover. Repeat.",
+      "html": "<div class='big tilt pop' style='font-size:170px'>FAST</div><div class='big mid white tilt pop'>SLOW</div><div class='chip pop'>REPEAT</div>"
+    },
+    {
+      "say": "Speed and stamina, in one session.",
+      "caption": "Speed and stamina, in one session.",
+      "html": "<div class='big mid tilt pop'>SPEED</div><div class='big mid white tilt pop'>+ STAMINA</div><div class='chip w pop'>ONE SESSION</div>"
+    },
+    {
+      "say": "His runners Gunder Hegg and Arne Andersson trade the mile world record five times.",
+      "caption": "His runners Gunder Hägg and Arne Andersson swap the mile world record 5 times.",
+      "html": "<div class='label pop'>1942–1945</div><div class='row'><div class='chip pop'>HÄGG</div><div class='chip w pop'>ANDERSSON</div></div><div class='big mid white tilt pop'>MILE RECORD<br>× 5</div>"
+    },
+    {
+      "say": "July seventeenth, nineteen forty-five, in Malmo. Hegg runs four, oh one point four.",
+      "caption": "July 17, 1945, in Malmö. Hägg runs 4:01.4.",
+      "html": "<div class='label pop'>MALMÖ · JULY 17, 1945</div><div class='big huge tilt pop' style='font-size:210px'>4:01.4</div><div class='chip w pop'>GUNDER HÄGG</div>"
+    },
+    {
+      "say": "That record stands for almost nine years, until Roger Bannister.",
+      "caption": "That record stands for almost 9 years, until Roger Bannister.",
+      "html": "<div class='big huge tilt pop'>9</div><div class='big mid white tilt pop'>YEARS</div><div class='chip pop'>UNTIL BANNISTER · 1954</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-one. What's your go-to fartlek?",
+      "caption": "Running Backstories #21. What's your go-to fartlek?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #21</div><div class='label pop'>SPEED PLAY</div><div class='big mid tilt pop'>YOUR GO-TO<br>FARTLEK?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "IT MEANS SPEED PLAY",
+    "title": "FARTLEK",
+    "sub": "RUNNING BACKSTORIES · #21",
+    "size": 150
+  },
+  "caption": "Yes, \"fartlek\" is a real word. It's Swedish, and it means \"speed play\". 🇸🇪🏃‍♂️\n\nIn the 1920s, Paavo Nurmi and Finland kept beating Sweden's cross-country runners. Swedish national coach Gösta Holmér, a 1912 Olympic decathlon medalist, answered in the late 1930s with a new kind of run: out in the forest, go fast when you feel like it, slow down to recover, repeat. Speed and stamina in one session. His runners Gunder Hägg and Arne Andersson swapped the mile world record five times between 1942 and 1945, and on July 17, 1945 in Malmö, Hägg ran 4:01.4. It stood for almost nine years, until Roger Bannister.\n\nRunning Backstories #21. What's your go-to fartlek? 👇\n\n#fartlek #running #runningtraining #speedwork #runninghistory #trackandfield #runningcommunity #backstoryclub",
+  "music_gain": 0.6
+}
