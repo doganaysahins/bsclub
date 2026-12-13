@@ -1,0 +1,66 @@
+{
+  "slug": "hope_comic",
+  "video_path": "videos/hope_comic.mp4",
+  "cover_path": "covers/tile_hope.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Almost every Girl is named after a woman. Not this one. Meet Hope.",
+      "caption": "Almost every Girl is named after a woman. Not this one. Meet Hope.",
+      "html": "<div class='kicker pop'>THE GIRLS · #22</div><div class='big huge tilt pop' style='font-size:220px'>HOPE</div><div class='chip w pop'>NOT A WOMAN. A CAUSE.</div>"
+    },
+    {
+      "say": "June two thousand twelve. CrossFit launches CrossFit for Hope.",
+      "caption": "June 2012: CrossFit launches CrossFit for Hope.",
+      "html": "<div class='label pop'>JUNE 2012</div><div class='big mid tilt pop'>CROSSFIT<br>FOR HOPE</div><div class='chip w pop'>THE FIRST EDITION</div>"
+    },
+    {
+      "say": "A worldwide fundraiser for Saint Jude Children's Research Hospital, fighting childhood cancer.",
+      "caption": "A worldwide fundraiser for St. Jude Children's Research Hospital, fighting childhood cancer.",
+      "html": "<div class='label pop'>FOR</div><div class='big mid white tilt pop'>ST. JUDE</div><div class='chip w pop'>CHILDREN'S RESEARCH HOSPITAL</div><div class='chip w pop'>CHILDHOOD CANCER</div>"
+    },
+    {
+      "say": "The goal: one point seven million dollars. What it cost to run Saint Jude for one day.",
+      "caption": "The goal: $1.7 million. What it cost to run St. Jude for one day.",
+      "html": "<div class='label pop'>THE GOAL</div><div class='big huge tilt pop' style='font-size:180px'>$1.7M</div><div class='chip w pop'>= ONE DAY OF ST. JUDE</div>"
+    },
+    {
+      "say": "The workout borrowed the Fight Gone Bad format. Five stations, one minute each.",
+      "caption": "The workout borrowed the Fight Gone Bad format: 5 stations, 1 minute each.",
+      "html": "<div class='label pop'>SAME FORMAT AS</div><div class='big mid tilt pop'>FIGHT<br>GONE BAD</div><div class='chip w pop'>5 STATIONS · 1 MIN EACH</div>"
+    },
+    {
+      "say": "Burpees, power snatch, box jumps, thrusters, chest-to-bar pull-ups.",
+      "caption": "Burpees · power snatch 75 lb · box jumps 24 in · thrusters 75 lb · chest-to-bar pull-ups.",
+      "html": "<div class='label pop'>THE STATIONS</div><div class='card pop' style='margin:10px auto;padding:14px 28px'><div class='big small'>BURPEES</div></div><div class='card pop' style='margin:10px auto;padding:14px 28px'><div class='label'>75 LB</div><div class='big small'>POWER SNATCH</div></div><div class='card pop' style='margin:10px auto;padding:14px 28px'><div class='label'>24 IN</div><div class='big small'>BOX JUMPS</div></div><div class='card pop' style='margin:10px auto;padding:14px 28px'><div class='label'>75 LB</div><div class='big small'>THRUSTERS</div></div><div class='card pop' style='margin:10px auto;padding:14px 28px'><div class='big small'>CHEST-TO-BAR</div></div>"
+    },
+    {
+      "say": "Three rounds. The clock never stops. One point per rep.",
+      "caption": "3 rounds, 1 minute rest between. The clock never stops. 1 point per rep.",
+      "html": "<div class='label pop'>THE RULES</div><div class='big mid white tilt pop'>3 ROUNDS</div><div class='chip w pop'>CLOCK NEVER STOPS</div><div class='chip w pop'>1 POINT PER REP</div>"
+    },
+    {
+      "say": "Sponsors could pledge per rep. Say, fifty cents for every one.",
+      "caption": "Sponsors could pledge per rep. Say, 50¢ for every one.",
+      "html": "<div class='card pop'><div class='label'>A SPONSOR PLEDGE</div><div class='big small'>50¢ PER REP</div></div><div class='card pop'><div class='label'>200 REPS</div><div class='big small'>= $100</div></div>"
+    },
+    {
+      "say": "On June ninth, thousands of CrossFitters raised over one and a half million dollars.",
+      "caption": "June 9, 2012: thousands of CrossFitters raised over $1.5 million.",
+      "html": "<div class='label pop'>JUNE 9, 2012</div><div class='big huge tilt pop' style='font-size:180px'>$1.5M+</div><div class='chip w pop'>RAISED FOR ST. JUDE</div>"
+    },
+    {
+      "say": "The Girls, number twenty-two. What's your Hope score?",
+      "caption": "The Girls #22. What's your Hope score?",
+      "html": "<div class='kicker pop'>THE GIRLS · #22</div><div class='big mid tilt pop'>YOUR<br>SCORE?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "NAMED FOR A CAUSE",
+    "title": "HOPE",
+    "size": 240,
+    "sub": "THE GIRLS · #22"
+  }
+}
