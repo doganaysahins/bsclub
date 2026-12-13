@@ -1,0 +1,67 @@
+{
+  "slug": "zatopek_comic",
+  "video_path": "videos/zatopek_comic.mp4",
+  "cover_path": "covers/tile_zatopek.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "One runner, one Olympics, three golds. The last in his first ever marathon.",
+      "caption": "One runner, one Olympics, 3 golds. The last in his first ever marathon.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #22</div><div class='big huge tilt pop'>3</div><div class='big mid white tilt pop'>GOLDS</div><div class='chip pop' style='white-space:nowrap'>1 OLYMPICS</div>"
+    },
+    {
+      "say": "Helsinki, nineteen fifty-two. Emil Zatopek, the Czech Locomotive.",
+      "caption": "Helsinki, 1952. Emil Zátopek, the \"Czech Locomotive\".",
+      "html": "<div class='label pop'>HELSINKI · 1952</div><div class='big mid white tilt pop' style='font-size:130px'>EMIL<br>ZÁTOPEK</div><div class='chip w pop' style='white-space:nowrap'>THE CZECH LOCOMOTIVE</div>"
+    },
+    {
+      "say": "July twentieth. The ten thousand. Gold, by about a hundred metres.",
+      "caption": "July 20. The 10,000 m. Gold, by about 100 m.",
+      "html": "<div class='label pop'>JULY 20</div><div class='big tilt pop' style='font-size:170px'>10,000 m</div><div class='row'><div class='chip pop'>GOLD</div><div class='chip w pop'>BY ~100 m</div></div>"
+    },
+    {
+      "say": "July twenty-fourth. The five thousand. Gold again.",
+      "caption": "July 24. The 5,000 m. Gold again.",
+      "html": "<div class='label pop'>JULY 24</div><div class='big tilt pop' style='font-size:170px'>5,000 m</div><div class='chip pop'>GOLD #2</div>"
+    },
+    {
+      "say": "Same day, his wife Dana wins javelin gold.",
+      "caption": "Same day, his wife Dana wins javelin gold.",
+      "html": "<div class='label pop'>SAME DAY</div><div class='big mid white tilt pop'>DANA<br>ZÁTOPKOVÁ</div><div class='card pop'><div class='big small'>JAVELIN<br>GOLD</div></div>"
+    },
+    {
+      "say": "Then he enters the marathon. He'd never run one.",
+      "caption": "Then he enters the marathon. He'd never run one.",
+      "html": "<div class='label pop'>JULY 27</div><div class='big mid tilt pop'>THE<br>MARATHON</div><div class='chip w pop' style='white-space:nowrap'>NEVER RUN ONE BEFORE</div>"
+    },
+    {
+      "say": "Fifteen K in, he asks world record holder Jim Peters about the pace.",
+      "caption": "15 km in, he asks world record holder Jim Peters about the pace.",
+      "html": "<div class='label pop'>15 KM IN</div><div class='card pop'><div class='big small'>\"IS IT<br>GOOD ENOUGH?\"</div></div><div class='chip w pop'>JIM PETERS · WORLD RECORD HOLDER</div>"
+    },
+    {
+      "say": "Peters says: too slow. Zatopek speeds up. Peters never finishes.",
+      "caption": "Peters: \"Too slow.\" Zátopek speeds up. Peters never finishes.",
+      "html": "<div class='big mid white tilt pop'>\"TOO<br>SLOW.\"</div><div class='chip pop'>ZÁTOPEK SPEEDS UP</div><div class='chip w pop'>PETERS: DNF</div>"
+    },
+    {
+      "say": "Zatopek wins. Three golds, three Olympic records. Still unmatched.",
+      "caption": "Zátopek wins. 3 golds, 3 Olympic records. Still unmatched.",
+      "html": "<div class='label pop'>JULY 27 · 2:23</div><div class='big huge tilt pop'>3</div><div class='big mid white tilt pop'>GOLDS</div><div class='chip w pop'>3 OLYMPIC RECORDS</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-two. Five K, ten K or marathon: which would you pick?",
+      "caption": "Running Backstories #22. 5K, 10K or marathon: which would you pick?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #22</div><div class='label pop'>5K · 10K · MARATHON</div><div class='big mid tilt pop'>WHICH<br>WOULD YOU<br>PICK?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "3 GOLDS · 1 OLYMPICS",
+    "title": "ZÁTOPEK",
+    "sub": "RUNNING BACKSTORIES · #22",
+    "size": 150
+  },
+  "caption": "Three Olympic golds in eight days. The last one in his first ever marathon. 🇨🇿🏃‍♂️\n\nHelsinki, 1952. Emil Zátopek, the \"Czech Locomotive\", won the 10,000 m on July 20 by about 100 m in an Olympic record. On July 24 he won the 5,000 m with a 57.5-second last lap, another Olympic record, and that same day his wife Dana won javelin gold. Then he entered the marathon, a race he had never run. 15 km in, he asked Britain's world record holder Jim Peters about the pace. \"Too slow,\" said Peters. Zátopek sped up, Peters never finished, and Zátopek won on July 27 in 2:23, a third Olympic record. No one has done the triple since.\n\nRunning Backstories #22. 5K, 10K or marathon: which would you pick? 👇\n\n#zatopek #marathon #olympics #runninghistory #distancerunning #trackandfield #runningcommunity #backstoryclub",
+  "music_gain": 0.6
+}
