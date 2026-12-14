@@ -1,0 +1,61 @@
+{
+  "slug": "grettel_comic",
+  "video_path": "videos/grettel_comic.mp4",
+  "cover_path": "covers/tile_grettel.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Grettel is a Girl named after nobody. Grace's cousin, with burpees.",
+      "caption": "Grettel is a Girl named after nobody. Grace's cousin, with burpees.",
+      "html": "<div class='kicker pop'>THE GIRLS · #23</div><div class='big huge tilt pop' style='font-size:190px'>GRETTEL</div><div class='chip w pop'>NAMED AFTER NOBODY</div>"
+    },
+    {
+      "say": "January third, twenty twenty-one. CrossFit posts two new Girls in one day.",
+      "caption": "January 3, 2021: CrossFit.com posts 2 new Girls in one day.",
+      "html": "<div class='label pop'>JAN 3, 2021</div><div class='big mid tilt pop'>TWO NEW<br>GIRLS</div><div class='chip w pop'>GRETTEL + INGRID</div>"
+    },
+    {
+      "say": "By month's end, seven: Grettel, Ingrid, Barbara Ann, Lyla, Ellen, Andi and Lane.",
+      "caption": "By month's end, 7: Grettel · Ingrid · Barbara Ann · Lyla · Ellen · Andi · Lane",
+      "html": "<div class='label pop'>JANUARY 2021 · 7 NEW GIRLS</div><div class='chip w pop'>GRETTEL</div><div class='chip w pop'>INGRID</div><div class='chip w pop'>BARBARA ANN</div><div class='chip w pop'>LYLA</div><div class='chip w pop'>ELLEN</div><div class='chip w pop'>ANDI</div><div class='chip w pop'>LANE</div>"
+    },
+    {
+      "say": "CrossFit said they weren't named after anyone. They were cousins of the classic benchmarks.",
+      "caption": "CrossFit said they weren't named after anyone. They were \"cousins\" of the classic benchmarks.",
+      "html": "<div class='card pop'><div class='label'>NAMED AFTER</div><div class='big small strike'>ANYONE</div></div><div class='big mid white tilt pop'>COUSINS</div><div class='chip w pop'>OF THE CLASSIC GIRLS</div>"
+    },
+    {
+      "say": "Same look and feel, but different. Andi echoes Angie. Lyla echoes Linda.",
+      "caption": "Same look and feel, but different. Andi echoes Angie. Lyla echoes Linda.",
+      "html": "<div class='card pop'><div class='label'>ANGIE →</div><div class='big small'>ANDI</div></div><div class='card pop'><div class='label'>LINDA →</div><div class='big small'>LYLA</div></div>"
+    },
+    {
+      "say": "Grettel: ten rounds. Three clean and jerks at one thirty-five, three burpees over the bar.",
+      "caption": "Grettel: 10 rounds. 3 clean & jerks (135/95 lb) + 3 burpees over the bar.",
+      "html": "<div class='label pop'>10 ROUNDS FOR TIME</div><div class='card pop'><div class='label'>135 / 95 LB</div><div class='big small' style='font-size:84px'>3 CLEAN &amp; JERKS</div></div><div class='card pop'><div class='label'>OVER THE BAR</div><div class='big small'>3 BURPEES</div></div>"
+    },
+    {
+      "say": "Thirty clean and jerks at one thirty-five. That's Grace. Plus thirty burpees.",
+      "caption": "30 clean & jerks at 135 lb. That's Grace. Plus 30 burpees.",
+      "html": "<div class='label pop'>DO THE MATH</div><div class='big mid tilt pop'>GRACE<br>+ 30</div><div class='chip w pop'>BURPEES OVER THE BAR</div>"
+    },
+    {
+      "say": "Her twin, Ingrid, swaps in the snatch.",
+      "caption": "Her twin, Ingrid (same day), swaps in the snatch.",
+      "html": "<div class='label pop'>SAME DAY, SAME FORMAT</div><div class='big mid white tilt pop'>INGRID</div><div class='chip w pop'>3 SNATCHES + 3 BURPEES</div>"
+    },
+    {
+      "say": "The Girls, number twenty-three. Grace or Grettel: which one hurts more?",
+      "caption": "The Girls #23. Grace or Grettel: which one hurts more?",
+      "html": "<div class='kicker pop'>THE GIRLS · #23</div><div class='big mid tilt pop'>GRACE OR<br>GRETTEL?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "NAMED AFTER NOBODY",
+    "title": "GRETTEL",
+    "size": 190,
+    "sub": "THE GIRLS · #23"
+  }
+}
