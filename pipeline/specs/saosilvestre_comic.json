@@ -1,0 +1,62 @@
+{
+  "slug": "saosilvestre_comic",
+  "video_path": "videos/saosilvestre_comic.mp4",
+  "cover_path": "covers/tile_saosilvestre.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "say": "The world's most famous New Year's Eve race began with torches in Paris.",
+      "caption": "The world's most famous New Year's Eve race began with torches in Paris.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #23</div><div class='label pop'>DEC 31</div><div class='big mid white tilt pop'>NEW YEAR'S<br>EVE RACE</div><div class='chip pop' style='white-space:nowrap'>STARTED WITH TORCHES</div>"
+    },
+    {
+      "say": "Brazilian newspaperman Casper Libero sees a night race by torchlight in Paris, and brings the idea home to São Paulo.",
+      "caption": "Brazilian newspaperman Cásper Líbero sees a night race by torchlight in Paris and brings the idea home to São Paulo.",
+      "html": "<div class='label pop'>PARIS → SÃO PAULO</div><div class='big mid white tilt pop' style='font-size:120px'>CÁSPER<br>LÍBERO</div><div class='chip w pop' style='white-space:nowrap'>A NIGHT RACE BY TORCHLIGHT</div>"
+    },
+    {
+      "say": "December thirty-first, nineteen twenty-five. Saint Sylvester's Day. A race late at night.",
+      "caption": "December 31, 1925. Saint Sylvester's Day. A race late at night.",
+      "html": "<div class='label pop'>DEC 31 · 1925</div><div class='big mid white tilt pop'>SÃO<br>SILVESTRE</div><div class='chip w pop' style='white-space:nowrap'>A RACE AT NIGHT</div>"
+    },
+    {
+      "say": "Sixty signed up. Forty-eight showed up.",
+      "caption": "60 signed up. 48 showed up.",
+      "html": "<div class='big huge tilt pop'>60</div><div class='chip w pop'>SIGNED UP</div><div class='big huge white tilt pop'>48</div><div class='chip pop'>SHOWED UP</div>"
+    },
+    {
+      "say": "The winner, Alfredo Gomes, had run for Brazil at the Paris Olympics.",
+      "caption": "The winner, Alfredo Gomes, had run for Brazil at the 1924 Paris Olympics.",
+      "html": "<div class='label pop'>FIRST WINNER</div><div class='big mid white tilt pop' style='font-size:120px'>ALFREDO<br>GOMES</div><div class='chip pop' style='white-space:nowrap'>PARIS 1924 OLYMPIAN</div>"
+    },
+    {
+      "say": "Foreign runners came in nineteen forty-five. Women in nineteen seventy-five.",
+      "caption": "Foreign runners came in 1945. Women in 1975.",
+      "html": "<div class='label pop'>FOREIGN RUNNERS</div><div class='big tilt pop' style='font-size:170px'>1945</div><div class='label pop'>WOMEN</div><div class='big white tilt pop' style='font-size:170px'>1975</div>"
+    },
+    {
+      "say": "It ran at night until nineteen eighty-eight. Today it's fifteen K, in daylight.",
+      "caption": "It ran at night until 1988. Today it's 15K, in daylight.",
+      "html": "<div class='big mid white tilt pop'><span class='strike'>NIGHT</span></div><div class='big huge tilt pop'>15K</div><div class='chip w pop'>IN DAYLIGHT</div>"
+    },
+    {
+      "say": "The hundredth edition drew fifty thousand runners. The hundred and first is on December thirty-first.",
+      "caption": "The 100th edition drew 50,000 runners. The 101st is on Dec 31.",
+      "html": "<div class='label pop'>100th EDITION</div><div class='big tilt pop' style='font-size:170px'>50,000</div><div class='chip pop' style='white-space:nowrap'>#101 · DEC 31, 2026</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-three. How are you ending your year: running, or resting?",
+      "caption": "Running Backstories #23. How are you ending your year: running or resting?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #23</div><div class='label pop'>DEC 31</div><div class='big mid tilt pop'>RUNNING<br>OR<br>RESTING?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "NEW YEAR'S EVE · 1925",
+    "title": "SÃO SILVESTRE",
+    "sub": "RUNNING BACKSTORIES · #23",
+    "size": 120
+  },
+  "caption": "A night race by torchlight in Paris became Brazil's New Year's Eve tradition. 🎆🏃‍♂️\n\nBrazilian newspaperman Cásper Líbero saw runners racing at night with torches in Paris and brought the idea home. On December 31, 1925, Saint Sylvester's Day, São Paulo held its first São Silvestre: 60 signed up, 48 started, and Alfredo Gomes, who had run for Brazil at the 1924 Paris Olympics, won. Foreign runners joined from 1945, women from 1975. The race ran at night until 1988 and has been 15 km since 1991. Paul Tergat won it five times, Rosa Mota six in a row. The 100th edition sold out with 50,000 runners, and the 101st is on December 31.\n\nRunning Backstories #23. How are you ending your year: running or resting? 👇\n\n#saosilvestre #newyearseve #roadrace #runninghistory #saopaulo #runningcommunity #15k #backstoryclub",
+  "music_gain": 0.6
+}
