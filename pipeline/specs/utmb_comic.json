@@ -31,9 +31,9 @@
       "html": "<div class='label pop'>WINNER</div><div class='big mid white tilt pop'>DAWA<br>SHERPA</div><div class='big tilt pop' style='font-size:130px'>20:05:59</div><div class='chip w pop' style='white-space:nowrap'>“I PREFER THE COLD.”</div>"
     },
     {
-      "say": "Race director Michel Poletti ran it too. A ten-year dream that came true.",
-      "caption": "Race director Michel Poletti ran it too: \"a ten-year dream that came true.\"",
-      "html": "<div class='label pop'>THE ORGANIZER RAN IT</div><div class='big mid white tilt pop'>MICHEL<br>POLETTI</div><div class='chip pop' style='white-space:nowrap'>“A TEN-YEAR DREAM”</div>"
+      "say": "Co-founder Michel Poletti ran it too. A ten-year dream that came true.",
+      "caption": "Co-founder Michel Poletti ran it too: \"a ten-year dream that came true.\"",
+      "html": "<div class='label pop'>THE CO-FOUNDER RAN IT</div><div class='big mid white tilt pop'>MICHEL<br>POLETTI</div><div class='chip pop' style='white-space:nowrap'>“A TEN-YEAR DREAM”</div>"
     },
     {
       "say": "Krissy Moehl won the women's race in twenty-nine thirty-eight. The trip was a wedding gift from her boss.",
@@ -57,6 +57,6 @@
     "sub": "RUNNING BACKSTORIES · #24",
     "size": 120
   },
-  "caption": "722 runners started the first UTMB. Only 67 made it back to Chamonix. 🏔️🌧️\n\nAt 4 a.m. on August 30, 2003, the first Ultra-Trail du Mont-Blanc set off from Chamonix with no music and little fanfare. After weeks of heatwave, race day brought rain, sleet, hail and high winds, so organizers cut the Col des Fours and set three possible finish lines: Courmayeur, Champex-Lac and Chamonix. Nepal's Dawa Sherpa led from the Col du Bonhomme and won in 20:05:59 (\"I prefer the cold\"). Race director Michel Poletti ran it too and called it \"a ten-year dream that came true.\" American Krissy Moehl, on a trip that was a wedding gift from her boss, won the women's race in 29:38. Poletti came up with the short name, U.T.M.B., on the run into Chamonix.\n\nRunning Backstories #24. Would you start a race with three possible finish lines? 👇\n\n#utmb #ultratrail #trailrunning #ultrarunning #chamonix #montblanc #runninghistory #backstoryclub",
+  "caption": "722 runners started the first UTMB. Only 67 made it back to Chamonix. 🏔️🌧️\n\nAt 4 a.m. on August 30, 2003, the first Ultra-Trail du Mont-Blanc set off from Chamonix with no music and little fanfare. After weeks of heatwave, race day brought rain, sleet, hail and high winds, so organizers cut the Col des Fours and set three possible finish lines: Courmayeur, Champex-Lac and Chamonix. Nepal's Dawa Sherpa led from the Col du Bonhomme and won in 20:05:59 (\"I prefer the cold\"). Co-founder Michel Poletti, who started the race with Catherine Poletti, ran it too and called it \"a ten-year dream that came true.\" American Krissy Moehl, on a trip that was a wedding gift from her boss, won the women's race in 29:38. Poletti came up with the short name, U.T.M.B., on the run into Chamonix.\n\nRunning Backstories #24. Would you start a race with three possible finish lines? 👇\n\n#utmb #ultratrail #trailrunning #ultrarunning #chamonix #montblanc #runninghistory #backstoryclub",
   "music_gain": 0.6
 }
