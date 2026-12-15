@@ -1,0 +1,61 @@
+{
+  "slug": "nastygirls_comic",
+  "video_path": "videos/nastygirls_comic.mp4",
+  "cover_path": "covers/tile_nastygirls.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Three women. One grainy video. Nobody had told them women don't do muscle-ups.",
+      "caption": "3 women. 1 grainy video. Nobody had told them women don't do muscle-ups.",
+      "html": "<div class='kicker pop'>THE GIRLS · #24</div><div class='big huge tilt pop' style='font-size:170px'>NASTY<br>GIRLS</div><div class='chip w pop'>THE VIDEO THAT STARTED IT</div>"
+    },
+    {
+      "say": "December fourth, two thousand five. CrossFit dot com posts this.",
+      "caption": "December 4, 2005. CrossFit.com posts this:",
+      "html": "<div class='label pop'>DEC 4, 2005 · CROSSFIT.COM</div><div class='card pop'><div class='big small'>50 SQUATS</div></div><div class='card pop'><div class='big small'>7 MUSCLE-UPS</div></div><div class='card pop'><div class='label'>HANG POWER</div><div class='big small'>10 CLEANS</div></div><div class='chip w pop'>3 ROUNDS FOR TIME</div>"
+    },
+    {
+      "say": "Three early CrossFitters take it on: Annie Sakamoto, Eva Twardokens, Nicole Carroll.",
+      "caption": "3 early CrossFitters take it on: Annie Sakamoto, Eva Twardokens, Nicole Carroll.",
+      "html": "<div class='label pop'>ON CAMERA</div><div class='chip w pop'>ANNIE SAKAMOTO</div><div class='chip w pop'>EVA TWARDOKENS</div><div class='chip w pop'>NICOLE CARROLL</div>"
+    },
+    {
+      "say": "Carroll: women did not do muscle-ups. But no one had told us that. So we just did them.",
+      "caption": "Carroll: \"Apparently, women did not do muscle-ups... but no one had told us that. So we just did them.\"",
+      "html": "<div class='card pop'><div class='label'>WOMEN DON'T DO</div><div class='big small strike'>MUSCLE-UPS</div></div><div class='big mid white tilt pop'>SO WE<br>JUST DID<br>THEM</div>"
+    },
+    {
+      "say": "Twenty-one muscle-ups each. Thirty cleans at ninety-five pounds.",
+      "caption": "21 muscle-ups each. 30 hang power cleans at 95 lb.",
+      "html": "<div class='label pop'>EACH WOMAN</div><div class='big mid tilt pop'>21</div><div class='chip w pop'>MUSCLE-UPS</div><div class='big mid tilt pop'>30</div><div class='chip w pop'>CLEANS @ 95 LB</div>"
+    },
+    {
+      "say": "Annie, nine forty-seven. Eva, ten sixteen. Nicole, twelve fifty-one, in tears.",
+      "caption": "Annie 9:47 · Eva 10:16 · Nicole 12:51 (in tears at the end)",
+      "html": "<div class='card pop'><div class='label'>ANNIE</div><div class='big small'>9:47</div></div><div class='card pop'><div class='label'>EVA</div><div class='big small'>10:16</div></div><div class='card pop'><div class='label'>NICOLE · IN TEARS</div><div class='big small'>12:51</div></div>"
+    },
+    {
+      "say": "Dubbed Nasty Girls, it passed half a million YouTube views.",
+      "caption": "Dubbed \"Nasty Girls,\" it passed 500,000 YouTube views.",
+      "html": "<div class='label pop'>DUBBED</div><div class='big mid tilt pop'>NASTY<br>GIRLS</div><div class='chip w pop'>500,000+ YOUTUBE VIEWS</div>"
+    },
+    {
+      "say": "Twenty twenty-four: an elite remake. Alex Gazan, five twenty-two.",
+      "caption": "2024: an elite remake. Alex Gazan: 5:22.",
+      "html": "<div class='label pop'>2024 REMAKE</div><div class='big mid white tilt pop'>5:22</div><div class='chip w pop'>ALEX GAZAN</div>"
+    },
+    {
+      "say": "The Girls, number twenty-four. Could you beat Annie's nine forty-seven?",
+      "caption": "The Girls #24. Could you beat Annie's 9:47?",
+      "html": "<div class='kicker pop'>THE GIRLS · #24</div><div class='big mid tilt pop'>BEAT<br>9:47?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "THE VIDEO THAT STARTED IT",
+    "title": "NASTY GIRLS",
+    "size": 150,
+    "sub": "THE GIRLS · #24"
+  }
+}
