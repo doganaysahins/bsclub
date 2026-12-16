@@ -1,0 +1,62 @@
+{
+  "slug": "benoit_comic",
+  "video_path": "videos/benoit_comic.mp4",
+  "cover_path": "covers/tile_benoit.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "Seventeen days before the Olympic trials, she had knee surgery. Then she won Olympic gold.",
+      "caption": "17 days before the Olympic trials, she had knee surgery. Then she won Olympic gold.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #25</div><div class='big huge white tilt pop'>17</div><div class='chip w pop' style='white-space:nowrap'>DAYS: SURGERY → TRIALS</div><div class='big mid tilt pop'>GOLD</div>"
+    },
+    {
+      "say": "Until nineteen eighty-four, the longest Olympic run for women was fifteen hundred meters. Then L.A. added the marathon.",
+      "caption": "Until 1984, the longest Olympic run for women was 1500 m. Then LA added the marathon.",
+      "html": "<div class='label pop'>WOMEN'S LONGEST OLYMPIC RUN</div><div class='big huge white tilt pop'><span class='strike'>1500 M</span></div><div class='big mid tilt pop'>MARATHON</div><div class='chip w pop'>LOS ANGELES 1984</div>"
+    },
+    {
+      "say": "The American favorite, Joan Benoit, felt her right knee pop on a twenty-mile run in March.",
+      "caption": "The American favorite, Joan Benoit, felt her right knee pop on a 20-mile run in March.",
+      "html": "<div class='label pop'>THE FAVORITE</div><div class='big mid white tilt pop'>JOAN<br>BENOIT</div><div class='chip pop' style='white-space:nowrap'>KNEE \"POP\" · MARCH 1984</div>"
+    },
+    {
+      "say": "Arthroscopic surgery on April twenty-fifth. The trials were May twelfth.",
+      "caption": "Arthroscopic surgery: April 25. The trials: May 12.",
+      "html": "<div class='row pop'><div class='card'><div class='label'>SURGERY</div><div class='big' style='font-size:170px'>APR 25</div></div></div><div class='row pop'><div class='card'><div class='label'>TRIALS</div><div class='big' style='font-size:170px'>MAY 12</div></div></div>"
+    },
+    {
+      "say": "She won anyway, in two thirty-one oh four. I can't believe it, she said.",
+      "caption": "She won anyway, in 2:31:04. \"I can't believe it.\"",
+      "html": "<div class='label pop'>US TRIALS · OLYMPIA, WASH.</div><div class='big tilt white pop' style='font-size:170px'>2:31:04</div><div class='chip w pop' style='white-space:nowrap'>“I CAN'T BELIEVE IT.”</div>"
+    },
+    {
+      "say": "August fifth. Fifty women started. Benoit attacked in the third mile, and Grete Waitz let her go.",
+      "caption": "Aug 5, 1984. 50 women started. Benoit attacked in the third mile. Grete Waitz let her go.",
+      "html": "<div class='label pop'>AUG 5 · 1984 · 50 STARTERS</div><div class='big mid white tilt pop'>ATTACK<br>AT MILE 3</div><div class='chip pop' style='white-space:nowrap'>WAITZ LET HER GO</div>"
+    },
+    {
+      "say": "She ran alone to the stadium. Gold in two twenty-four fifty-two, an Olympic record.",
+      "caption": "She ran alone to the stadium. Gold in 2:24:52, an Olympic record.",
+      "html": "<div class='label pop'>OLYMPIC RECORD</div><div class='big tilt white pop' style='font-size:170px'>2:24:52</div><div class='chip pop' style='white-space:nowrap'>WAITZ +1:26 · MOTA BRONZE</div>"
+    },
+    {
+      "say": "Her words: This win is a triumph for women's athletics.",
+      "caption": "\"This win is a triumph for women's athletics.\"",
+      "html": "<div class='label pop'>JOAN BENOIT</div><div class='big mid white tilt pop' style='font-size:110px'>“A TRIUMPH<br>FOR WOMEN'S<br>ATHLETICS.”</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-five. Would you race a marathon seventeen days after surgery?",
+      "caption": "Running Backstories #25. Would you race a marathon 17 days after surgery?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #25</div><div class='big mid tilt pop'>WOULD<br>YOU<br>RACE?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "LA 1984 · FIRST WOMEN'S OLYMPIC MARATHON",
+    "title": "JOAN BENOIT",
+    "sub": "RUNNING BACKSTORIES · #25",
+    "size": 130
+  },
+  "caption": "17 days after knee surgery, she won the Olympic trials. Then she won Olympic gold. 🥇🏃‍♀️\n\nUntil 1984, the longest Olympic running event for women was 1500 m. Los Angeles added the first women's Olympic marathon, and Joan Benoit was the American favorite. In March her right knee popped on a 20-mile run; she had arthroscopic surgery on April 25, just 17 days before the US trials on May 12 in Olympia, Washington. She won anyway in 2:31:04 (\"I can't believe it\"). On August 5, 1984, 50 women started at Santa Monica College. Benoit attacked in the third mile, Grete Waitz let her go, and she ran alone to the Coliseum, winning in an Olympic record 2:24:52, 1:26 ahead of Waitz, with Rosa Mota third. \"This win is a triumph for women's athletics.\"\n\nRunning Backstories #25. Would you race a marathon 17 days after surgery? 👇\n\n#joanbenoit #olympicmarathon #marathon #womeninsport #runninghistory #marathontraining #running #backstoryclub",
+  "music_gain": 0.6
+}
