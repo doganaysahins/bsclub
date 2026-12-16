@@ -1,0 +1,66 @@
+{
+  "slug": "gwen_comic",
+  "video_path": "videos/gwen_comic.mp4",
+  "cover_path": "covers/tile_gwen.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "This Girl has no clock. Your score is the weight on the bar.",
+      "caption": "This Girl has no clock. Your score is the weight on the bar.",
+      "html": "<div class='kicker pop'>THE GIRLS · #25</div><div class='big huge tilt pop'>GWEN</div><div class='chip w pop'>NO CLOCK. JUST LOAD.</div>"
+    },
+    {
+      "say": "May twenty-fifth, two thousand three. CrossFit dot com posts clean and jerks, fifteen, twelve, nine.",
+      "caption": "May 25, 2003. CrossFit.com posts clean & jerks: 15-12-9.",
+      "html": "<div class='label pop'>MAY 25, 2003 · CROSSFIT.COM</div><div class='big mid tilt pop'>15-12-9</div><div class='chip w pop'>CLEAN &amp; JERK</div><div class='chip w pop'>SAME LOAD ALL 3 SETS</div>"
+    },
+    {
+      "say": "It keeps coming back. June. August. September. No name.",
+      "caption": "It keeps coming back. June, August, September 2003. Still no name.",
+      "html": "<div class='card pop'><div class='big small'>JUNE 30</div></div><div class='card pop'><div class='big small'>AUG 1</div></div><div class='card pop'><div class='big small'>SEPT 2</div></div><div class='chip w pop'>STILL NO NAME</div>"
+    },
+    {
+      "say": "September twenty-second. The site writes: the assigned name is new, but this lady has made regular appearances.",
+      "caption": "Sept 22, 2003: \"The assigned name is new but this lady has made regular appearances.\"",
+      "html": "<div class='label pop'>SEPT 22, 2003</div><div class='big mid white tilt pop'>MEET<br>GWEN</div><div class='chip w pop'>\"THIS LADY HAS MADE REGULAR APPEARANCES\"</div>"
+    },
+    {
+      "say": "And she brings a new rule. Touch and go at the floor only.",
+      "caption": "And she brings a new rule: touch and go at the floor only.",
+      "html": "<div class='label pop'>NEW RULE</div><div class='big mid tilt pop'>TOUCH<br>&amp; GO</div><div class='chip w pop'>AT THE FLOOR ONLY</div>"
+    },
+    {
+      "say": "Even a re-grip off the floor is a foul. No dumping the bar.",
+      "caption": "\"Even a re-grip off the floor is a foul.\" No dumping the bar.",
+      "html": "<div class='card pop'><div class='label'>FOUL</div><div class='big small strike'>RE-GRIP</div></div><div class='card pop'><div class='label'>FOUL</div><div class='big small strike'>DUMPING</div></div>"
+    },
+    {
+      "say": "Rest between sets. But every set is unbroken. Thirty-six reps, one weight.",
+      "caption": "Rest between sets. But each set is unbroken: 36 reps, 1 weight.",
+      "html": "<div class='label pop'>REST BETWEEN SETS</div><div class='big mid tilt pop'>36 REPS</div><div class='chip w pop'>EVERY SET UNBROKEN</div><div class='chip w pop'>ONE WEIGHT</div>"
+    },
+    {
+      "say": "Go too heavy and you foul. Too light and you left weight on the table.",
+      "caption": "Too heavy: you foul. Too light: you left weight on the table.",
+      "html": "<div class='card pop'><div class='label'>TOO HEAVY</div><div class='big small'>FOUL</div></div><div class='card pop'><div class='label'>TOO LIGHT</div><div class='big small'>WASTED</div></div><div class='chip w pop'>PICK ONCE. LIVE WITH IT.</div>"
+    },
+    {
+      "say": "By the end of two thousand four, she'd been posted at least ten times.",
+      "caption": "By the end of 2004, CrossFit.com had posted her at least 10 times.",
+      "html": "<div class='label pop'>2003 – 2004</div><div class='big huge tilt pop'>10×</div><div class='chip w pop'>AND COUNTING</div>"
+    },
+    {
+      "say": "The Girls, number twenty-five. What weight would you pick for Gwen?",
+      "caption": "The Girls #25. What weight would you pick for Gwen?",
+      "html": "<div class='kicker pop'>THE GIRLS · #25</div><div class='big mid tilt pop'>YOUR<br>LOAD?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "THE GIRL WITH NO CLOCK",
+    "title": "GWEN",
+    "size": 200,
+    "sub": "THE GIRLS · #25"
+  }
+}
