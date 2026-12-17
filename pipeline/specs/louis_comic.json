@@ -1,0 +1,67 @@
+{
+  "slug": "louis_comic",
+  "video_path": "videos/louis_comic.mp4",
+  "cover_path": "covers/tile_louis.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "The first Olympic marathon champion carried water for a living.",
+      "caption": "The first Olympic marathon champion carried water for a living.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #26</div><div class='label pop'>FIRST OLYMPIC MARATHON CHAMPION</div><div class='big huge white tilt pop'>WATER</div><div class='big mid tilt pop'>CARRIER</div>"
+    },
+    {
+      "say": "Athens, eighteen ninety-six. A brand new race: about forty kilometers, from Marathon to the stadium.",
+      "caption": "Athens, 1896. A brand-new race: about 40 km, from Marathon to the stadium.",
+      "html": "<div class='label pop'>ATHENS · 1896</div><div class='big huge white tilt pop'>40 KM</div><div class='chip w pop' style='white-space:nowrap'>MARATHON → STADIUM</div>"
+    },
+    {
+      "say": "April tenth. Seventeen men started. Thirteen of them were Greek.",
+      "caption": "April 10, 1896. 17 men started. 13 of them were Greek.",
+      "html": "<div class='label pop'>APRIL 10 · 1896</div><div class='row pop'><div class='card'><div class='label'>STARTERS</div><div class='big' style='font-size:230px'>17</div></div><div class='card'><div class='label'>GREEKS</div><div class='big' style='font-size:230px'>13</div></div></div>"
+    },
+    {
+      "say": "One was Spyridon Louis, twenty-three. He helped his father haul mineral water into Athens.",
+      "caption": "One was Spyridon Louis, 23. He helped his father haul mineral water into Athens.",
+      "html": "<div class='label pop'>MAROUSI · AGE 23</div><div class='big mid white tilt pop'>SPYRIDON<br>LOUIS</div><div class='chip pop' style='white-space:nowrap'>MINERAL WATER HAULER</div>"
+    },
+    {
+      "say": "In the second Greek trial race, he finished only fifth.",
+      "caption": "In the second Greek trial race, he finished only 5th.",
+      "html": "<div class='label pop'>GREEK TRIAL RACE</div><div class='big huge white tilt pop'>5TH</div><div class='chip w pop'>NOT EXACTLY A FAVORITE</div>"
+    },
+    {
+      "say": "Frenchman Lermusiaux led. Then Australian Flack. Both dropped out.",
+      "caption": "Frenchman Lermusiaux led. Then Australian Flack. Both dropped out.",
+      "html": "<div class='label pop'>THE LEADERS</div><div class='big mid white tilt pop'><span class='strike'>LERMUSIAUX</span></div><div class='big mid white tilt pop'><span class='strike'>FLACK</span></div><div class='chip pop'>BOTH OUT</div>"
+    },
+    {
+      "say": "Louis entered the stadium alone. Two Greek princes ran the final lap with him.",
+      "caption": "Louis entered the stadium alone. Two Greek princes ran the final lap with him.",
+      "html": "<div class='label pop'>FINAL LAP</div><div class='big mid white tilt pop'>TWO<br>PRINCES</div><div class='chip w pop' style='white-space:nowrap'>RAN IT WITH HIM</div>"
+    },
+    {
+      "say": "Two fifty-eight fifty, over seven minutes clear. Greece's only athletics win of those Games.",
+      "caption": "2:58:50, over 7 minutes clear. Greece's only athletics win of those Games.",
+      "html": "<div class='label pop'>GOLD</div><div class='big tilt white pop' style='font-size:170px'>2:58:50</div><div class='chip pop' style='white-space:nowrap'>+7 MIN · GREECE'S ONLY</div><div class='chip w pop' style='white-space:nowrap'>ATHLETICS WIN OF 1896</div>"
+    },
+    {
+      "say": "Offered riches, he asked only for a cart for his water. He never raced again.",
+      "caption": "Offered riches, he asked only for a cart for his water. He never raced again.",
+      "html": "<div class='label pop'>HIS ONLY ASK</div><div class='big huge white tilt pop'>A CART</div><div class='chip pop' style='white-space:nowrap'>NEVER RACED AGAIN</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-six. What would you have asked for?",
+      "caption": "Running Backstories #26. What would you have asked for?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #26</div><div class='big mid tilt pop'>WHAT<br>WOULD<br>YOU ASK?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "ATHENS 1896 · OLYMPIC MARATHON",
+    "title": "SPYRIDON LOUIS",
+    "sub": "RUNNING BACKSTORIES · #26",
+    "size": 120
+  },
+  "caption": "The first Olympic marathon champion carried water for a living. 💧🏃\n\nAthens, April 10, 1896: a brand-new race of about 40 km from Marathon to the Panathenaic Stadium. 17 men started, 13 of them Greek. One was Spyridon Louis, 23, from Marousi, who helped his father haul mineral water into Athens. He had finished only 5th in the second Greek trial race. Frenchman Albin Lermusiaux led, then Australian Edwin Flack; both dropped out. Louis entered the stadium alone, and Crown Prince Constantine and Prince George ran the final lap with him. 2:58:50, more than 7 minutes clear, Greece's only athletics win of the 1896 Games. Offered gifts and riches, he asked only for a cart to carry his water. He never raced again.\n\nRunning Backstories #26. What would you have asked for? 👇\n\n#spyridonlouis #olympicmarathon #athens1896 #marathon #olympichistory #runninghistory #running #backstoryclub",
+  "music_gain": 0.6
+}
