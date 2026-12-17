@@ -1,0 +1,61 @@
+{
+  "slug": "candy_comic",
+  "video_path": "videos/candy_comic.mp4",
+  "cover_path": "covers/tile_candy.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "You know Cindy. Meet her rarely seen cousin.",
+      "caption": "You know Cindy. Meet her rarely seen cousin.",
+      "html": "<div class='kicker pop'>THE GIRLS · #26</div><div class='big huge tilt pop'>CANDY</div><div class='chip w pop'>CINDY'S COUSIN</div>"
+    },
+    {
+      "say": "July twenty-eighth, two thousand six. CrossFit dot com posts two workouts. Between them: or.",
+      "caption": "July 28, 2006. CrossFit.com posts two workouts. Between them: OR.",
+      "html": "<div class='label pop'>JULY 28, 2006 · CROSSFIT.COM</div><div class='card pop'><div class='big small'>CANDY</div></div><div class='big mid white tilt pop'>OR</div><div class='card pop'><div class='big small'>MAGGIE</div></div>"
+    },
+    {
+      "say": "Candy. Five rounds: twenty pull-ups, forty push-ups, sixty squats.",
+      "caption": "Candy. 5 rounds: 20 pull-ups, 40 push-ups, 60 squats.",
+      "html": "<div class='label pop'>CANDY · 5 ROUNDS FOR TIME</div><div class='chip w pop'>20 PULL-UPS</div><div class='chip w pop'>40 PUSH-UPS</div><div class='chip w pop'>60 SQUATS</div>"
+    },
+    {
+      "say": "Maggie. Twenty handstand push-ups, forty pull-ups, sixty one-legged squats.",
+      "caption": "Maggie. 20 handstand push-ups, 40 pull-ups, 60 one-legged squats.",
+      "html": "<div class='label pop'>MAGGIE · 5 ROUNDS FOR TIME</div><div class='chip w pop'>20 HANDSTAND PUSH-UPS</div><div class='chip w pop'>40 PULL-UPS</div><div class='chip w pop'>60 PISTOLS</div>"
+    },
+    {
+      "say": "The hint: compare to Cindy and Mary.",
+      "caption": "The hint: \"Compare to Cindy and Mary.\"",
+      "html": "<div class='label pop'>THE HINT</div><div class='big mid tilt pop'>COMPARE<br>TO…</div><div class='chip w pop'>\"CINDY AND MARY\"</div>"
+    },
+    {
+      "say": "Cindy is five, ten, fifteen. Candy is the same ratio, times four.",
+      "caption": "Cindy: 5-10-15. Candy: the same ratio, ×4.",
+      "html": "<div class='card pop'><div class='label'>CINDY</div><div class='big small'>5-10-15</div></div><div class='card pop'><div class='label'>CANDY</div><div class='big small'>20-40-60</div></div><div class='chip w pop'>SAME RATIO ×4</div>"
+    },
+    {
+      "say": "Six hundred reps. Exactly twenty rounds of Cindy.",
+      "caption": "600 reps: 100 · 200 · 300. Exactly 20 rounds of Cindy.",
+      "html": "<div class='label pop'>ADD IT UP</div><div class='big huge tilt pop'>600</div><div class='chip w pop'>100 · 200 · 300</div><div class='chip w pop'>= 20 ROUNDS OF CINDY</div>"
+    },
+    {
+      "say": "In twenty eighteen, CrossFit called them the less frequently seen cousins of Cindy and Mary.",
+      "caption": "2018, CrossFit.com: \"the less frequently seen cousins of Cindy and Mary.\"",
+      "html": "<div class='label pop'>CROSSFIT.COM · 2018</div><div class='big mid white tilt pop'>RARELY<br>SEEN</div><div class='chip w pop'>\"LESS FREQUENTLY SEEN COUSINS\"</div>"
+    },
+    {
+      "say": "The Girls, number twenty-six. Candy or Cindy: which hurts more?",
+      "caption": "The Girls #26. Candy or Cindy: which hurts more?",
+      "html": "<div class='kicker pop'>THE GIRLS · #26</div><div class='big mid tilt pop'>CANDY<br>OR CINDY?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "CINDY'S RARELY SEEN COUSIN",
+    "title": "CANDY",
+    "size": 200,
+    "sub": "THE GIRLS · #26"
+  }
+}
