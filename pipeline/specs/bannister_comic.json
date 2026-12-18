@@ -1,0 +1,62 @@
+{
+  "slug": "bannister_comic",
+  "video_path": "videos/bannister_comic.mp4",
+  "cover_path": "covers/tile_bannister.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "The first sub four minute mile was run by a medical student.",
+      "caption": "The first sub-4-minute mile was run by a medical student.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #27</div><div class='label pop'>THE FIRST SUB-4 MILE</div><div class='big huge white tilt pop'>3:59</div><div class='chip w pop' style='white-space:nowrap'>BY A MEDICAL STUDENT</div>"
+    },
+    {
+      "say": "Helsinki, nineteen fifty-two. Roger Bannister, the Olympic favorite, finished fourth.",
+      "caption": "Helsinki, 1952. Roger Bannister, the Olympic 1500 m favorite, finished 4th.",
+      "html": "<div class='label pop'>HELSINKI 1952 · 1500 M</div><div class='big huge white tilt pop'>4TH</div><div class='chip w pop' style='white-space:nowrap'>THE EXPECTED WINNER</div>"
+    },
+    {
+      "say": "May sixth, nineteen fifty-four. After his hospital rounds in London, he sharpened his spikes on a lab grindstone and took the train to Oxford.",
+      "caption": "May 6, 1954. After hospital rounds in London, he sharpened his spikes on a lab grindstone and took the train to Oxford.",
+      "html": "<div class='label pop'>MAY 6 · 1954</div><div class='big mid white tilt pop'>HOSPITAL<br>ROUNDS</div><div class='chip pop' style='white-space:nowrap'>SPIKES ON A GRINDSTONE</div><div class='chip w pop' style='white-space:nowrap'>TRAIN → OXFORD</div>"
+    },
+    {
+      "say": "The wind whipped the flag. Then it eased. Right, we'll go for it.",
+      "caption": "The wind whipped the flag. Then it eased. \"Right, we'll go for it.\"",
+      "html": "<div class='label pop'>IFFLEY ROAD · OXFORD</div><div class='big mid white tilt pop'>“WE'LL GO<br>FOR IT.”</div><div class='chip pop' style='white-space:nowrap'>THE WIND DROPPED</div>"
+    },
+    {
+      "say": "Chris Brasher paced the first two laps. Halfway in one fifty-eight.",
+      "caption": "Chris Brasher paced the first two laps. Halfway in 1:58.",
+      "html": "<div class='label pop'>PACER 1 · CHRIS BRASHER</div><div class='big huge white tilt pop'>1:58</div><div class='chip w pop'>AT HALFWAY</div>"
+    },
+    {
+      "say": "Chris Chataway took over. Three laps in just over three minutes. He needed a fifty-nine second last lap.",
+      "caption": "Chris Chataway took over. 3 laps in 3:00.7. He needed a 59-second last lap.",
+      "html": "<div class='label pop'>PACER 2 · CHRIS CHATAWAY</div><div class='row pop'><div class='card'><div class='label'>3 LAPS</div><div class='big' style='font-size:120px'>3:00.7</div></div><div class='card'><div class='label'>NEEDED</div><div class='big' style='font-size:120px'>59 S</div></div></div>"
+    },
+    {
+      "say": "The announcer said three. The roar drowned out the rest. Three fifty-nine point four.",
+      "caption": "The announcer said \"three…\" The roar drowned out the rest. 3:59.4.",
+      "html": "<div class='label pop'>THE ANNOUNCEMENT</div><div class='big mid white tilt pop'>“THREE…”</div><div class='big tilt pop' style='font-size:190px'>3:59.4</div>"
+    },
+    {
+      "say": "Forty-six days later, John Landy ran faster. And Brasher? He went on to found the London Marathon.",
+      "caption": "46 days later, John Landy ran faster. And Brasher? He went on to found the London Marathon.",
+      "html": "<div class='label pop'>AFTERWARDS</div><div class='chip pop' style='white-space:nowrap'>46 DAYS · LANDY 3:57.9</div><div class='chip w pop' style='white-space:nowrap'>BRASHER → LONDON MARATHON</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-seven. What's your best mile time?",
+      "caption": "Running Backstories #27. What's your best mile time?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #27</div><div class='big mid tilt pop'>YOUR<br>BEST<br>MILE?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "OXFORD 1954 · THE MILE",
+    "title": "ROGER BANNISTER",
+    "sub": "RUNNING BACKSTORIES · #27",
+    "size": 110
+  },
+  "caption": "The first sub-4-minute mile was run by a medical student. ⏱️🏃\n\nAt the 1952 Helsinki Olympics, Roger Bannister was expected to win the 1500 m and finished 4th. On May 6, 1954, the 25-year-old did his rounds at St Mary's Hospital in London, sharpened his spikes on a lab grindstone and took the train to Oxford. At the Iffley Road track the wind whipped the flag, then eased: \"Right, we'll go for it.\" Chris Brasher paced the first two laps (1:58 at halfway), Chris Chataway took over, and after 3 laps in 3:00.7 Bannister needed a 59-second last lap. When the announcer said \"three…\", the crowd's roar drowned out the rest: 3:59.4. John Landy ran 3:57.9 just 46 days later. Bannister became a neurologist, and Brasher went on to found the London Marathon.\n\nRunning Backstories #27. What's your best mile time? 👇\n\n#rogerbannister #fourminutemile #mile #trackandfield #runninghistory #running #runner #backstoryclub",
+  "music_gain": 0.6
+}
