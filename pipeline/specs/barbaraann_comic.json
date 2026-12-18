@@ -1,0 +1,61 @@
+{
+  "slug": "barbaraann_comic",
+  "video_path": "videos/barbaraann_comic.mp4",
+  "cover_path": "covers/tile_barbaraann.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Barbara has a cousin. Same numbers, same rest, and every move made harder.",
+      "caption": "Barbara has a cousin. Same numbers, same rest, every move made harder.",
+      "html": "<div class='kicker pop'>THE GIRLS · #27</div><div class='big tilt pop' style='font-size:150px'>BARBARA<br>ANN</div><div class='chip w pop'>BARBARA'S COUSIN</div>"
+    },
+    {
+      "say": "The original, Barbara: twenty pull-ups, thirty push-ups, forty sit-ups, fifty squats.",
+      "caption": "The original, Barbara: 20 pull-ups, 30 push-ups, 40 sit-ups, 50 squats.",
+      "html": "<div class='label pop'>THE ORIGINAL · 2003</div><div class='big mid white tilt pop'>BARBARA</div><div class='chip w pop'>20 PULL-UPS</div><div class='chip w pop'>30 PUSH-UPS</div><div class='chip w pop'>40 SIT-UPS</div><div class='chip w pop'>50 SQUATS</div>"
+    },
+    {
+      "say": "Five rounds, each for time. Rest precisely three minutes.",
+      "caption": "5 rounds, each one for time. Rest precisely 3 minutes in between.",
+      "html": "<div class='big huge tilt pop'>5×</div><div class='chip w pop'>EACH ROUND FOR TIME</div><div class='card pop'><div class='label'>REST PRECISELY</div><div class='big small'>3:00</div></div>"
+    },
+    {
+      "say": "January fourth, twenty twenty-one. A new Girl appears: Barbara Ann.",
+      "caption": "January 4, 2021: CrossFit.com posts a new Girl, Barbara Ann.",
+      "html": "<div class='label pop'>JAN 4, 2021</div><div class='big mid tilt pop'>NEW GIRL</div><div class='chip w pop'>BARBARA ANN</div>"
+    },
+    {
+      "say": "One of seven new Girls that month. CrossFit called them cousins of the classics.",
+      "caption": "1 of 7 new Girls that month. CrossFit called them \"cousins\" of the classics.",
+      "html": "<div class='label pop'>JANUARY 2021 · 7 NEW GIRLS</div><div class='big mid white tilt pop'>COUSINS</div><div class='chip w pop'>OF THE CLASSIC GIRLS</div>"
+    },
+    {
+      "say": "Same twenty, thirty, forty, fifty. But pull-ups become handstand push-ups.",
+      "caption": "Same 20-30-40-50. But pull-ups become handstand push-ups...",
+      "html": "<div class='card pop'><div class='label'>20</div><div class='big small strike'>PULL-UPS</div></div><div class='big mid tilt pop' style='font-size:96px'>HANDSTAND<br>PUSH-UPS</div>"
+    },
+    {
+      "say": "Push-ups become deadlifts at one thirty-five. Squats become double-unders.",
+      "caption": "Push-ups become deadlifts (135/95 lb). Squats become double-unders.",
+      "html": "<div class='card pop'><div class='label'>30 PUSH-UPS →</div><div class='big small'>DEADLIFTS</div></div><div class='label pop'>135 / 95 LB</div><div class='card pop'><div class='label'>50 SQUATS →</div><div class='big small'>DOUBLE-<br>UNDERS</div></div>"
+    },
+    {
+      "say": "Only the sit-ups survive. And the rule stays: rest precisely three minutes.",
+      "caption": "Only the 40 sit-ups survive. And the rule stays: rest precisely 3 minutes.",
+      "html": "<div class='label pop'>THE ONLY SURVIVOR</div><div class='big mid white tilt pop'>40 SIT-UPS</div><div class='chip w pop'>+ REST PRECISELY 3:00</div>"
+    },
+    {
+      "say": "The Girls, number twenty-seven. Barbara or Barbara Ann: which one hurts more?",
+      "caption": "The Girls #27. Barbara or Barbara Ann: which one hurts more?",
+      "html": "<div class='kicker pop'>THE GIRLS · #27</div><div class='big mid tilt pop'>WHICH ONE<br>HURTS MORE?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "BARBARA'S COUSIN",
+    "title": "BARBARA ANN",
+    "size": 130,
+    "sub": "THE GIRLS · #27"
+  }
+}
