@@ -1,0 +1,62 @@
+{
+  "slug": "hakone_comic",
+  "video_path": "videos/hakone_comic.mp4",
+  "cover_path": "covers/tile_hakone.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "Japan's biggest race began as a plan to run across America.",
+      "caption": "Japan's biggest race began as a plan to run across America.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #28</div><div class='label pop'>THE HAKONE EKIDEN</div><div class='big mid white tilt pop'>RUN<br>ACROSS<br>AMERICA?</div><div class='chip w pop' style='white-space:nowrap'>THAT WAS THE PLAN</div>"
+    },
+    {
+      "say": "Nineteen seventeen. Japan's first ekiden: five hundred kilometers, Kyoto to Tokyo, in three days.",
+      "caption": "1917. Japan's first ekiden: about 500 km, Kyoto to Tokyo, in 3 days.",
+      "html": "<div class='label pop'>1917 · THE FIRST EKIDEN</div><div class='big huge white tilt pop'>500 KM</div><div class='chip pop' style='white-space:nowrap'>KYOTO → TOKYO</div><div class='chip w pop' style='white-space:nowrap'>3 DAYS · 23 STAGES</div>"
+    },
+    {
+      "say": "Ekiden: station, plus transmit. Runners pass a sash between stations.",
+      "caption": "Ekiden = \"station\" + \"transmit\". Runners pass a sash, the tasuki, between stations.",
+      "html": "<div class='label pop'>WHAT THE WORD MEANS</div><div class='big huge white tilt pop'>駅伝</div><div class='chip pop' style='white-space:nowrap'>STATION + TRANSMIT</div><div class='chip w pop' style='white-space:nowrap'>PASS THE TASUKI</div>"
+    },
+    {
+      "say": "Then Shizo Kanakuri dreamed bigger: a relay from San Francisco to New York.",
+      "caption": "Then Shizo Kanakuri, the 1912 Olympian, dreamed bigger: a relay from San Francisco to New York.",
+      "html": "<div class='label pop'>1919 · SHIZO KANAKURI</div><div class='big mid white tilt pop'>SAN<br>FRANCISCO</div><div class='chip pop'>↓</div><div class='big mid tilt pop'>NEW YORK</div>"
+    },
+    {
+      "say": "First, a trial. The Hakone mountains would play the Rockies.",
+      "caption": "First, a trial at home. The Hakone mountains would play the Rockies.",
+      "html": "<div class='label pop'>THE TRIAL RUN</div><div class='big mid white tilt pop'>HAKONE<br>PLAYS THE<br>ROCKIES</div><div class='chip w pop' style='white-space:nowrap'>TOKYO ⇄ HAKONE</div>"
+    },
+    {
+      "say": "February fourteenth, nineteen twenty. Only four schools found ten runners.",
+      "caption": "February 14, 1920. Only 4 schools could find 10 runners each.",
+      "html": "<div class='label pop'>FEB 14 · 1920</div><div class='big huge white tilt pop'>4</div><div class='row pop'><div class='chip'>WASEDA</div><div class='chip'>KEIO</div></div><div class='row pop'><div class='chip w'>MEIJI</div><div class='chip w'>TOKYO NORMAL</div></div>"
+    },
+    {
+      "say": "The winning anchor started eleven minutes behind, and won by twenty-five seconds.",
+      "caption": "Tokyo Higher Normal's anchor started 11 minutes behind, and won by 25 seconds.",
+      "html": "<div class='label pop'>THE ANCHOR · ZENSAKU MOGI</div><div class='row pop'><div class='card'><div class='label'>BEHIND</div><div class='big' style='font-size:120px'>11 MIN</div></div><div class='card'><div class='label'>WON BY</div><div class='big' style='font-size:120px'>25 S</div></div></div>"
+    },
+    {
+      "say": "America never happened. Hakone stayed. Two hundred seventeen kilometers, and TV ratings up to thirty percent.",
+      "caption": "America never happened. Hakone stayed. 217 km, 10 legs, and TV ratings up to 30%.",
+      "html": "<div class='label pop'>AMERICA? <span class='strike'>NEVER</span></div><div class='big huge white tilt pop'>217 KM</div><div class='chip pop' style='white-space:nowrap'>10 LEGS · 2 DAYS</div><div class='chip w pop' style='white-space:nowrap'>TV RATINGS UP TO 30%</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-eight. Which leg would you take?",
+      "caption": "Running Backstories #28. The 103rd edition starts January 2. Which leg would you take?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #28</div><div class='chip w pop' style='white-space:nowrap'>103RD EDITION · JAN 2–3</div><div class='big mid tilt pop'>WHICH<br>LEG IS<br>YOURS?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "JAPAN · SINCE 1920",
+    "title": "THE HAKONE EKIDEN",
+    "sub": "RUNNING BACKSTORIES · #28",
+    "size": 110
+  },
+  "caption": "Japan's biggest race began as a plan to run across America. 🇯🇵🏃\n\nJapan's first ekiden, in 1917, was a roughly 500 km relay from Kyoto to Tokyo over 3 days. \"Ekiden\" means \"station\" + \"transmit\": runners pass a sash, the tasuki, from station to station. In 1919, Shizo Kanakuri, the Olympian who never finished his 1912 Stockholm marathon, and his friends dreamed of a relay across America, from San Francisco to New York. First came a trial at home, with the Hakone mountains standing in for the Rockies. On February 14, 1920, only 4 schools could field 10 runners: Waseda, Keio, Meiji and Tokyo Higher Normal School. Tokyo Higher Normal's anchor, Zensaku Mogi, started 11 minutes behind, ran down Meiji and won by 25 seconds. The run across America never happened, but Hakone stayed: 10 legs, 217 km, TV ratings as high as 30%. The 103rd edition runs January 2–3, 2027.\n\nRunning Backstories #28. Which leg would you take? 👇\n\n#hakoneekiden #ekiden #japanrunning #relay #runninghistory #running #runner #marathon #backstoryclub",
+  "music_gain": 0.6
+}
