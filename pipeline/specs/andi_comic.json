@@ -1,0 +1,66 @@
+{
+  "slug": "andi_comic",
+  "video_path": "videos/andi_comic.mp4",
+  "cover_path": "covers/tile_andi.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Four hundred reps. One barbell. Meet Angie's heavier cousin.",
+      "caption": "400 reps. 1 barbell. Meet Angie's heavier cousin.",
+      "html": "<div class='kicker pop'>THE GIRLS · #28</div><div class='big huge tilt pop' style='font-size:220px'>ANDI</div><div class='chip w pop'>400 REPS · 1 BARBELL</div>"
+    },
+    {
+      "say": "First, Angie. One hundred pull-ups, push-ups, sit-ups and squats. Bodyweight only.",
+      "caption": "First, Angie: 100 pull-ups, 100 push-ups, 100 sit-ups, 100 squats. Bodyweight only.",
+      "html": "<div class='label pop'>THE ORIGINAL · 2003</div><div class='big mid white tilt pop'>ANGIE</div><div class='chip w pop'>100 PULL-UPS</div><div class='chip w pop'>100 PUSH-UPS</div><div class='chip w pop'>100 SIT-UPS</div><div class='chip w pop'>100 SQUATS</div>"
+    },
+    {
+      "say": "January twenty twenty-one. CrossFit releases its first new Girls in over a decade.",
+      "caption": "January 2021: CrossFit releases its first new Girls in over a decade.",
+      "html": "<div class='label pop'>JANUARY 2021</div><div class='big mid tilt pop'>NEW<br>GIRLS</div><div class='chip w pop'>FIRST IN OVER A DECADE</div>"
+    },
+    {
+      "say": "Not named after anyone, CrossFit said. Cousins of the classics.",
+      "caption": "Not named after anyone, CrossFit said. \"Cousins\" of the classics.",
+      "html": "<div class='card pop'><div class='label'>NAMED AFTER</div><div class='big small strike'>ANYONE</div></div><div class='big mid white tilt pop'>COUSINS</div><div class='chip w pop'>OF THE CLASSIC GIRLS</div>"
+    },
+    {
+      "say": "January fourteenth: Andi. Same idea as Angie. Four moves, one hundred reps each.",
+      "caption": "January 14, 2021: Andi. Same idea as Angie. 4 moves, 100 reps each.",
+      "html": "<div class='label pop'>CROSSFIT.COM · 210114</div><div class='card pop'><div class='label'>ANGIE →</div><div class='big small'>ANDI</div></div><div class='chip w pop'>4 MOVES × 100 REPS</div>"
+    },
+    {
+      "say": "But now there's a barbell. Hang power snatches. Push presses.",
+      "caption": "But now there's a barbell. 100 hang power snatches. 100 push presses.",
+      "html": "<div class='label pop'>FOR TIME</div><div class='card pop'><div class='label'>100</div><div class='big small' style='font-size:100px'>HANG POWER<br>SNATCHES</div></div><div class='card pop'><div class='label'>100</div><div class='big small'>PUSH PRESSES</div></div>"
+    },
+    {
+      "say": "Sumo deadlift high pulls. Front squats.",
+      "caption": "100 sumo deadlift high pulls. 100 front squats.",
+      "html": "<div class='label pop'>THEN</div><div class='card pop'><div class='label'>100</div><div class='big small' style='font-size:96px'>SUMO DEADLIFT<br>HIGH PULLS</div></div><div class='card pop'><div class='label'>100</div><div class='big small'>FRONT SQUATS</div></div>"
+    },
+    {
+      "say": "The prescribed load? Just sixty-five pounds for men, forty-five for women.",
+      "caption": "The prescribed load? Just 65 lb for men, 45 lb for women.",
+      "html": "<div class='label pop'>RX LOAD</div><div class='big huge tilt pop' style='font-size:200px;white-space:nowrap'>65/45</div><div class='chip w pop'>POUNDS · THAT'S IT</div>"
+    },
+    {
+      "say": "CrossFit's advice: keep it light, break it into sets, keep moving.",
+      "caption": "CrossFit's advice: keep it light, break it into sets, keep moving.",
+      "html": "<div class='label pop'>THE STRATEGY</div><div class='chip w pop'>KEEP IT LIGHT</div><div class='chip w pop'>BREAK IT UP</div><div class='big mid white tilt pop'>KEEP<br>MOVING</div>"
+    },
+    {
+      "say": "The Girls, number twenty-eight. Angie or Andi: which one would break you first?",
+      "caption": "The Girls #28. Angie or Andi: which one would break you first?",
+      "html": "<div class='kicker pop'>THE GIRLS · #28</div><div class='big mid tilt pop'>ANGIE OR<br>ANDI?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "ANGIE'S HEAVIER COUSIN",
+    "title": "ANDI",
+    "size": 220,
+    "sub": "THE GIRLS · #28"
+  }
+}
