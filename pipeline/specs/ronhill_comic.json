@@ -1,0 +1,67 @@
+{
+  "slug": "ronhill_comic",
+  "video_path": "videos/ronhill_comic.mp4",
+  "cover_path": "covers/tile_ronhill.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "One man ran every single day for fifty-two years.",
+      "caption": "One man ran every single day for 52 years.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #29</div><div class='label pop'>RON HILL · THE STREAK</div><div class='big huge white tilt pop'>52<br>YEARS</div><div class='chip w pop' style='white-space:nowrap'>NOT ONE DAY OFF</div>"
+    },
+    {
+      "say": "Tokyo, nineteen sixty-four. Eighteenth in the ten thousand, nineteenth in the marathon. He felt he'd failed.",
+      "caption": "Tokyo 1964. Ron Hill was 18th in the 10,000 m and 19th in the marathon. He felt he had failed.",
+      "html": "<div class='label pop'>TOKYO OLYMPICS · 1964</div><div class='big mid white tilt pop'>18TH<br>&amp; 19TH</div><div class='chip pop' style='white-space:nowrap'>10,000 M · MARATHON</div><div class='chip w pop' style='white-space:nowrap'>HE FELT HE FAILED</div>"
+    },
+    {
+      "say": "December twentieth, nineteen sixty-four, he went for a run. Then he never stopped.",
+      "caption": "On December 20, 1964, he went for a run. And then he never stopped.",
+      "html": "<div class='label pop'>DAY ONE</div><div class='big mid white tilt pop'>DEC 20<br>1964</div><div class='chip pop' style='white-space:nowrap'>62 YEARS AGO THIS WEEK</div>"
+    },
+    {
+      "say": "His only rule: at least one mile, at any pace.",
+      "caption": "His only rule: at least 1 mile, at any pace.",
+      "html": "<div class='label pop'>THE ONLY RULE</div><div class='big huge white tilt pop'>1 MILE</div><div class='chip w pop' style='white-space:nowrap'>ANY PACE · EVERY DAY</div>"
+    },
+    {
+      "say": "Nineteen seventy. He won Boston in two ten thirty, a course record by three minutes.",
+      "caption": "1970: he won Boston in 2:10:30, smashing the course record by 3 minutes. The first British winner.",
+      "html": "<div class='label pop'>BOSTON · 1970</div><div class='big huge white tilt pop'>2:10:30</div><div class='chip pop' style='white-space:nowrap'>COURSE RECORD −3 MIN</div><div class='chip w pop' style='white-space:nowrap'>FIRST BRITISH WINNER</div>"
+    },
+    {
+      "say": "Then Commonwealth gold in Edinburgh, in a European record.",
+      "caption": "That summer in Edinburgh: Commonwealth Games gold in a European record, 2:09:28.",
+      "html": "<div class='label pop'>EDINBURGH · 1970</div><div class='big huge white tilt pop'>2:09:28</div><div class='chip pop' style='white-space:nowrap'>COMMONWEALTH GOLD</div><div class='chip w pop' style='white-space:nowrap'>EUROPEAN RECORD</div>"
+    },
+    {
+      "say": "A car crash broke his sternum. Then bunion surgery. The streak survived both.",
+      "caption": "In 1993 a car crash broke his sternum. Then came bunion surgery. The streak survived both.",
+      "html": "<div class='label pop'>STILL RUNNING</div><div class='row pop'><div class='chip'>BROKEN STERNUM</div></div><div class='row pop'><div class='chip w'>BUNION SURGERY</div></div><div class='big mid white tilt pop'>STREAK<br>ALIVE</div>"
+    },
+    {
+      "say": "January twenty seventeen. His heart started to hurt. At seventy-eight, he took a day off.",
+      "caption": "January 30, 2017. \"After 400m my heart started to hurt.\" At 78, he took a day off.",
+      "html": "<div class='label pop'>JAN 30 · 2017 · AGE 78</div><div class='big mid white tilt pop'>“MY HEART<br>STARTED<br>TO HURT”</div><div class='chip w pop' style='white-space:nowrap'>THE FIRST DAY OFF</div>"
+    },
+    {
+      "say": "Final count: fifty-two years and thirty-nine days.",
+      "caption": "Final count: 52 years and 39 days. Over 158,000 miles logged in his lifetime by 2013.",
+      "html": "<div class='label pop'>THE FINAL COUNT</div><div class='big mid white tilt pop'>52 YEARS<br>39 DAYS</div><div class='chip w pop' style='white-space:nowrap'>158,000+ LIFETIME MILES</div>"
+    },
+    {
+      "say": "Running Backstories, number twenty-nine. What's your longest streak?",
+      "caption": "Running Backstories #29. What's your longest running streak?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #29</div><div class='big mid tilt pop'>YOUR<br>LONGEST<br>STREAK?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "EVERY DAY · 1964–2017",
+    "title": "THE 52-YEAR STREAK",
+    "sub": "RUNNING BACKSTORIES · #29",
+    "size": 110
+  },
+  "caption": "He ran every single day for 52 years. 🏃‍♂️🔥\n\nAt the Tokyo 1964 Olympics, Britain's Ron Hill finished 18th in the 10,000 m and 19th in the marathon, and felt he had failed. On December 20, 1964, 62 years ago this week, he started a running streak with one rule: at least 1 mile a day, at any pace. In 1970 he won the Boston Marathon in 2:10:30, smashing the course record by 3 minutes, the first British winner, then took Commonwealth Games gold in Edinburgh in a European record of 2:09:28. A 1993 car crash broke his sternum, later came bunion surgery, and the streak survived both. On January 30, 2017, aged 78, \"after 400m my heart started to hurt,\" and he finally took a day off. Final count: 52 years and 39 days.\n\nRunning Backstories #29. What's your longest running streak? 👇\n\n#ronhill #runstreak #runningstreak #bostonmarathon #runninghistory #running #runner #marathon #backstoryclub",
+  "music_gain": 0.6
+}
