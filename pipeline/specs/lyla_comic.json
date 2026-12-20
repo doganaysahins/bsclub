@@ -1,0 +1,61 @@
+{
+  "slug": "lyla_comic",
+  "video_path": "videos/lyla_comic.mp4",
+  "cover_path": "covers/tile_lyla.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Fifty-five muscle-ups. Fifty-five clean and jerks. At your own bodyweight. Meet Lyla.",
+      "caption": "55 muscle-ups. 55 clean & jerks. At your own bodyweight. Meet Lyla.",
+      "html": "<div class='kicker pop'>THE GIRLS · #29</div><div class='big huge tilt pop'>LYLA</div><div class='chip w pop'>55 + 55 @ BODYWEIGHT</div>"
+    },
+    {
+      "say": "January seventh, twenty twenty-one. CrossFit posts a brand new Girl.",
+      "caption": "January 7, 2021: CrossFit.com posts a brand new Girl.",
+      "html": "<div class='label pop'>JAN 7, 2021</div><div class='big mid tilt pop'>A NEW<br>GIRL</div><div class='chip w pop'>CROSSFIT.COM</div>"
+    },
+    {
+      "say": "One of seven new Girls that January. CrossFit said the names aren't dedicated to anyone.",
+      "caption": "1 of 7 new Girls that January. CrossFit said the names aren't dedicated to anyone.",
+      "html": "<div class='label pop'>JANUARY 2021 · 7 NEW GIRLS</div><div class='card pop'><div class='label'>NAMED AFTER</div><div class='big small strike'>ANYONE</div></div><div class='chip w pop'>JUST A NAME</div>"
+    },
+    {
+      "say": "The workout: ten to one, for time. Muscle-ups, and clean and jerks with a bar that weighs what you weigh.",
+      "caption": "The workout: 10 → 1 reps for time. Muscle-ups + clean & jerks at bodyweight.",
+      "html": "<div class='label pop'>10 → 1 · FOR TIME</div><div class='card pop'><div class='label'>GYMNASTICS</div><div class='big small'>MUSCLE-UPS</div></div><div class='card pop'><div class='label'>BAR = YOUR BODYWEIGHT</div><div class='big small' style='font-size:84px'>CLEAN &amp; JERKS</div></div>"
+    },
+    {
+      "say": "Ten, nine, eight, all the way down to one. That adds up to fifty-five of each.",
+      "caption": "10 + 9 + 8 + … + 1 = 55 of each.",
+      "html": "<div class='label pop'>DO THE MATH</div><div class='big mid pop' style='font-size:96px'>10+9+8+…+1</div><div class='big huge white tilt pop'>55</div><div class='chip w pop'>OF EACH</div>"
+    },
+    {
+      "say": "Sound familiar? Linda is also a ten-to-one ladder, with loads based on bodyweight.",
+      "caption": "Sound familiar? Linda is also a ladder from 10 down to 1, with loads based on bodyweight.",
+      "html": "<div class='label pop'>SOUND FAMILIAR?</div><div class='big mid white tilt pop'>LINDA</div><div class='chip w pop'>ALSO 10 → 1</div><div class='chip w pop'>BODYWEIGHT LOADS</div>"
+    },
+    {
+      "say": "But Linda is three barbell lifts. Lyla keeps one lift and adds muscle-ups.",
+      "caption": "But Linda is 3 barbell lifts. Lyla keeps 1 lift and adds muscle-ups.",
+      "html": "<div class='card pop'><div class='label'>LINDA</div><div class='big small' style='font-size:84px'>DEADLIFT<br>BENCH · CLEAN</div></div><div class='card pop'><div class='label'>LYLA</div><div class='big small' style='font-size:84px'>MUSCLE-UP<br>+ C&amp;J</div></div>"
+    },
+    {
+      "say": "The ladder gets shorter every round. The bar never gets lighter.",
+      "caption": "The ladder gets shorter every round. The bar never gets lighter.",
+      "html": "<div class='big mid tilt pop'>SHORTER<br>LADDER</div><div class='big mid white pop'>SAME<br>BAR</div>"
+    },
+    {
+      "say": "The Girls, number twenty-nine. Lyla or Linda: which ladder would you rather climb?",
+      "caption": "The Girls #29. Lyla or Linda: which ladder would you rather climb?",
+      "html": "<div class='kicker pop'>THE GIRLS · #29</div><div class='big mid tilt pop'>LYLA OR<br>LINDA?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "55 MUSCLE-UPS · 55 C&J",
+    "title": "LYLA",
+    "size": 220,
+    "sub": "THE GIRLS · #29"
+  }
+}
