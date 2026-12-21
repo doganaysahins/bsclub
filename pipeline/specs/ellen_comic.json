@@ -1,0 +1,66 @@
+{
+  "slug": "ellen_comic",
+  "video_path": "videos/ellen_comic.mp4",
+  "cover_path": "covers/tile_ellen.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Take Helen. Drop the H. Meet Ellen.",
+      "caption": "Take Helen. Drop the H. Meet Ellen.",
+      "html": "<div class='kicker pop'>THE GIRLS · #30</div><div class='big mid white pop'><span class='strike'>H</span>ELEN</div><div class='big huge tilt pop' style='font-size:200px'>ELLEN</div>"
+    },
+    {
+      "say": "January tenth, twenty twenty-one. CrossFit dot com posts a new benchmark.",
+      "caption": "January 10, 2021: CrossFit.com posts a new benchmark.",
+      "html": "<div class='label pop'>JAN 10, 2021</div><div class='big mid tilt pop'>A NEW<br>GIRL</div><div class='chip w pop'>CROSSFIT.COM · 210110</div>"
+    },
+    {
+      "say": "One of seven new Girls that January. The first new batch in over a decade.",
+      "caption": "1 of 7 new Girls that January. The first new batch in over a decade.",
+      "html": "<div class='label pop'>JANUARY 2021 · 7 NEW GIRLS</div><div class='big mid tilt pop'>FIRST IN<br>10+ YEARS</div><div class='chip w pop'>GRETTEL · INGRID · BARBARA ANN</div><div class='chip w pop'>LYLA · ELLEN · ANDI · LANE</div>"
+    },
+    {
+      "say": "And like the others, CrossFit said the name isn't dedicated to anyone.",
+      "caption": "Like the others, CrossFit said the name isn't dedicated to anyone.",
+      "html": "<div class='card pop'><div class='label'>NAMED AFTER</div><div class='big small strike'>ANYONE</div></div><div class='chip w pop'>JUST A NAME</div>"
+    },
+    {
+      "say": "The workout: three rounds. Twenty burpees, twenty-one dumbbell snatches, twelve dumbbell thrusters.",
+      "caption": "3 rounds for time: 20 burpees · 21 DB snatches · 12 DB thrusters (50/35 lb)",
+      "html": "<div class='label pop'>3 ROUNDS FOR TIME · 50/35 LB</div><div class='card pop'><div class='label'>20</div><div class='big small'>BURPEES</div></div><div class='card pop'><div class='label'>21 · ONE DUMBBELL</div><div class='big small'>SNATCHES</div></div><div class='card pop'><div class='label'>12 · TWO DUMBBELLS</div><div class='big small'>THRUSTERS</div></div>"
+    },
+    {
+      "say": "Now look at Helen. Three rounds. A four hundred meter run, twenty-one swings, twelve pull-ups.",
+      "caption": "Helen: 3 rounds. 400 m run · 21 kettlebell swings · 12 pull-ups.",
+      "html": "<div class='label pop'>HELEN · 3 ROUNDS</div><div class='chip w pop'>400 M RUN</div><div class='chip w pop'>21 KB SWINGS</div><div class='chip w pop'>12 PULL-UPS</div>"
+    },
+    {
+      "say": "Same three rounds. Same twenty-one, then twelve.",
+      "caption": "Same 3 rounds. Same 21, then 12.",
+      "html": "<div class='label pop'>SPOT THE PATTERN</div><div class='big huge tilt pop'>21 · 12</div><div class='chip w pop'>× 3 ROUNDS</div>"
+    },
+    {
+      "say": "Ellen adds up to one hundred fifty-nine reps.",
+      "caption": "Ellen adds up to 159 reps.",
+      "html": "<div class='label pop'>DO THE MATH</div><div class='big huge tilt pop'>159</div><div class='chip w pop'>REPS</div>"
+    },
+    {
+      "say": "CrossFit's target: twelve to fifteen minutes. Snatches and thrusters in just one or two sets.",
+      "caption": "CrossFit's target: 12–15 minutes. Snatches & thrusters in only 1–2 sets.",
+      "html": "<div class='label pop'>THE TARGET</div><div class='big mid tilt pop'>12–15<br>MIN</div><div class='chip w pop'>1–2 SETS, MINIMAL REST</div>"
+    },
+    {
+      "say": "The Girls, number thirty. Helen or Ellen: which one hurts more?",
+      "caption": "The Girls #30. Helen or Ellen: which one hurts more?",
+      "html": "<div class='kicker pop'>THE GIRLS · #30</div><div class='big mid tilt pop'>HELEN OR<br>ELLEN?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "HELEN WITHOUT THE H",
+    "title": "ELLEN",
+    "size": 200,
+    "sub": "THE GIRLS · #30"
+  }
+}
