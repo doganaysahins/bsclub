@@ -1,0 +1,67 @@
+{
+  "slug": "kipchoge159_comic",
+  "video_path": "videos/kipchoge159_comic.mp4",
+  "cover_path": "covers/tile_kipchoge159.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "No human had run a marathon under two hours. Then one man did.",
+      "caption": "No human had ever run a marathon in under 2 hours. Then one man did.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #30</div><div class='label pop'>ELIUD KIPCHOGE · VIENNA</div><div class='big huge white tilt pop'>1:59</div><div class='chip w pop' style='white-space:nowrap'>THE SUB-2 MARATHON</div>"
+    },
+    {
+      "say": "Monza, Italy, twenty seventeen. Two hours and twenty-five seconds.",
+      "caption": "May 6, 2017. A race track in Monza, Italy. Kipchoge ran 2:00:25.",
+      "html": "<div class='label pop'>MONZA · 2017</div><div class='big huge white tilt pop'>2:00:25</div><div class='chip w pop' style='white-space:nowrap'>25 SECONDS TOO SLOW</div>"
+    },
+    {
+      "say": "On the last lap, he said, the time escaped.",
+      "caption": "\"On the last lap I lost 10 seconds and the time escaped.\"",
+      "html": "<div class='label pop'>KIPCHOGE · 2017</div><div class='big mid white tilt pop'>“THE TIME<br>ESCAPED”</div><div class='chip pop' style='white-space:nowrap'>LOST 10 S ON THE LAST LAP</div>"
+    },
+    {
+      "say": "October twenty nineteen, Vienna. He tried again.",
+      "caption": "October 12, 2019. Vienna. 8:15 a.m. He tried again.",
+      "html": "<div class='label pop'>ATTEMPT #2</div><div class='big mid white tilt pop'>VIENNA<br>OCT 12<br>2019</div><div class='chip w pop' style='white-space:nowrap'>START 8:15 A.M.</div>"
+    },
+    {
+      "say": "A nine point six kilometer loop through the Prater park.",
+      "caption": "The course: a 9.6 km loop through Vienna's Prater park, run more than 4 times.",
+      "html": "<div class='label pop'>THE COURSE</div><div class='big huge white tilt pop'>9.6 KM</div><div class='chip pop' style='white-space:nowrap'>PRATER PARK LOOP</div><div class='chip w pop' style='white-space:nowrap'>4+ LAPS</div>"
+    },
+    {
+      "say": "A green laser from an electric car, set at two fifty per kilometer.",
+      "caption": "An electric car beamed a green laser onto the road: a constant 2:50 per km.",
+      "html": "<div class='label pop'>THE PACE</div><div class='big huge white tilt pop'>2:50</div><div class='chip pop' style='white-space:nowrap'>PER KILOMETER</div><div class='chip w pop' style='white-space:nowrap'>GREEN LASER LINE</div>"
+    },
+    {
+      "say": "Elite pacers took turns, shielding him in a V.",
+      "caption": "Teams of elite pacers rotated in a V-shaped shield. Among them: the Ingebrigtsen brothers and Bernard Lagat.",
+      "html": "<div class='label pop'>THE SHIELD</div><div class='big huge white tilt pop'>V</div><div class='row pop'><div class='chip'>INGEBRIGTSENS</div></div><div class='row pop'><div class='chip w'>LAGAT · CENTROWITZ</div></div>"
+    },
+    {
+      "say": "Five hundred meters out, they stepped aside. One fifty-nine, forty.",
+      "caption": "With 500 m left, the pacers stepped aside. He pounded his chest. 1:59:40.",
+      "html": "<div class='label pop'>THE FINISH</div><div class='big huge white tilt pop'>1:59:40</div><div class='chip w pop' style='white-space:nowrap'>FIRST HUMAN UNDER 2 HOURS</div>"
+    },
+    {
+      "say": "Never an official record. His message: no human is limited.",
+      "caption": "Not an official world record: the conditions were built for him. His message: \"No human is limited.\"",
+      "html": "<div class='label pop'>NOT A RECORD. A MESSAGE.</div><div class='big mid white tilt pop'>“NO HUMAN<br>IS LIMITED”</div>"
+    },
+    {
+      "say": "Running Backstories, number thirty. How long could you hold two fifty a kilometer?",
+      "caption": "Running Backstories #30. How long could you hold 2:50 per km?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #30</div><div class='big mid tilt pop'>HOW LONG<br>COULD YOU<br>HOLD 2:50?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "VIENNA · 2019",
+    "title": "THE SUB-2 MARATHON",
+    "sub": "RUNNING BACKSTORIES · #30",
+    "size": 110
+  },
+  "caption": "The first human to run a marathon in under 2 hours. ⏱️🔥\n\nOn May 6, 2017, on a race track in Monza, Italy, Eliud Kipchoge ran 2:00:25. \"On the last lap I lost 10 seconds and the time escaped.\" On October 12, 2019, he tried again in Vienna: a 9.6 km loop through the Prater park, run more than four times, a green laser beamed from an electric car at a constant 2:50 per km, and rotating teams of elite pacers, including the Ingebrigtsen brothers and Bernard Lagat, shielding him in a V. With 500 m left the pacers stepped aside, he pounded his chest and crossed in 1:59:40. It was never an official world record, because the conditions were built for him. His message: \"No human is limited.\"\n\nRunning Backstories #30. How long could you hold 2:50 per km? 👇\n\n#kipchoge #ineos159 #sub2 #marathon #marathonrunner #runninghistory #running #runner #backstoryclub",
+  "music_gain": 0.6
+}
