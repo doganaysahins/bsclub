@@ -1,0 +1,61 @@
+{
+  "slug": "ingrid_comic",
+  "video_path": "videos/ingrid_comic.mp4",
+  "cover_path": "covers/tile_ingrid.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "Take Isabel's thirty snatches. Chop them into ten rounds. Add burpees. Meet Ingrid.",
+      "caption": "Take Isabel's 30 snatches. Chop them into 10 rounds. Add burpees. Meet Ingrid.",
+      "html": "<div class='kicker pop'>THE GIRLS · #31</div><div class='big huge tilt pop' style='font-size:200px'>INGRID</div><div class='chip w pop'>ISABEL + BURPEES</div>"
+    },
+    {
+      "say": "January third, twenty twenty-one. CrossFit posts two new Girls on the same day.",
+      "caption": "January 3, 2021: CrossFit.com posts 2 new Girls on the same day.",
+      "html": "<div class='label pop'>JAN 3, 2021</div><div class='big mid tilt pop'>TWO NEW<br>GIRLS</div><div class='chip w pop'>GRETTEL + INGRID</div>"
+    },
+    {
+      "say": "The first new Girl benchmarks in over a decade.",
+      "caption": "The first new Girl benchmarks in over a decade.",
+      "html": "<div class='label pop'>FIRST NEW GIRLS IN</div><div class='big mid white tilt pop'>OVER A<br>DECADE</div>"
+    },
+    {
+      "say": "Seven arrived that January. None named after a real woman. CrossFit called them cousins of the classics.",
+      "caption": "7 arrived that January. None named after a real woman. CrossFit called them \"cousins\" of the classics.",
+      "html": "<div class='label pop'>JANUARY 2021 · 7 NEW GIRLS</div><div class='card pop'><div class='label'>NAMED AFTER</div><div class='big small strike'>ANYONE</div></div><div class='big mid tilt pop'>COUSINS</div>"
+    },
+    {
+      "say": "Ingrid: ten rounds for time. Three snatches at one thirty-five, three burpees over the bar.",
+      "caption": "Ingrid: 10 rounds for time. 3 snatches (135/95 lb) + 3 burpees over the bar.",
+      "html": "<div class='label pop'>10 ROUNDS FOR TIME</div><div class='card pop'><div class='label'>135 / 95 LB</div><div class='big small'>3 SNATCHES</div></div><div class='card pop'><div class='label'>OVER THE BAR</div><div class='big small'>3 BURPEES</div></div>"
+    },
+    {
+      "say": "Back in twenty oh four, the CrossFit Journal gave us Isabel: thirty snatches at one thirty-five, for time.",
+      "caption": "2004: the CrossFit Journal gave us Isabel. 30 snatches at 135 lb, for time.",
+      "html": "<div class='label pop'>CROSSFIT JOURNAL · 2004</div><div class='big mid white tilt pop'>ISABEL</div><div class='chip w pop'>30 SNATCHES · 135 LB</div>"
+    },
+    {
+      "say": "Now do the math. Thirty snatches at one thirty-five. That's Isabel. Plus thirty burpees.",
+      "caption": "Do the math: 30 snatches at 135 lb. That's Isabel. Plus 30 burpees.",
+      "html": "<div class='label pop'>DO THE MATH</div><div class='big mid tilt pop'>ISABEL<br>+ 30</div><div class='chip w pop'>BURPEES OVER THE BAR</div>"
+    },
+    {
+      "say": "Her twin, Grettel, does the same to Grace, with clean and jerks.",
+      "caption": "Her twin, Grettel (same day), does the same to Grace, with clean & jerks.",
+      "html": "<div class='label pop'>SAME DAY, SAME FORMAT</div><div class='card pop'><div class='label'>GRACE →</div><div class='big small'>GRETTEL</div></div><div class='card pop'><div class='label'>ISABEL →</div><div class='big small'>INGRID</div></div>"
+    },
+    {
+      "say": "The Girls, number thirty-one. Isabel or Ingrid: which one hurts more?",
+      "caption": "The Girls #31. Isabel or Ingrid: which one hurts more?",
+      "html": "<div class='kicker pop'>THE GIRLS · #31</div><div class='big mid tilt pop'>ISABEL OR<br>INGRID?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "ISABEL + BURPEES",
+    "title": "INGRID",
+    "size": 200,
+    "sub": "THE GIRLS · #31"
+  }
+}
