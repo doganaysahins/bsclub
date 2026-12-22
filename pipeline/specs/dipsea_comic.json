@@ -1,0 +1,66 @@
+{
+  "slug": "dipsea_comic",
+  "video_path": "videos/dipsea_comic.mp4",
+  "cover_path": "covers/tile_dipsea.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "It's called America's oldest trail race. It started with a bet.",
+      "caption": "It's often called America's oldest trail race. And it started with a bet.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #31</div><div class='label pop'>THE DIPSEA RACE</div><div class='big huge white tilt pop'>ONE<br>BET</div><div class='chip w pop' style='white-space:nowrap'>MILL VALLEY → THE PACIFIC</div>"
+    },
+    {
+      "say": "Nineteen oh four. Two Olympic Club runners bet on who'd reach the new Dipsea Inn first.",
+      "caption": "1904. Two San Francisco Olympic Club members, Charles Boas and Alfons Coney, bet on who could run from Mill Valley to the new Dipsea Inn first.",
+      "html": "<div class='label pop'>SAN FRANCISCO · 1904</div><div class='row pop'><div class='chip'>CHARLES BOAS</div></div><div class='big mid white tilt pop'>VS</div><div class='row pop'><div class='chip w'>ALFONS CONEY</div></div><div class='label pop'>FIRST TO THE DIPSEA INN</div>"
+    },
+    {
+      "say": "Who won? The sources still disagree.",
+      "caption": "Who won? Even today, the sources disagree.",
+      "html": "<div class='label pop'>THE RESULT</div><div class='big huge white tilt pop'>WHO<br>WON?</div><div class='chip w pop' style='white-space:nowrap'>SOURCES STILL DISAGREE</div>"
+    },
+    {
+      "say": "So on November nineteenth, nineteen oh five, the club made it a real race.",
+      "caption": "But the club loved it. On November 19, 1905, it became a real race. Over 100 men entered.",
+      "html": "<div class='label pop'>THE FIRST DIPSEA</div><div class='big mid white tilt pop'>NOV 19<br>1905</div><div class='chip w pop' style='white-space:nowrap'>100+ ENTRANTS</div>"
+    },
+    {
+      "say": "Seven point four miles over Mount Tam, in driving rain.",
+      "caption": "7.4 miles over Mount Tamalpais to the ocean, in driving rain.",
+      "html": "<div class='label pop'>THE COURSE</div><div class='big huge white tilt pop'>7.4<br>MILES</div><div class='chip pop' style='white-space:nowrap'>OVER MT. TAMALPAIS</div><div class='chip w pop' style='white-space:nowrap'>DRIVING RAIN</div>"
+    },
+    {
+      "say": "The twist: head starts. First to the finish wins.",
+      "caption": "The twist: handicaps. Slower runners got head starts, and the first one across the line won.",
+      "html": "<div class='label pop'>THE TWIST</div><div class='big mid white tilt pop'>HEAD<br>STARTS</div><div class='chip w pop' style='white-space:nowrap'>FIRST TO FINISH WINS</div>"
+    },
+    {
+      "say": "The winner? A seventeen-year-old with a ten-minute head start.",
+      "caption": "The winner: J.G. Hassard, 17, from Oakland High School, with a 10-minute head start.",
+      "html": "<div class='label pop'>1905 WINNER</div><div class='big mid white tilt pop'>AGE 17</div><div class='chip pop' style='white-space:nowrap'>OAKLAND HIGH SCHOOL</div><div class='chip w pop' style='white-space:nowrap'>10-MIN HEAD START</div>"
+    },
+    {
+      "say": "The fastest man ran one hour four. Two minutes too late.",
+      "caption": "The fastest runner clocked 1:04. He still arrived 2 minutes too late.",
+      "html": "<div class='label pop'>FASTEST TIME</div><div class='big huge white tilt pop'>1:04</div><div class='chip w pop' style='white-space:nowrap'>STILL 2 MIN BEHIND</div>"
+    },
+    {
+      "say": "Women were officially admitted in nineteen seventy-one. In seventy-three, a ten-year-old girl won.",
+      "caption": "Women were officially admitted in 1971. In 1973, 10-year-old Mary Etta Boitano won the whole thing.",
+      "html": "<div class='label pop'>1971 → 1973</div><div class='big mid white tilt pop'>AGE 10<br>WINNER</div><div class='chip w pop' style='white-space:nowrap'>MARY ETTA BOITANO</div>"
+    },
+    {
+      "say": "Running Backstories, number thirty-one. Head start, or chase them all down?",
+      "caption": "Running Backstories #31. Head start, or chase everyone down?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #31</div><div class='big mid tilt pop'>HEAD START<br>OR CHASE?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "MILL VALLEY · 1905",
+    "title": "THE RACE BORN FROM A BET",
+    "sub": "RUNNING BACKSTORIES · #31",
+    "size": 100
+  },
+  "music_gain": 0.6
+}
