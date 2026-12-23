@@ -1,0 +1,66 @@
+{
+  "slug": "gibb_comic",
+  "video_path": "videos/gibb_comic.mp4",
+  "cover_path": "covers/tile_gibb.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "Nineteen sixty-six. The first woman to run Boston started it hiding in a bush.",
+      "caption": "1966. The first woman to run the Boston Marathon started it hiding in a bush.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #32</div><div class='label pop'>BOBBI GIBB</div><div class='big huge white tilt pop'>SHE<br>HID</div><div class='chip w pop' style='white-space:nowrap'>BOSTON MARATHON · 1966</div>"
+    },
+    {
+      "say": "She'd applied. The race director wrote back: women weren't physiologically able to run that far.",
+      "caption": "Bobbi Gibb had applied. Race director Will Cloney wrote back: women weren't physiologically capable of running a marathon.",
+      "html": "<div class='label pop'>FEBRUARY 1966</div><div class='big mid white tilt pop'>REJECTED</div><div class='chip w pop' style='white-space:nowrap'>LETTER FROM WILL CLONEY</div>"
+    },
+    {
+      "say": "The rules capped women's races at a mile and a half.",
+      "caption": "The AAU rules back then barred women from racing more than a mile and a half.",
+      "html": "<div class='label pop'>WOMEN'S LIMIT</div><div class='big huge white tilt pop'>1.5<br>MILES</div><div class='chip w pop' style='white-space:nowrap'>AAU RULES</div>"
+    },
+    {
+      "say": "She went anyway. Four days on a bus from San Diego.",
+      "caption": "She went anyway: 4 days and 3 nights on a bus from San Diego.",
+      "html": "<div class='label pop'>SAN DIEGO → BOSTON</div><div class='big mid white tilt pop'>4 DAYS<br>ON A BUS</div><div class='chip w pop' style='white-space:nowrap'>3 NIGHTS</div>"
+    },
+    {
+      "say": "Race day: her brother's Bermuda shorts, a swimsuit, a hoodie.",
+      "caption": "April 19, 1966, Hopkinton. Her brother's Bermuda shorts, a black swimsuit and a hooded sweatshirt.",
+      "html": "<div class='label pop'>APRIL 19 · HOPKINTON</div><div class='big mid white tilt pop'>THE<br>DISGUISE</div><div class='chip pop' style='white-space:nowrap'>BROTHER'S BERMUDA SHORTS</div><div class='chip w pop' style='white-space:nowrap'>HOODED SWEATSHIRT</div>"
+    },
+    {
+      "say": "She hid by the start, then jumped in mid-pack.",
+      "caption": "She hid in the bushes near the start and jumped in once about half the field had gone by.",
+      "html": "<div class='label pop'>THE START</div><div class='big mid white tilt pop'>OUT OF<br>THE BUSHES</div><div class='chip w pop' style='white-space:nowrap'>INTO THE MEN'S RACE</div>"
+    },
+    {
+      "say": "The men around her? Glad she was there.",
+      "caption": "The men running beside her? They were glad to have a woman in the race.",
+      "html": "<div class='label pop'>THE MEN AROUND HER</div><div class='big mid white tilt pop'>GLAD<br>SHE CAME</div>"
+    },
+    {
+      "say": "Three twenty-one forty. Ahead of about two thirds of the field.",
+      "caption": "She finished in 3:21:40, ahead of about two-thirds of the field.",
+      "html": "<div class='label pop'>HER TIME</div><div class='big huge white tilt pop' style='font-size:190px'>3:21:40</div><div class='chip w pop' style='white-space:nowrap'>AHEAD OF ~2/3 OF THE FIELD</div>"
+    },
+    {
+      "say": "She was first woman again in sixty-seven and sixty-eight. In ninety-six, Boston made all three official.",
+      "caption": "Governor John Volpe shook her hand at the finish. She was first woman again in 1967 and 1968. In 1996 the B.A.A. officially recognized all 3 wins.",
+      "html": "<div class='label pop'>FIRST WOMAN</div><div class='big mid white tilt pop'>1966<br>1967<br>1968</div><div class='chip w pop' style='white-space:nowrap'>RECOGNIZED BY THE B.A.A. IN 1996</div>"
+    },
+    {
+      "say": "Running Backstories, number thirty-two. Would you have hidden too?",
+      "caption": "Running Backstories #32. Would you have hidden in the bushes too?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #32</div><div class='big mid tilt pop'>WOULD YOU<br>HAVE HIDDEN?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "BOSTON · 1966",
+    "title": "SHE HID IN THE BUSHES",
+    "sub": "RUNNING BACKSTORIES · #32",
+    "size": 100
+  },
+  "music_gain": 0.6
+}
