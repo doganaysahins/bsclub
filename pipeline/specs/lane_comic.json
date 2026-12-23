@@ -1,0 +1,61 @@
+{
+  "slug": "lane_comic",
+  "video_path": "videos/lane_comic.mp4",
+  "cover_path": "covers/tile_lane.jpg",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "music_gain": 0.6,
+  "scenes": [
+    {
+      "say": "This CrossFit Girl has no clock. You just keep going until you can't.",
+      "caption": "This CrossFit Girl has no clock. You keep going until you can't.",
+      "html": "<div class='kicker pop'>THE GIRLS · #32</div><div class='big mid white pop'>NO CLOCK.</div><div class='big huge tilt pop' style='font-size:210px'>LANE</div>"
+    },
+    {
+      "say": "January twenty-sixth, twenty twenty-one. CrossFit dot com posts Lane.",
+      "caption": "January 26, 2021: CrossFit.com posts Lane.",
+      "html": "<div class='label pop'>JAN 26, 2021</div><div class='big mid tilt pop'>A NEW<br>GIRL</div><div class='chip w pop'>CROSSFIT.COM · 210126</div>"
+    },
+    {
+      "say": "The last of seven new Girls that January. The first new batch in over a decade, none named after anyone.",
+      "caption": "The last of 7 new Girls that January. The first new batch in over a decade, none named after anyone.",
+      "html": "<div class='label pop'>JANUARY 2021 · 7 NEW GIRLS</div><div class='chip w pop'>GRETTEL · INGRID</div><div class='chip w pop'>BARBARA ANN · LYLA</div><div class='chip w pop'>ELLEN · ANDI</div><div class='big mid tilt pop'>+ LANE</div><div class='chip pop'>NO. 7 · THE LAST ONE</div>"
+    },
+    {
+      "say": "Five rounds for max reps. Hang power snatches at three quarters bodyweight, then handstand push-ups.",
+      "caption": "5 rounds for max reps: hang power snatches at ¾ bodyweight, then handstand push-ups.",
+      "html": "<div class='label pop'>5 ROUNDS FOR MAX REPS</div><div class='card pop'><div class='label'>¾ BODYWEIGHT</div><div class='big small'>HANG POWER SNATCH</div></div><div class='card pop'><div class='label'>THEN</div><div class='big small'>HANDSTAND PUSH-UPS</div></div>"
+    },
+    {
+      "say": "Rest as needed. Your score is every rep you squeeze out.",
+      "caption": "Rest as needed. Score = total reps.",
+      "html": "<div class='label pop'>REST AS NEEDED</div><div class='big mid tilt pop'>SCORE =<br>TOTAL REPS</div><div class='chip w pop'>NO TIMER</div>"
+    },
+    {
+      "say": "Sound familiar? Lynne: five rounds for max reps. Bodyweight bench, then pull-ups.",
+      "caption": "Sound familiar? Lynne: 5 rounds for max reps. Bodyweight bench + pull-ups.",
+      "html": "<div class='label pop'>LYNNE · 2004</div><div class='chip w pop'>5 ROUNDS FOR MAX REPS</div><div class='chip w pop'>BODYWEIGHT BENCH</div><div class='chip w pop'>PULL-UPS</div>"
+    },
+    {
+      "say": "Same format. One barbell lift tied to your bodyweight, one gymnastics move.",
+      "caption": "Same format: 1 barbell lift tied to bodyweight + 1 gymnastics move.",
+      "html": "<div class='label pop'>SPOT THE PATTERN</div><div class='big mid tilt pop'>LYNNE<br>≈ LANE</div><div class='chip w pop'>BARBELL + GYMNASTICS</div>"
+    },
+    {
+      "say": "CrossFit's scaling tip: pick versions that get you at least ten reps of each.",
+      "caption": "CrossFit's scaling tip: pick versions that get you at least 10 reps of each.",
+      "html": "<div class='label pop'>SCALING</div><div class='big huge tilt pop'>10+</div><div class='chip w pop'>REPS OF EACH MOVEMENT</div><div class='chip pop'>INTERMEDIATE: ⅔ BW</div>"
+    },
+    {
+      "say": "The Girls, number thirty-two. How many total reps would you get on Lane?",
+      "caption": "The Girls #32. How many total reps would you get on Lane?",
+      "html": "<div class='kicker pop'>THE GIRLS · #32</div><div class='big mid tilt pop'>YOUR<br>SCORE?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "NO CLOCK. JUST REPS.",
+    "title": "LANE",
+    "size": 220,
+    "sub": "THE GIRLS · #32"
+  }
+}
