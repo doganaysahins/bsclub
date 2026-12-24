@@ -1,0 +1,65 @@
+{
+  "slug": "peterpancup_comic",
+  "video_path": "videos/peterpancup_comic.mp4",
+  "cover_path": "covers/tile_peterpancup.jpg",
+  "voice": "am_michael",
+  "speed": 1.2,
+  "scenes": [
+    {
+      "say": "Christmas morning, nine a.m. Swimmers jump into a freezing London lake. On purpose.",
+      "caption": "Christmas morning, 9 a.m. Swimmers jump into a freezing London lake. On purpose.",
+      "html": "<div class='kicker pop'>CHRISTMAS BACKSTORY</div><div class='label pop'>DEC 25 · 9 A.M. · HYDE PARK</div><div class='big mid white tilt pop'>PETER PAN<br>CUP</div><div class='chip w pop'>ON PURPOSE</div>"
+    },
+    {
+      "say": "The Serpentine Swimming Club has raced here on Christmas morning since eighteen sixty-four.",
+      "caption": "The Serpentine Swimming Club has raced here on Christmas morning since 1864.",
+      "html": "<div class='label pop'>THE SERPENTINE · HYDE PARK</div><div class='big huge tilt pop'>1864</div><div class='chip w pop' style='white-space:nowrap'>EVERY CHRISTMAS MORNING</div>"
+    },
+    {
+      "say": "Back then, the winner got a gold medal.",
+      "caption": "Back then, the winner got a gold medal.",
+      "html": "<div class='label pop'>THE FIRST PRIZE</div><div class='big mid white tilt pop'>GOLD<br>MEDAL</div><div class='chip w pop'>NO CUP. YET.</div>"
+    },
+    {
+      "say": "In nineteen oh four, Peter Pan opened in London. Its author, J. M. Barrie, gave the race a cup.",
+      "caption": "In 1904, Peter Pan opened in London. Its author, J.M. Barrie, gave the race a cup.",
+      "html": "<div class='label pop'>1904 · LONDON</div><div class='card pop'><div class='big small'>PETER PAN</div></div><div class='chip w pop'>J.M. BARRIE</div><div class='chip pop'>GIVES A CUP</div>"
+    },
+    {
+      "say": "Barrie kept presenting it until nineteen thirty-two. The name stuck: the Peter Pan Cup.",
+      "caption": "Barrie kept presenting it until 1932. The name stuck: the Peter Pan Cup.",
+      "html": "<div class='label pop'>PRESENTED BY BARRIE</div><div class='big mid tilt pop'>1904–<br>1932</div><div class='chip w pop'>THE NAME STUCK</div>"
+    },
+    {
+      "say": "The race? Just one hundred yards, in water often below four degrees.",
+      "caption": "The race? Just 100 yards (about 91 m), in water often below 4°C.",
+      "html": "<div class='row pop'><div class='card'><div class='label'>DISTANCE</div><div class='big' style='font-size:150px'>100 YD</div></div><div class='card'><div class='label'>WATER BELOW</div><div class='big' style='font-size:150px'>4°C</div></div></div><div class='chip w pop'>ABOUT 91 METRES</div>"
+    },
+    {
+      "say": "The twist: it's a handicap. Slowest swimmers start first, fastest last. Anyone can win.",
+      "caption": "The twist: it's a handicap. Slowest swimmers start first, fastest last. Anyone can win.",
+      "html": "<div class='label pop'>THE TWIST</div><div class='big mid white tilt pop'>HANDICAP</div><div class='chip w pop'>SLOWEST START FIRST</div><div class='chip pop'>FASTEST START LAST</div>"
+    },
+    {
+      "say": "Like F. W. Maggs, a butler. He won in nineteen twenty, and again in nineteen fifty-five, at seventy-one.",
+      "caption": "Like F.W. Maggs, a butler. He won in 1920, and again in 1955, at 71.",
+      "html": "<div class='label pop'>F.W. MAGGS · A BUTLER</div><div class='row pop'><div class='card'><div class='label'>WON</div><div class='big' style='font-size:150px'>1920</div></div><div class='card'><div class='label'>AGAIN</div><div class='big' style='font-size:150px'>1955</div></div></div><div class='chip w pop'>AGED 71</div>"
+    },
+    {
+      "say": "Tomorrow at nine, the club dives in again.",
+      "caption": "Tomorrow at 9, the club dives in again.",
+      "html": "<div class='label pop'>CHRISTMAS DAY · 9 A.M.</div><div class='big mid tilt pop'>AGAIN<br>TOMORROW</div>"
+    },
+    {
+      "say": "Backstory Club. Would you jump in on Christmas morning?",
+      "caption": "Backstory Club. Would you jump in on Christmas morning?",
+      "html": "<div class='kicker pop'>CHRISTMAS BACKSTORY</div><div class='big mid white tilt pop'>WOULD<br>YOU JUMP?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "LONDON'S CHRISTMAS SWIM",
+    "title": "PETER PAN CUP",
+    "sub": "SINCE 1864",
+    "size": 120
+  }
+}
