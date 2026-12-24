@@ -1,0 +1,67 @@
+{
+  "slug": "pietri_comic",
+  "video_path": "videos/pietri_comic.mp4",
+  "cover_path": "covers/tile_pietri.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "Why is a marathon twenty-six point two miles? Blame London, nineteen oh eight.",
+      "caption": "Why is a marathon 26.2 miles? Blame London, 1908.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #33</div><div class='label pop'>WHY A MARATHON IS</div><div class='big huge white tilt pop'>26.2</div><div class='chip w pop' style='white-space:nowrap'>BLAME LONDON 1908</div>"
+    },
+    {
+      "say": "July twenty-fourth, nineteen oh eight. The Olympic marathon started at Windsor Castle.",
+      "caption": "July 24, 1908. The Olympic marathon started at Windsor Castle.",
+      "html": "<div class='label pop'>JULY 24 · 1908</div><div class='big mid white tilt pop'>WINDSOR<br>CASTLE</div><div class='chip pop' style='white-space:nowrap'>THE START LINE</div>"
+    },
+    {
+      "say": "About twenty-six miles to the stadium. Plus three hundred eighty-five yards on the track.",
+      "caption": "About 26 miles to the stadium. Plus 385 yards on the track.",
+      "html": "<div class='label pop'>WINDSOR → WHITE CITY</div><div class='row pop'><div class='card'><div class='label'>ROAD</div><div class='big' style='font-size:130px'>26 MI</div></div><div class='card'><div class='label'>TRACK</div><div class='big' style='font-size:130px'>385 YD</div></div></div><div class='chip w pop' style='white-space:nowrap'>= 42.195 KM</div>"
+    },
+    {
+      "say": "Late in the race, Italy's Dorando Pietri took the lead.",
+      "caption": "Late in the race, Italy's Dorando Pietri took the lead.",
+      "html": "<div class='label pop'>55 STARTERS · LONDON</div><div class='big mid white tilt pop'>DORANDO<br>PIETRI</div><div class='chip pop' style='white-space:nowrap'>🇮🇹 IN THE LEAD</div>"
+    },
+    {
+      "say": "He entered the stadium, turned the wrong way, and collapsed.",
+      "caption": "He entered the stadium, turned the wrong way, and collapsed.",
+      "html": "<div class='label pop'>INSIDE THE STADIUM</div><div class='big mid white tilt pop'>WRONG<br>WAY</div><div class='chip w pop' style='white-space:nowrap'>THEN HE COLLAPSED</div>"
+    },
+    {
+      "say": "He fell again and again. Officials helped him up. He crossed first, in two fifty-four.",
+      "caption": "He fell again and again. Officials helped him up. He crossed first, in 2:54:46.",
+      "html": "<div class='label pop'>HELPED BY OFFICIALS</div><div class='big tilt pop' style='font-size:190px'>2:54:46</div><div class='chip w pop' style='white-space:nowrap'>FIRST ACROSS THE LINE</div>"
+    },
+    {
+      "say": "Johnny Hayes of the U.S. was thirty-two seconds back. America protested. Pietri was disqualified.",
+      "caption": "Johnny Hayes of the US was 32 seconds back. America protested. Pietri was disqualified.",
+      "html": "<div class='label pop'>+32 SECONDS</div><div class='big mid white tilt pop'>JOHNNY<br>HAYES</div><div class='chip pop' style='white-space:nowrap'>PIETRI DISQUALIFIED</div><div class='chip w pop' style='white-space:nowrap'>🇺🇸 HAYES: GOLD</div>"
+    },
+    {
+      "say": "The next day, Queen Alexandra gave Pietri a gilded cup.",
+      "caption": "The next day, Queen Alexandra gave Pietri a gilded cup.",
+      "html": "<div class='label pop'>THE NEXT DAY</div><div class='big mid white tilt pop'>A CUP<br>FROM THE<br>QUEEN</div><div class='chip w pop' style='white-space:nowrap'>QUEEN ALEXANDRA</div>"
+    },
+    {
+      "say": "And that odd distance became the official marathon length.",
+      "caption": "And that odd distance became the official marathon length.",
+      "html": "<div class='label pop'>THE LEGACY</div><div class='big huge white tilt pop'>42.195</div><div class='chip pop' style='white-space:nowrap'>EVERY MARATHON · KM</div>"
+    },
+    {
+      "say": "Running Backstories, number thirty-three. Have you run the full twenty-six point two?",
+      "caption": "Running Backstories #33. Have you run the full 26.2?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #33</div><div class='big mid tilt pop'>RUN<br>THE FULL<br>26.2?</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "LONDON 1908 · THE MARATHON",
+    "title": "WHY 26.2?",
+    "sub": "RUNNING BACKSTORIES · #33",
+    "size": 130
+  },
+  "caption": "Why is a marathon 26.2 miles? Blame London, 1908. 🏃‍♂️👑\n\nOn July 24, 1908, the Olympic marathon started inside the grounds of Windsor Castle and ran about 26 miles to the new White City stadium, plus 385 yards on the track: 42.195 km. 55 runners started. In the final miles Italy's Dorando Pietri took the lead, but inside the stadium he turned the wrong way and collapsed. He fell again and again, officials helped him up, and he crossed the line first in 2:54:46. American Johnny Hayes finished 32 seconds later, the US team protested, and Pietri was disqualified. The next day Queen Alexandra gave Pietri a gilded cup of his own. And that odd London distance later became the official length of every marathon.\n\nRunning Backstories #33. Have you run the full 26.2? 👇\n\n#marathon #dorandopietri #olympics #london1908 #runninghistory #running #marathontraining #backstoryclub",
+  "music_gain": 0.6
+}
