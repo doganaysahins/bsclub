@@ -1,0 +1,67 @@
+{
+  "slug": "liddell_comic",
+  "video_path": "videos/liddell_comic.mp4",
+  "cover_path": "covers/tile_liddell.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "He skipped his best Olympic event. And still won gold.",
+      "caption": "He skipped his best Olympic event. And still won gold.",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #34</div><div class='label pop'>HE SKIPPED HIS BEST EVENT</div><div class='big huge white tilt pop'>GOLD</div><div class='chip w pop' style='white-space:nowrap'>PARIS 1924</div>"
+    },
+    {
+      "say": "Eric Liddell. Scotland's fastest sprinter, with seven rugby caps too.",
+      "caption": "Eric Liddell. Scotland's fastest sprinter, with 7 rugby caps too.",
+      "html": "<div class='label pop'>SPRINTER · RUGBY STAR</div><div class='big mid white tilt pop'>ERIC<br>LIDDELL</div><div class='chip pop' style='white-space:nowrap'>7 CAPS FOR SCOTLAND</div>"
+    },
+    {
+      "say": "Paris, nineteen twenty-four. The hundred metre heats fell on a Sunday.",
+      "caption": "Paris, 1924. The 100 m heats fell on a Sunday.",
+      "html": "<div class='label pop'>PARIS OLYMPICS · 1924</div><div class='big huge tilt pop'>100 M</div><div class='chip w pop' style='white-space:nowrap'>HEATS ON A SUNDAY</div>"
+    },
+    {
+      "say": "Liddell would not run on the Sabbath. He decided months ahead.",
+      "caption": "Liddell would not run on the Sabbath. He decided months ahead.",
+      "html": "<div class='label pop'>A MAN OF FAITH</div><div class='big mid white tilt pop'>NOT ON<br>A SUNDAY</div><div class='chip pop' style='white-space:nowrap'>DECIDED MONTHS AHEAD</div>"
+    },
+    {
+      "say": "The press criticised him. Officials pushed. He didn't budge.",
+      "caption": "The press criticised him. Officials pushed. He didn't budge.",
+      "html": "<div class='label pop'>PRESS · OFFICIALS</div><div class='big mid white tilt pop'>HE DIDN'T<br>BUDGE</div><div class='chip w pop' style='white-space:nowrap'>100 M: WITHDRAWN</div>"
+    },
+    {
+      "say": "He switched to the two hundred and four hundred. Bronze in the two hundred.",
+      "caption": "He switched to the 200 and 400. Bronze in the 200.",
+      "html": "<div class='label pop'>PLAN B</div><div class='row pop'><div class='card'><div class='label'>200 M</div><div class='big' style='font-size:130px'>3RD</div></div><div class='card'><div class='label'>400 M</div><div class='big' style='font-size:130px'>?</div></div></div><div class='chip w pop' style='white-space:nowrap'>BRONZE IN THE 200</div>"
+    },
+    {
+      "say": "July eleventh, the four hundred final. Outside lane. Flat out from the gun.",
+      "caption": "July 11, the 400 final. Outside lane. Flat out from the gun.",
+      "html": "<div class='label pop'>JULY 11 · 1924</div><div class='big mid white tilt pop'>OUTSIDE<br>LANE</div><div class='chip pop' style='white-space:nowrap'>FLAT OUT FROM THE GUN</div>"
+    },
+    {
+      "say": "Forty-seven point six. An Olympic record, point eight seconds clear.",
+      "caption": "47.6. An Olympic record, 0.8 seconds clear.",
+      "html": "<div class='label pop'>400 M OLYMPIC CHAMPION</div><div class='big huge tilt pop'>47.6</div><div class='chip w pop' style='white-space:nowrap'>OLYMPIC RECORD · +0.8 S</div>"
+    },
+    {
+      "say": "He became a missionary in China, and died in a wartime camp in nineteen forty-five.",
+      "caption": "He became a missionary in China, and died in a wartime camp in 1945.",
+      "html": "<div class='label pop'>AFTER THE GAMES</div><div class='big mid white tilt pop'>CHINA</div><div class='chip pop' style='white-space:nowrap'>MISSIONARY</div><div class='chip w pop' style='white-space:nowrap'>DIED 1945 · INTERNMENT CAMP</div>"
+    },
+    {
+      "say": "His story became Chariots of Fire. Would you skip your best race for your beliefs?",
+      "caption": "His story became Chariots of Fire. Would you skip your best race for your beliefs?",
+      "html": "<div class='kicker pop'>RUNNING BACKSTORIES · #34</div><div class='big mid tilt pop'>SKIP YOUR<br>BEST RACE?</div><div class='chip w pop' style='white-space:nowrap'>CHARIOTS OF FIRE</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "PARIS 1924 · ERIC LIDDELL",
+    "title": "NOT ON A SUNDAY",
+    "sub": "RUNNING BACKSTORIES · #34",
+    "size": 120
+  },
+  "caption": "He skipped his best event at the Olympics. And still came home with gold. 🏃‍♂️🥇\n\nEric Liddell was Scotland's fastest sprinter and a rugby player with 7 caps for Scotland. At the Paris 1924 Olympics, the 100 m heats were scheduled for a Sunday, and Liddell would not run on the Sabbath. He decided months before the Games (not on the boat, as the film shows) and held firm through press criticism and pressure from British officials. He switched to the 200 m and 400 m, won bronze in the 200, and on July 11, 1924, ran the 400 final from the outside lane, going out flat out like a sprint. He never let go: 47.6, an Olympic record, 0.8 seconds clear of American Horatio Fitch. He later became a missionary in China and died in the Weihsien internment camp on February 21, 1945, aged 43. His story became the film Chariots of Fire.\n\nRunning Backstories #34. Would you skip your best race for what you believe in? 👇\n\n#ericliddell #chariotsoffire #olympics #paris1924 #400m #runninghistory #trackandfield #backstoryclub",
+  "music_gain": 0.6
+}
