@@ -1,0 +1,67 @@
+{
+  "slug": "fgb_comic",
+  "video_path": "videos/fgb_comic.mp4",
+  "cover_path": "covers/tile_fgb.jpg",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "scenes": [
+    {
+      "say": "A UFC champion named this workout. And he wasn't being nice.",
+      "caption": "A UFC champion named this workout. And he wasn't being nice.",
+      "html": "<div class='kicker pop'>CROSSFIT BACKSTORY</div><div class='label pop'>NAMED BY A FIGHTER</div><div class='big mid white tilt pop'>FIGHT<br>GONE BAD</div><div class='chip w pop' style='white-space:nowrap'>THE STORY BEHIND FGB</div>"
+    },
+    {
+      "say": "CrossFit built it to match the demands of a real mixed martial arts fight.",
+      "caption": "CrossFit built it to match the demands of a real MMA fight.",
+      "html": "<div class='label pop'>THE BRIEF</div><div class='big huge tilt pop'>MMA</div><div class='chip w pop' style='white-space:nowrap'>MATCH A REAL FIGHT</div>"
+    },
+    {
+      "say": "Five minute rounds, one minute rest. Just like a UFC bout.",
+      "caption": "5-minute rounds, 1 minute rest. Just like a UFC bout.",
+      "html": "<div class='label pop'>TIMED LIKE A BOUT</div><div class='row pop'><div class='card'><div class='label'>WORK</div><div class='big' style='font-size:130px'>5:00</div></div><div class='card'><div class='label'>REST</div><div class='big' style='font-size:130px'>1:00</div></div></div><div class='chip w pop' style='white-space:nowrap'>3 ROUNDS</div>"
+    },
+    {
+      "say": "Each round, one minute at five stations. Wall balls, sumo deadlift high pulls, box jumps, push presses, and the rower.",
+      "caption": "Each round, 1 minute at 5 stations: wall balls, sumo deadlift high pulls, box jumps, push presses, row.",
+      "html": "<div class='label pop'>1 MINUTE EACH</div><div class='chip pop' style='white-space:nowrap'>WALL BALL · 20 LB</div><div class='chip w pop' style='white-space:nowrap'>SUMO DL HIGH PULL · 75 LB</div><div class='chip pop' style='white-space:nowrap'>BOX JUMP · 20 IN</div><div class='chip w pop' style='white-space:nowrap'>PUSH PRESS · 75 LB</div><div class='chip pop' style='white-space:nowrap'>ROW · CALORIES</div>"
+    },
+    {
+      "say": "The clock never stops. One point for every rep, and every calorie.",
+      "caption": "The clock never stops. 1 point for every rep, and every calorie.",
+      "html": "<div class='label pop'>SCORING</div><div class='big huge white tilt pop'>1 REP<br>= 1 PT</div><div class='chip w pop' style='white-space:nowrap'>CLOCK NEVER STOPS</div>"
+    },
+    {
+      "say": "It appeared in the CrossFit Journal in December two thousand two.",
+      "caption": "It appeared in the CrossFit Journal in December 2002.",
+      "html": "<div class='label pop'>CROSSFIT JOURNAL · ISSUE 4</div><div class='big huge tilt pop'>2002</div><div class='chip w pop' style='white-space:nowrap'>DECEMBER</div>"
+    },
+    {
+      "say": "Fighter B.J. Penn tried it. How did it compare to a real cage fight?",
+      "caption": "Fighter B.J. Penn tried it. How did it compare to a real cage fight?",
+      "html": "<div class='label pop'>UFC FIGHTER</div><div class='big mid white tilt pop'>B.J.<br>PENN</div><div class='chip pop' style='white-space:nowrap'>VS A REAL CAGE FIGHT?</div>"
+    },
+    {
+      "say": "Penn said it was like a fight gone bad. The name stuck.",
+      "caption": "Penn said it was like \"a fight gone bad.\" The name stuck.",
+      "html": "<div class='label pop'>PENN'S VERDICT</div><div class='big mid tilt pop'>“A FIGHT<br>GONE BAD”</div><div class='chip w pop' style='white-space:nowrap'>THE NAME STUCK</div>"
+    },
+    {
+      "say": "Later it became a yearly fundraiser. By the sixth one, CrossFitters raised over two million dollars.",
+      "caption": "Later it became a yearly fundraiser. By the 6th one, CrossFitters raised over $2 million.",
+      "html": "<div class='label pop'>FIGHT GONE BAD 6</div><div class='big huge white tilt pop'>$2M+</div><div class='chip w pop' style='white-space:nowrap'>RAISED FOR CHARITY</div>"
+    },
+    {
+      "say": "What's your best Fight Gone Bad score? Drop it below.",
+      "caption": "What's your best Fight Gone Bad score? Drop it below.",
+      "html": "<div class='kicker pop'>CROSSFIT BACKSTORY</div><div class='big mid tilt pop'>YOUR FGB<br>SCORE?</div><div class='chip w pop' style='white-space:nowrap'>DROP IT BELOW</div><div class='logo pop'>Bc<i>.</i></div>"
+    }
+  ],
+  "cover": {
+    "kicker": "CROSSFIT · NAMED BY B.J. PENN",
+    "title": "FIGHT GONE BAD",
+    "sub": "CROSSFIT BACKSTORY",
+    "size": 120
+  },
+  "caption": "A UFC champion named this workout. And he wasn't being kind. 🥊🔥\n\nFight Gone Bad was built to match the demands of a real MMA fight: 5-minute rounds with 1 minute of rest, just like a UFC bout. Each round you spend 1 minute at 5 stations: wall balls (20 lb), sumo deadlift high pulls (75 lb), box jumps (20 in), push presses (75 lb) and the rower. The clock never stops, and every rep (or calorie) is 1 point. It appeared in the CrossFit Journal in December 2002. When fighter B.J. Penn was asked how it compared to a real cage fight, he said it was like \"a fight gone bad\", and the name stuck. It later became a yearly fundraiser: by the 6th edition, CrossFitters worldwide raised over $2 million.\n\nCrossFit Backstory. What's your best Fight Gone Bad score? 👇\n\n#fightgonebad #crossfit #wod #mma #bjpenn #functionalfitness #conditioning #backstoryclub",
+  "music_gain": 0.6
+}
